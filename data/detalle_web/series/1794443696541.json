@@ -12,7 +12,7 @@
         "Comedia"
     ],
     "temporadas_count": 1,
-    "episodios": 8,
+    "episodios": 12,
     "status": "Ended",
     "rate": 9.0999999999999996447286321199499070644378662109375,
     "sinopsis": "Minjae, un antiguo nadador que perdió una pierna debido a una enfermedad, lleva una vida tranquila y controlada mientras estudia un doctorado. Sin embargo, todo cambia cuando conoce a Yujin, una estudiante de máster que intenta empezar de nuevo tras perder el rumbo de su vida. En un laboratorio de robótica, surge entre ellos un romance apasionado, agridulce y lleno de ternura.",
@@ -84,6 +84,13 @@
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iiyvmogui5z4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
                         }
                     ],
                     "container_download": []
@@ -134,6 +141,13 @@
                             "url": "https://callistanise.com/v/nphfha54wt0g",
                             "type": "streaming",
                             "language": "Sub",
+                            "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xkcij6guy0wg.html",
+                            "type": "streaming",
+                            "language": "Latino",
                             "quality": ""
                         }
                     ],
@@ -186,6 +200,13 @@
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3cqpdtuuwbsz.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
                         }
                     ],
                     "container_download": []
@@ -236,6 +257,13 @@
                             "url": "https://callistanise.com/v/6ot51q5rwre0",
                             "type": "streaming",
                             "language": "Sub",
+                            "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pmxtc8s3yk6z.html",
+                            "type": "streaming",
+                            "language": "Latino",
                             "quality": ""
                         }
                     ],
@@ -288,6 +316,13 @@
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bj8v565ng966.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
                         }
                     ],
                     "container_download": []
@@ -338,6 +373,13 @@
                             "url": "https://callistanise.com/v/jokv108bm5cr",
                             "type": "streaming",
                             "language": "Sub",
+                            "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k60l93eu2t0l.html",
+                            "type": "streaming",
+                            "language": "Latino",
                             "quality": ""
                         }
                     ],
@@ -390,6 +432,13 @@
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k9aiyasiqghj.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
                         }
                     ],
                     "container_download": []
@@ -441,6 +490,77 @@
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
+                        },
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pk6080yftbia.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/hnyJ0xQY1qphlBUNDUzMYXOwjkL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zwx4rl4rxjgf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/v71frYUq28YzeJeAoahFHZoMTBi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t6q67slf2691.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/2X3vvwt46BQMbfFs3xXLzh4PwnW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-id8x8iz5co2n.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/ui0iDyI3Lwjn25FbUkt7iZ9SN7U.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ckvwxjihsdma.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
                         }
                     ],
                     "container_download": []
@@ -451,6 +571,6 @@
     ],
     "added_date": "2026-11-11 19:34:56",
     "created_at": "2026-11-11 19:34:56",
-    "updated_at": "2026-11-11 19:34:56",
+    "updated_at": "2026-11-29 00:16:04",
     "update_states": "No actualizado"
 }
