@@ -1,5 +1,26 @@
 [
     {
+        "id": "1795975403375",
+        "tmdb_id": "94997",
+        "titulo": "La casa del dragón",
+        "imagen": "/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
+        "type": "serie",
+        "year": "2022",
+        "etiquetas": [
+            "Sci-Fi & Fantasy",
+            "Drama",
+            "Action & Adventure"
+        ],
+        "rate": 8.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-11-29 13:03:23",
+        "created_at": "2026-11-29 13:03:23",
+        "updated_at": "2026-11-29 13:03:26",
+        "update_states": "No actualizado",
+        "temporadas": 3,
+        "episodios": 26,
+        "status": "Returning Series"
+    },
+    {
         "id": "1795966850918",
         "tmdb_id": "52814",
         "titulo": "Halo",
