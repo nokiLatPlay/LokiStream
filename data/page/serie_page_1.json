@@ -1,5 +1,25 @@
 [
     {
+        "id": "1795976806849",
+        "tmdb_id": "80240",
+        "titulo": "La Reina del Flow",
+        "imagen": "/fuVuDYrs8sxvEolnYr0wCSvtyTi.jpg",
+        "type": "serie",
+        "year": "2018",
+        "etiquetas": [
+            "Drama",
+            "Crimen"
+        ],
+        "rate": 8,
+        "added_date": "2026-11-29 13:26:46",
+        "created_at": "2026-11-29 13:26:46",
+        "updated_at": "2026-11-29 13:26:50",
+        "update_states": "No actualizado",
+        "temporadas": 3,
+        "episodios": 236,
+        "status": "Returning Series"
+    },
+    {
         "id": "1795975403375",
         "tmdb_id": "94997",
         "titulo": "La casa del dragón",
