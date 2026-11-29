@@ -1,0 +1,273 @@
+{
+    "id": "1795929239944",
+    "tmdb_id": "284833",
+    "titulo": "Avatar: Los Siete Refugios",
+    "original_name": "Avatar: Seven Havens",
+    "imagen": "/7B8LtDGwnGcfAtboneaKj7f3PSH.jpg",
+    "backdrop_path": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+    "type": "serie",
+    "year": "2026",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Familia"
+    ],
+    "temporadas_count": 1,
+    "episodios": 13,
+    "status": "Returning Series",
+    "rate": 8.800000000000000710542735760100185871124267578125,
+    "sinopsis": "El mundo ha sido destrozado por un terrible evento apocalíptico, surgiendo los Siete Refugios, los últimos pilares de la civilización humana. Pavi una joven maestra Tierra descubre ser la siguiente Avatar, sin embargo tras el Avatar anterior, Korra, aparentemente volverse en contra del mundo, en esta nueva era el Avatar es considerado el destructor y no el salvador, y Pavi sea perseguida por humanos y espíritus. Junto con Nisha, su hermana gemela y Jae, un maestro aire, deben salvar a los Siete Refugios antes de que estos colapsen, además de descubrir los orígenes de Pavi y Nisha envueltos en un misterio.",
+    "cast": [
+        {
+            "name": "Saheli Khan",
+            "character": "Pavi (voice)",
+            "profile_path": "/v7KEBCh275MWmT0j5fxm4fslosD.jpg"
+        },
+        {
+            "name": "Aishwarya 'Aishu' Devan",
+            "character": "Nisha (voice)",
+            "profile_path": "/eRDnTa8yKo0G79j7Z48jeNODRuj.jpg"
+        },
+        {
+            "name": "Major Curda",
+            "character": "Jae (voice)",
+            "profile_path": "/oHkyajLazp64ttgStLcJTY4wTvU.jpg"
+        },
+        {
+            "name": "Akshay Khanna",
+            "character": "Karthik (voice)",
+            "profile_path": "/L2JWyOTwPRLHBLV7xUmDOcRHU3.jpg"
+        },
+        {
+            "name": "Sakina Jaffrey",
+            "character": "Agam (voice)",
+            "profile_path": "/9U6vixMcwkj8aEffy64UqsklHd.jpg"
+        }
+    ],
+    "first_air_date": "2026-10-09",
+    "last_air_date": "2026-10-30",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/efgXMFiHUQ0SjQqW1YJ0wEshevn.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "En el horizonte",
+                    "portada": "/oUaLpR1IbbgPkKz1zg1ZaChZtPy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-akdzipb8gv72.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Hacia la tormenta",
+                    "portada": "/6HJWVFR8VW5k2wHaRYyOTJqXieT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5hybd7fnh5e5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "La orden",
+                    "portada": "/6mDwOsOfCmkLx4YTWqoovnNActE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g7k6w9pld2c3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El sin rostro",
+                    "portada": "/8u6jKsi8Ji3ADeZirJjsp2hGxAk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5r3ofd3qd1t3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "El que quedó atrás",
+                    "portada": "/c67WgteMzY7i9Viz4SDsM3KaSYq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0ic6zyu4kgff.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "La noche de los afligidos",
+                    "portada": "/nrC3KBGWJq1si92nngwiY8te8KG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-83ikiriux2w6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Lo que yace debajo",
+                    "portada": "/yFYxfzNvMEtflYJBG6VSBfgPVQF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-idovxvjgwvsv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Los emisarios (1)",
+                    "portada": "/azQBjHiZ8Nw4Vf7CXhYzXzLw8bR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fpp9wmosv23k.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Los emisarios (2)",
+                    "portada": "/66Gtxm3bSFTVdOCGVikpJQcC9jG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j23ghydmtzyb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Fantasmas y espíritus",
+                    "portada": "/4Uu0oBZzCdMTfNKwcnqf0YuHbly.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bhaw3qq2a5jd.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Batalla de las ruinas",
+                    "portada": "/wucu7hYb06YwoMgqmqa9AOoXZl0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0bqll1m9t6kk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "La cúpula",
+                    "portada": "/56ji8OMkYOeBboe6zcBWi3gdwWx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3nvzka32qk2j.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "El chakra raíz",
+                    "portada": "/ciHPwF8H49Cl01KW8LwlPOJFCtU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-00rkaf9lsgv4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Libro 1: Supervivencia"
+        }
+    ],
+    "added_date": "2026-11-29 00:13:59",
+    "created_at": "2026-11-29 00:13:59",
+    "updated_at": "2026-11-29 00:13:59",
+    "update_states": "No actualizado"
+}
