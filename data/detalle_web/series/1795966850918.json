@@ -1,0 +1,393 @@
+{
+    "id": "1795966850918",
+    "tmdb_id": "52814",
+    "titulo": "Halo",
+    "original_name": "Halo",
+    "imagen": "/jWfllhIlNQYhlkqMxhdIJW8dQwZ.jpg",
+    "backdrop_path": "/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg",
+    "type": "serie",
+    "year": "2022",
+    "etiquetas": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 2,
+    "episodios": 17,
+    "status": "Canceled",
+    "rate": 8.199999999999999289457264239899814128875732421875,
+    "sinopsis": "En el siglo 26, la humanidad tiene que lidiar con una amenaza alienígena conocida como the Covenant (El Pacto). Halo tejerá historias personales repletas de acción, aventura y una enriquecedora visión del futuro. La serie es una historia independiente inspirada en la franquicia del videojuego.",
+    "cast": [
+        {
+            "name": "Pablo Schreiber",
+            "character": "Master Chief, Spartan-117 / John-117",
+            "profile_path": "/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+        },
+        {
+            "name": "Natascha McElhone",
+            "character": "Dr. Catherine Halsey",
+            "profile_path": "/9pxaoasotR1pdCXYSfN1pkm0geO.jpg"
+        },
+        {
+            "name": "Joseph Morgan",
+            "character": "James Ackerson",
+            "profile_path": "/hQrPQ1rDwoKVGyeqt47sUrf17WN.jpg"
+        },
+        {
+            "name": "Shabana Azmi",
+            "character": "Margaret Parangosky",
+            "profile_path": "/gy7DpFaZnpU4XOwBc8jhhE8rYYj.jpg"
+        },
+        {
+            "name": "Christina Bennington",
+            "character": "Cortana",
+            "profile_path": "/xco2FnsnCUWcA13T4qrf6l5w27B.jpg"
+        },
+        {
+            "name": "Natasha Culzac",
+            "character": "Riz-028",
+            "profile_path": "/bZ7Pd4A5IO3uc6ILvwHm04jEbe8.jpg"
+        },
+        {
+            "name": "Olive Gray",
+            "character": "Dr. Miranda Keyes",
+            "profile_path": "/iPq2rKuwO5mSPdAXgLvyhVvUGJ.jpg"
+        },
+        {
+            "name": "Yerin Ha",
+            "character": "Kwan Ha",
+            "profile_path": "/AkEtAVGm0aNSoEYGYFH8KjFZaI7.jpg"
+        },
+        {
+            "name": "Bentley Kalu",
+            "character": "Vannak-134",
+            "profile_path": "/nTl6fkv3qxcBecGshPbDx6KP4gy.jpg"
+        },
+        {
+            "name": "Kate Kennedy",
+            "character": "Kai-125",
+            "profile_path": "/xrPSWHnBVeLxK8i1dLVcOzphx0T.jpg"
+        },
+        {
+            "name": "Charlie Murphy",
+            "character": "Makee",
+            "profile_path": "/AaugO5Qq1Opp3Dv6JuH5ESJYmo9.jpg"
+        },
+        {
+            "name": "Fiona O'Shaughnessy",
+            "character": "Laera",
+            "profile_path": "/zUqAqtbNOJnKPTLHv4706P37b4d.jpg"
+        },
+        {
+            "name": "Cristina Rodlo",
+            "character": "Corporal Talia Perez",
+            "profile_path": "/7AhjmC2bLjgVoW1gJqAlglbayzK.jpg"
+        },
+        {
+            "name": "Danny Sapani",
+            "character": "Jacob Keyes",
+            "profile_path": "/h6goTpKA74Z6ePB2BAEEyQnGtCF.jpg"
+        },
+        {
+            "name": "Jen Taylor",
+            "character": "Cortana (voice)",
+            "profile_path": "/386F6voesqDXsfGOMULPv0HAzrH.jpg"
+        }
+    ],
+    "first_air_date": "2022-03-24",
+    "last_air_date": "2024-03-21",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/6POUWaWa6BCxYlhfcKQ3woNLupv.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Contacto",
+                    "portada": "/zfBMkRvJ1M859881quboW3mnwEr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-c1ippqqfapyb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Sin ataduras",
+                    "portada": "/wsBa3hDCmUg3h7c6h27KqhbhCff.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-krfniiookbcp.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Aparición",
+                    "portada": "/7lVJdxrqk6AJLxZrRuCujbQKTp6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2mkqft9a4zck.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Regreso a casa",
+                    "portada": "/20EcSRmvdQiJcxwXHoBzgGfHmvP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l74oqv4y7aq9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Ajuste De Cuentas",
+                    "portada": "/eAPqbbHFZBrsTcZhxnoWChq2nX4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d2r5ja20q8hl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Consuelo",
+                    "portada": "/9FGGWwBZeN8YrNmcgIyG8QNnJ6T.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y5x6imie8alf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Herencia",
+                    "portada": "/qvt1RzfgEUejE9dWqXjyX3xaQtk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4h39xboehu6x.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Lealtad",
+                    "portada": "/ww9Q1pDeWV0LsOCD6v3uXYaX5SH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7zf1y1sa27yk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Trascendencia",
+                    "portada": "/AkSS0MyRpjbQ6WrOhIwQw4t7Ea8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s06ys8smtdq7.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/hJAHL3lsCmBnOqgNUp3aw8DXHKi.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Santuario",
+                    "portada": "/uCv8zgK3ofjqTMePUMaWenpEEYj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-avj63bgbpm3d.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Sword",
+                    "portada": "/AlITMrGUAiq0PQ3EMdcXanix4r0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-unhpm4l3c5w9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Visegrad",
+                    "portada": "/u5fBfZjr4EfA2vs9h9Mf20ksGc9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n702boxzl58q.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Reach",
+                    "portada": "/v38ILwFzXjF1ULelSyLgfTApxjF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qddw1982cgex.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Aleria",
+                    "portada": "/82jr9i1Mj16QZ8q4ejd4BmOw8ua.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v5sztaevj2u4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Onyx",
+                    "portada": "/EuwvYvTYhxCpIqtdMtP7V3a6zm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0prhvot7leue.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Termópilas",
+                    "portada": "/fXv7OeYXjjPq8Y6QKX8I3YMCVkp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9ujd9ob7nn07.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Halo",
+                    "portada": "/gxpRvWI551hkMLT9U4QNmLJfqzw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qlkcusizuf1b.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        }
+    ],
+    "added_date": "2026-11-29 10:40:50",
+    "created_at": "2026-11-29 10:40:50",
+    "updated_at": "2026-11-29 10:40:50",
+    "update_states": "No actualizado"
+}
