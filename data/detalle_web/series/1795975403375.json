@@ -1,0 +1,546 @@
+{
+    "id": "1795975403375",
+    "tmdb_id": "94997",
+    "titulo": "La casa del dragón",
+    "original_name": "House of the Dragon",
+    "imagen": "/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
+    "backdrop_path": "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+    "type": "serie",
+    "year": "2022",
+    "etiquetas": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 3,
+    "episodios": 26,
+    "status": "Returning Series",
+    "rate": 8.4000000000000003552713678800500929355621337890625,
+    "sinopsis": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
+    "cast": [
+        {
+            "name": "Matt Smith",
+            "character": "Prince Daemon Targaryen",
+            "profile_path": "/wxMdHj4UA6LgIU5MiA7CKySZeVU.jpg"
+        },
+        {
+            "name": "Emma D'Arcy",
+            "character": "Queen Rhaenyra Targaryen",
+            "profile_path": "/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg"
+        },
+        {
+            "name": "Olivia Cooke",
+            "character": "Queen Alicent Hightower",
+            "profile_path": "/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
+        },
+        {
+            "name": "James Norton",
+            "character": "Lord Ormund Hightower",
+            "profile_path": "/9aoZjSVw6jTvV4ioi7KdH1wfgC2.jpg"
+        },
+        {
+            "name": "Steve Toussaint",
+            "character": "Lord Corlys 'The Sea Snake' Velaryon",
+            "profile_path": "/9rJafPDkQP8YuLy9iY5v19ZfMIW.jpg"
+        },
+        {
+            "name": "Fabien Frankel",
+            "character": "Ser Criston Cole",
+            "profile_path": "/nXh1h7KbdeZc41ucwGhzp1cOMnd.jpg"
+        },
+        {
+            "name": "Matthew Needham",
+            "character": "Lord Larys 'Clubfoot' Strong",
+            "profile_path": "/sZHT2xFtnBawU3DoaWZACSv15gX.jpg"
+        },
+        {
+            "name": "Sonoya Mizuno",
+            "character": "Mysaria 'The White Worm'",
+            "profile_path": "/WVROOHuk6G6QgVe0pU8R2i1fsE.jpg"
+        },
+        {
+            "name": "Tom Glynn-Carney",
+            "character": "King Aegon II Targaryen",
+            "profile_path": "/jJ3KqUW8ySGBwHXOCN3x2Wxjm5W.jpg"
+        },
+        {
+            "name": "Ewan Mitchell",
+            "character": "Prince Aemond Targaryen",
+            "profile_path": "/v1PqysDnx5umfA2DqGyjwuAxc9C.jpg"
+        },
+        {
+            "name": "Harry Collett",
+            "character": "Prince Jacaerys 'Jace' Velaryon",
+            "profile_path": "/nDF4XWPBM5tGzOIHTMMWrTmWQRn.jpg"
+        },
+        {
+            "name": "Phia Saban",
+            "character": "Queen Helaena Targaryen",
+            "profile_path": "/fBkNrVyKbsNBTnVxTZWhmVqXznA.jpg"
+        },
+        {
+            "name": "Bethany Antonia",
+            "character": "Lady Baela Targaryen",
+            "profile_path": "/iSFmjIFFDYy8ld0oPSHV3zjFXuH.jpg"
+        },
+        {
+            "name": "Jefferson Hall",
+            "character": "Lord Jason Lannister / Ser Tyland Lannister",
+            "profile_path": "/rUhREsWITBvyoPdLiPJOadAwRYq.jpg"
+        },
+        {
+            "name": "Abubakar Salim",
+            "character": "Alyn of Hull",
+            "profile_path": "/cUddJiPnCTDDOBuk7jTmLsiODMb.jpg"
+        }
+    ],
+    "first_air_date": "2022-08-21",
+    "last_air_date": "2026-08-09",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/rFR9zkcdmMFb47kPSi51QikFIOc.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Los herederos del Dragón",
+                    "portada": "/3oumSnkavc4pcMFvPbgWDUTclNb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7ny4vvdwblcm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "El Príncipe Canalla",
+                    "portada": "/vJfVCJ3ZgVUfbUZBoeHdLVeJzjL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pygtc8rwwmhu.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "El segundo de su nombre",
+                    "portada": "/fP1HCPFgwfXCcGHhjhgf0sndWAH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rslylbr3nv9l.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El rey del mar Angosto",
+                    "portada": "/seAT8vNFXl0p2pfvyMWkTMOOHVE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uiw0o5mzxv7b.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Iluminamos el camino",
+                    "portada": "/8kgv0QAfICMGPqDD2dQvO9TR3AD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xtqbgs2qa73x.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "La princesa y la reina",
+                    "portada": "/lcBTDoCkBTJAdi8VagMQdzB6RYi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y3432llylgdl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Marcaderiva",
+                    "portada": "/4Lt8XaiyEkcSx0SRhn4GvhrzjHS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-usi6vjeyw31p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "El señor de las mareas",
+                    "portada": "/usZEKEHEn8o8FTBW7ksY2raH1zQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5rh0z1vh2tiy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "El consejo verde",
+                    "portada": "/pbW20bj0hDFeRktA25ekLlj9tr6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wy3wfrb1349x.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "La reina negra",
+                    "portada": "/yt0vxevGHtSug3xxxEGCAk2XY1i.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iybnkjr1atmk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/edxFpmWxUpNtm12JmulxjIOdz0c.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Hijo por hijo",
+                    "portada": "/s0OUOQKhFdshcwWEMkNKogOOWd4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qsot3e9qy5l9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Rhaenyra la Cruel",
+                    "portada": "/plVChbDtiWCZowdqiKThSXZaWYa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aloij9qh7k4r.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "El molino ardiente",
+                    "portada": "/p0qHRRhD8QOONaxJBzUewTRWADO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ccm1l6ssjjq2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "El Dragón Rojo y el Dorado",
+                    "portada": "/qaTbcOomj6HjQ0Drp1nOOMYB5Sa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wyyelkhd1wbg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Regente",
+                    "portada": "/5IDHh8l7c0vKIkv8yfGa3cuw0mX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e6wda4cb88rm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "El populacho",
+                    "portada": "/1FlyDQeT7YgioXvxA1eKnLLwsvG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vemhs2cjca7d.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "La cosecha roja",
+                    "portada": "/zFVKfRjSiqbG496WpEnPCiu7z3B.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ejkw3mq5n8da.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "La mujer que debía reinar",
+                    "portada": "/5uPNUzLsjw3RP7ZCB61mKidVQOj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-77di1vud68rp.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/tmlOPLGUmjyBOaXQDD4Ap1BSlt0.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "Sal y mar, fuego y sangre",
+                    "portada": "/oVawK97dRbB7zeMaC44SjXQgUr1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bpjjt29qufyk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Desembarco de la Reina",
+                    "portada": "/6qXcvZEnD9InL1itud7eK88CDzC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-itw80ec3vwzx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Rhaenyra triunfante",
+                    "portada": "/rtSucmBIzQPcBejfWXqRC8ElcEQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lltw5lm4mupe.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Ladera",
+                    "portada": "/kcKcglqhlje5zqIadRQgc7tvWMN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6vh1o7ijf5pg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Ni doblegado ni roto",
+                    "portada": "/trmxI19SM9arfcd4Petr5sJXrGd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-82x7vlqzkqt6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Hombres sin rostro",
+                    "portada": "/6nU7pbPWspOKjud544KV2VEamUe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qzeuhgvdvgz7.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "El dragón en invierno",
+                    "portada": "/cBsXy1Jxoun2H5mYKkzNkUysoni.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lzq3k62taddo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "Las traiciones de Ladera",
+                    "portada": "/3307RKThwUvOoa0h8nhbMYZNpEd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k9llsmjmtzm5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 3"
+        }
+    ],
+    "added_date": "2026-11-29 13:03:23",
+    "created_at": "2026-11-29 13:03:23",
+    "updated_at": "2026-11-29 13:03:23",
+    "update_states": "No actualizado"
+}
