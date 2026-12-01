@@ -1,5 +1,26 @@
 [
     {
+        "id": "1796101555857",
+        "tmdb_id": "580",
+        "titulo": "Star Trek: Espacio profundo nueve",
+        "imagen": "/vE6138ykaEXQkCSEHyuBIgfGlUZ.jpg",
+        "type": "serie",
+        "year": "1993",
+        "etiquetas": [
+            "Sci-Fi & Fantasy",
+            "Action & Adventure",
+            "Drama"
+        ],
+        "rate": 7.9000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-01 00:05:55",
+        "created_at": "2026-12-01 00:05:55",
+        "updated_at": "2026-12-01 00:06:01",
+        "update_states": "No actualizado",
+        "temporadas": 6,
+        "episodios": 148,
+        "status": "Ended"
+    },
+    {
         "id": "1796101319613",
         "tmdb_id": "2723",
         "titulo": "Samurai Jack",
