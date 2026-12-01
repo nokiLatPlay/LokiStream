@@ -1,5 +1,28 @@
 [
     {
+        "id": "1796101249519",
+        "tmdb_id": "2228",
+        "titulo": "Pinky y Cerebro",
+        "imagen": "/8vOh5PAM3BUSXN0ZYbavhe6U3C2.jpg",
+        "type": "serie",
+        "year": "1995",
+        "etiquetas": [
+            "Animación",
+            "Comedia",
+            "Familia",
+            "Sci-Fi & Fantasy",
+            "Kids"
+        ],
+        "rate": 7.70000000000000017763568394002504646778106689453125,
+        "added_date": "2026-12-01 00:00:49",
+        "created_at": "2026-12-01 00:00:49",
+        "updated_at": "2026-12-01 00:00:54",
+        "update_states": "No actualizado",
+        "temporadas": 3,
+        "episodios": 65,
+        "status": "Ended"
+    },
+    {
         "id": "1796101170877",
         "tmdb_id": "33217",
         "titulo": "La joven Liga de la Justicia",
