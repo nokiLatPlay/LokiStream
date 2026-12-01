@@ -1,0 +1,278 @@
+{
+    "id": "1796100976748",
+    "tmdb_id": "261579",
+    "titulo": "Secret Level",
+    "original_name": "Secret Level",
+    "imagen": "/bjwHrZKREhL4VbCQP5x3LUPolQ5.jpg",
+    "backdrop_path": "/ig8RyPKbHsueuFDIFVXIlqNCcCq.jpg",
+    "type": "serie",
+    "year": "2024",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 1,
+    "episodios": 15,
+    "status": "Returning Series",
+    "rate": 7.4000000000000003552713678800500929355621337890625,
+    "sinopsis": "Serie antológica animada para adultos con historias originales ubicadas en los mundos de algunos de los videojuegos más queridos del planeta. De las mentes creativas tras LOVE, DEATH & ROBOTS, cada uno de los 15 episodios es una celebración de los juegos y los jugadores.",
+    "cast": [],
+    "first_air_date": "2024-12-10",
+    "last_air_date": "2024-12-17",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/vp1136OQ2mEp2KsEJrZDlXPMk8j.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Dungeons & Dragons: La cuna de la reina",
+                    "portada": "/aXARYuv0ud1pY3vrVnYaIWV0jX9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k9wrvk15fxi9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Sifu: Toda una vida",
+                    "portada": "/njbNZISOfbQznEUUMHAT89E2uYH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5ww9ug0lpfkb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "New World: El rey que fue y será",
+                    "portada": "/Ak8R6xbIQ5a7usseQuT6yQmBthH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b2c1nirubm2q.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Unreal Tournament: Xan",
+                    "portada": "/yM0u46C7VYDQnzs09g1x3sRZREu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w7hjz6zzsmox.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Warhammer 40 000: Y no conocerán el miedo",
+                    "portada": "/8rVRCKC7STJDm8qaFsfa5iLVllP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jzshc6rhbe26.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "PAC-MAN: Círculo",
+                    "portada": "/fgDnTLOT3kOJjBrHJaavmCuRGIZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zzhygb3h15w4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Crossfire: Buen conflicto",
+                    "portada": "/u5IZe5K81ZJGpsT2LVTMXdw10p8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-32f9oh718vgg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Armored Core: Gestión de recursos",
+                    "portada": "/3nXxcWBUoAGeB7js2KsI6Uidd9Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ql3favuiyx31.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "The Outer Worlds: Dime con quién andas",
+                    "portada": "/5sIzTSfrnluqRSXV4sbWLSwhmtj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-13vui676je2f.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Mega Man: Inicio",
+                    "portada": "/qZnoMUoG240o7GXDeSQJO624RSz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-94e772oylfpv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Exodus: Odisea",
+                    "portada": "/pqe5j8eYQJgYJInamqcIMJfMssY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y1zrdzgwpmwk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Spelunky: Recuento",
+                    "portada": "/uiG9ZDBuNXT3GNhlAvos14e5e8M.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h0xe5vkg3e5h.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Concord: La historia de la implacable",
+                    "portada": "/yKlOU6784G2FA1MRPuT6EsSMoo8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hd66wo587hos.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Honor of Kings: La naturaleza de todas las cosas",
+                    "portada": "/6njcD3TIwoyMaGET33ClVNm4Hnp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rd4sv37qfdfm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Playtime: Cumplimiento",
+                    "portada": "/A0eSztjkZpxf6YOSDluXnFdn3RK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8zobhi83chsi.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-11-30 23:56:16",
+    "created_at": "2026-11-30 23:56:16",
+    "updated_at": "2026-11-30 23:56:16",
+    "update_states": "No actualizado"
+}
