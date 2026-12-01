@@ -1,0 +1,1671 @@
+{
+    "id": "1796101170877",
+    "tmdb_id": "33217",
+    "titulo": "La joven Liga de la Justicia",
+    "original_name": "Young Justice",
+    "imagen": "/qYA2o1y67stEBAkQLRwbpGWHxTQ.jpg",
+    "backdrop_path": "/pOKcw45cAMPu8DN7E3bN5FEvxM3.jpg",
+    "type": "serie",
+    "year": "2010",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 4,
+    "episodios": 98,
+    "status": "Canceled",
+    "rate": 8.4000000000000003552713678800500929355621337890625,
+    "sinopsis": "Re-imaginación de la franquicia Teen Titans, presentando superhéroes en su etapa como adolescentes lidiando además de con supervillanos, con problemas típicos de su edad.",
+    "cast": [
+        {
+            "name": "Jesse McCartney",
+            "character": "Dick Grayson / Robin / Nightwing (voice)",
+            "profile_path": "/4Amtwnuh5eaGOMcl3NMHJXyRbrg.jpg"
+        },
+        {
+            "name": "Khary Payton",
+            "character": "Kaldur'ahm / Aquaman (voice)",
+            "profile_path": "/4PgEGuAb2KkaRb7P9PdK40pPeVH.jpg"
+        },
+        {
+            "name": "Nolan North",
+            "character": "Conner Kent / Superboy (voice)",
+            "profile_path": "/gb499KZIoBTZnKCGKE4zwzlcfSe.jpg"
+        },
+        {
+            "name": "Danica McKellar",
+            "character": "M'gaan M'orzz / Megan Morse / Miss Martian (voice)",
+            "profile_path": "/qVasJ8uKtvrntIXaPylneLW3ykf.jpg"
+        },
+        {
+            "name": "Stephanie Lemelin",
+            "character": "Artemis Crock / Artemis / Tigress (voice)",
+            "profile_path": "/9PTCuHtpejxzK1MAw0hzQvJpHee.jpg"
+        },
+        {
+            "name": "Greg Cipes",
+            "character": "Garfield Logan / Beast Boy (voice)",
+            "profile_path": "/x6kE9Ox4sR3HnrF6qtnjGNgujzV.jpg"
+        },
+        {
+            "name": "Lacey Chabert",
+            "character": "Zatanna Zatara / Zatanna (voice)",
+            "profile_path": "/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg"
+        },
+        {
+            "name": "Denise Boutte",
+            "character": "Raquel Ervin / Rocket (voice)",
+            "profile_path": "/xDStDy0ecMRy76CWOdWj90oRIEz.jpg"
+        }
+    ],
+    "first_air_date": "2010-11-26",
+    "last_air_date": "2022-06-09",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Día de la Independencia",
+                    "portada": "/lMIIv0YPrbCgkQmAUqZNm0HbZw3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-am93jrihfvz0.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Fuegos artificiales",
+                    "portada": "/l0it1ftVsJHP4N34A865Z0E95fS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1aoqeqn2uuqn.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Bienvenidos a Happy Harbor",
+                    "portada": "/g33Nuxw0lRjmZHDk1wUgf2lZbcg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yn1yzjnds990.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Zona de entrada",
+                    "portada": "/9J040mDC2Lrajpq2MpQyygib3mi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6sevv9pfkaxm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Aprendizaje",
+                    "portada": "/p139g0jE50eVNTUHhUT5vfTRbzc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-99g8uhhrdv58.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Infiltrado",
+                    "portada": "/ah47UB5pd1hrXZ60Ss1sOCbeJhV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xq4ppjqlicyy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Incredulidad",
+                    "portada": "/vvnsHCID7u6XoVUmcs7y7VBhG0f.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4rc6di251k4c.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Tiempo de reflexión",
+                    "portada": "/iezyUQB2Jj8dmh9UHtpGhgYS4KZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-klxy6ihnfa9a.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Amnesia",
+                    "portada": "/6aJv1mMzbS6X8SQVSt87V1sHBfJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cwl7sn3xdzjm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Objetivos",
+                    "portada": "/swRYWxAQ28AmEfRknVYkBdH6Pxh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bxjrlct0dzjx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Terrores",
+                    "portada": "/c8souJBKq7vuvDTzF8vGvFIwGmR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ap0j51irxu3q.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "En la retaguardia",
+                    "portada": "/aT50LbOaDxvIAyYRrSCYxNPjGRO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6cmem444fgtt.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Macho alfa",
+                    "portada": "/aiNljjTojvkVHPxzRmckVghPtYV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p4c0kd9q3hek.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Revelación",
+                    "portada": "/d6pEyx19LYlFzbEKMW4CUbTZg4o.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-odrumnd2qym1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Humanidad",
+                    "portada": "/jF81w2GmsVSZVmdsCdOoiJ9W1SZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kitbup4w5qgv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "A prueba de fallos",
+                    "portada": "/zaIqwCqpieWkJ50umvjmdzPQtoK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xpnq1imnbnd2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "Trastornado",
+                    "portada": "/nDkfB7efCtKR7UyVXWT7s0D5mgN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-97ed5aqphb4p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Secretos",
+                    "portada": "/w3m9zKBWv7u9MWwViaul0T8wbKe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dsj4xhe6g5ub.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Extraviado",
+                    "portada": "/d6D0LkYV4gelIlD8Vf5HLrI4xGu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7xvepb847tsg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Sin corazón",
+                    "portada": "/A0xbCwhTVgqsWCW4YYV5uCUds8s.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rfc2qwedrkd4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Imagen",
+                    "portada": "/uoapcpqyM5v8VGUaEkRUjL03BO5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x52qiwzwvswo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Agendas",
+                    "portada": "/dLec6dOOgGw7yomf6Crs11XNiYf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jh5j6dk4947f.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Inseguridad",
+                    "portada": "/uvYlNmY2HW1ZoXxJeMTvJe3PsTP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ykckgex9byh5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Representación",
+                    "portada": "/g3L7f8vZAkl22zsHLocmoQ0ySWP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iodnr31zacdm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Sospechosos habituales",
+                    "portada": "/68XYsY3R9TmX5akxq1IllBVgf66.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h6u9w3b7y04h.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "Viejo conocido",
+                    "portada": "/7BGv3xyxxk53F4sH2PVmOuyLjdf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3h027zuaovk8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/ufu4g1s98H0Q5NbsEdoTct44IUW.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Feliz Año Nuevo",
+                    "portada": "/vQ6phdn6Z7H8aKJiEHQVlOgJjxM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tqbxnlk86tb2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Terrícolas",
+                    "portada": "/hk3HtXE0DlC2Q0ncT4FJzkkjXUq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6md8ueczprs4.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Alienados",
+                    "portada": "/sNzWlmIwlueLt6MM8KI21RFG9In.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3tm89xen1s1s.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Salvación",
+                    "portada": "/acXCzmE26QmdmgOmtFKu1zvzIPL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-646igvos8pac.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Por debajo",
+                    "portada": "/lRn5twnNu8dxrqAHwDClNlUZAVm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tknbdiut1zyf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Linaje",
+                    "portada": "/eqFHrcXDdMKMrRda6wkoF9KEe39.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b7ypk2lr3kxb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Profundidades",
+                    "portada": "/nXIktKdAoA94mRBFakTUQL6LSpb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jyhm49e1cm9l.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Satisfacción",
+                    "portada": "/yNm9ZAa6kh2NXDSDriaV6A5MKDa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x6f97v7s6n0w.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "La oscuridad",
+                    "portada": "/w1QHyQqqKXLnYECbQaQbPXp6jgJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hbw7sej7c0l3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Antes del amanecer",
+                    "portada": "/ybjSbpjTDXGQWWgBvOhpvItOWxG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kapdirtqrjga.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Arrinconado",
+                    "portada": "/bmhfECV6k9dhzxsPuA1rQgrs231.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4mganc2pz4ka.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Sin máscara",
+                    "portada": "/6d9w02OgkY0xC87ZtyVVvxkCRAB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f04vzkyo2uzf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Arreglado",
+                    "portada": "/1AN1zXMCmu51UTKE9CYNM31vIHK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xp5jy6txlhr2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E14",
+                    "episode_number": 14,
+                    "nombre": "Prisioneros",
+                    "portada": "/aflspgrCmmLJfxOElyxAp89zjy9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r7l1zjviwcqa.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E15",
+                    "episode_number": 15,
+                    "nombre": "Guerra",
+                    "portada": "/yOlwVx9DrPxuqA9pSjm3uOx91WK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ak2y2mudqkx6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E16",
+                    "episode_number": 16,
+                    "nombre": "Complicaciones",
+                    "portada": "/lAUAqJrQ4SshjEeRMZrsN9c1Izq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2qhuutkzbefl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E17",
+                    "episode_number": 17,
+                    "nombre": "La cacería",
+                    "portada": "/cLEiBHzhasXFwe7dW9BDiMqyND1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-od8hd0td6rpe.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E18",
+                    "episode_number": 18,
+                    "nombre": "Intervención",
+                    "portada": "/5L8QqSXUFqRN8Jta9Wk98CuEIRE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yjojabwplkzf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E19",
+                    "episode_number": 19,
+                    "nombre": "Cumbre",
+                    "portada": "/rPWoIH8n3XTTktQe5HxNNLXeTDt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-48zntrte7eex.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E20",
+                    "episode_number": 20,
+                    "nombre": "Fin del juego",
+                    "portada": "/myQxeSgcma4rrfxK4WVg95VCZuI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3mb2grqg65wv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2: Invasión"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/pZ7THWqRIAfr4n3nQLVCprRKX6A.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "A todos los príncipes",
+                    "portada": "/gorAhQMHKcJnJMfttl58cbsRjDx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qnosr091x6g0.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Nosotros, la realeza",
+                    "portada": "/71uL7zfxfwnFOf158Yhl71QGgNC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9dblimmv1juq.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Amenaza ilustre",
+                    "portada": "/eUGNzQcrLZb4wjF45ZLtroVc9Qw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m0nx805l7qk1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Seguridad privada",
+                    "portada": "/gDpwUkQzMlwvkxgn0q808744VtM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ez7g8sp8brin.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Misión distante",
+                    "portada": "/zXaQbCgPCCnl3HdrwDKYadyuQjm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2rk9cnxa89xm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Operación de rescate",
+                    "portada": "/lbHeY8BQa1SxBtKNtruFDwLQyiz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1m8xd7b8b5i9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Evolución",
+                    "portada": "/aqlwe7dxBef29JRj8dUpKcj0yI5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qgxk7z0d7wjw.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "Tríptico",
+                    "portada": "/1yDPjSG0m45XdGgWOIQEYal43fQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dxj0thvxu25p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Incendios caseros",
+                    "portada": "/8SY4NBY2bZGMjL7hukVEcyOaoKW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zpbyoajl02ei.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "Seres humanos exepcionales",
+                    "portada": "/xhYqjMKoCpB19BH1uc9MVwQP50C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hrdjcbf648h5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "Otro fenómeno",
+                    "portada": "/wgdyzYNtkUool0KRjtl6evheG5H.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hzyo2w7ap4ya.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Monos de pesadilla",
+                    "portada": "/4lTP0g3VFzKf5N2n4C6C3keSnEy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4l945lk370zv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "Héroes verdaderos",
+                    "portada": "/xzHBApi46MtFJv7QTWAl2z8zZcP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q7ofv2psi8ec.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E14",
+                    "episode_number": 14,
+                    "nombre": "Influencia",
+                    "portada": "/97e0y5aoRSW7zXePSFJPgZ0AtMe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3xy0zj0ksi0v.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E15",
+                    "episode_number": 15,
+                    "nombre": "Leverage",
+                    "portada": "/zHgKgwPOjyW5ooHDQJ2qtaDwphc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4a7f3sd95lfo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E16",
+                    "episode_number": 16,
+                    "nombre": "Ilusión de control",
+                    "portada": "/ycSMjJbkvpZ6nYsYG3JebktbxEi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zz4b6b0s1rkf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E17",
+                    "episode_number": 17,
+                    "nombre": "Primera impresión",
+                    "portada": "/vKsye9kI3f9ulrmBtAkFW7wjbTQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rgl5wrpdrrhc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E18",
+                    "episode_number": 18,
+                    "nombre": "Advertencia temprana",
+                    "portada": "/zqQwrbHCho3BBJIHqFYI7oWaJi6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qu5tf3spsney.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E19",
+                    "episode_number": 19,
+                    "nombre": "Sabiduría ancestral",
+                    "portada": "/4I1IbvjF4xPsvAfGh0tv7lCpTFc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1hsd2abl1so7.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E20",
+                    "episode_number": 20,
+                    "nombre": "Conversaciones tranquilas",
+                    "portada": "/pVCPvVI81gwXi4oMZ3VneUx7vYW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-90vgczz1bbu0.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E21",
+                    "episode_number": 21,
+                    "nombre": "Factores desconocidos",
+                    "portada": "/ppA6C3j2jRugoEijIcgx6Eie3Sq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mswbn0ww5noi.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E22",
+                    "episode_number": 22,
+                    "nombre": "Patologías antisociales",
+                    "portada": "/xI3iaHYBj650m0kBa04Xor1Katl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4gaemk8wg89p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E23",
+                    "episode_number": 23,
+                    "nombre": "Término",
+                    "portada": "/37R088cd063vp02WX2n3HEhRANr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9g8ssa4evorj.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E24",
+                    "episode_number": 24,
+                    "nombre": "En la brecha",
+                    "portada": "/mNgrJn0duWaUdQff7nXtXjfING9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-06agh5nsrfm6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E25",
+                    "episode_number": 25,
+                    "nombre": "Abrumado",
+                    "portada": "/c2OKN7cNHzsu6MXkI0LZzcEOjxf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fzzmuabbdlr6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E26",
+                    "episode_number": 26,
+                    "nombre": "Nunca más",
+                    "portada": "/9DCwaniE7PVyYRsJcOEFcSNhknY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-olf7y198jcca.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 3: Forasteros"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/uV75k4z66w7BSc10viWeXBK5yW5.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/eqmpINsUhWpy7CLNtl2G7viROrt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vw9ohlrd9cdc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/jO5McGq9llDifFyKd5ZxQFZoxAQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-alzgy1urta1g.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/dpnzB2wFHm4QAPa6rBKXlvHgs0F.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zc12b57trvsc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/uOutHpzWmtlrUCfCY2uddbr7K99.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cjc6buq820p1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/zcdPQFUvveJZ1Nc37mpFUXW1eET.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q7ndxnrxhg7k.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/gdnUuKXw41gj1f8OrMJYcrc95dt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x9jtt7v0h27v.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/ykiP02cUOVsukaM2bKWTB5MaeTY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sbyqe0o0b98q.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/1VBkirv08oHzhmHRSw4xw6Ryn2G.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ahpuyqy9w1ft.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/3ceRVgFCdvvbZQscWhPbqdomiNF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wwsiswip16yy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/axc9UNARVMFZxePq3UGmo8O8fuC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d7211tsehb6z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/l4vcAh0epJfDCtnm2pNh0b2Rw7a.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-frm1emblh3d3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/ylrj7qGTQnrnteO498hclKM2GXq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r3wuy2of3ell.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/5xr9St1GHJK23x5IOHtyeqUVs3E.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ub5i08lf4ijf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E14",
+                    "episode_number": 14,
+                    "nombre": "Episodio 14",
+                    "portada": "/7SivECbuqVS5su3LuvKDy8zC9FJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i8o6x0gm0wro.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E15",
+                    "episode_number": 15,
+                    "nombre": "Episodio 15",
+                    "portada": "/yuBsvKNN2cAFwxgYoBP0u9GkGkJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7xto81vo1vju.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E16",
+                    "episode_number": 16,
+                    "nombre": "Episodio 16",
+                    "portada": "/vhlMFI4OucgtlApwlBqPUf18WOm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hccfp9h3q9ia.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E17",
+                    "episode_number": 17,
+                    "nombre": "Episodio 17",
+                    "portada": "/mf2uQquKQcAeWYHyMIrWkf3cybH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oqtlbvro1d5z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E18",
+                    "episode_number": 18,
+                    "nombre": "Episodio 18",
+                    "portada": "/vRDVcwybVmpPrr7n6obzpLsPhG1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-u2cp1dfdqe92.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E19",
+                    "episode_number": 19,
+                    "nombre": "Episodio 19",
+                    "portada": "/tWWLu1sWfzDfMrIQdrxUYG6RbC8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pw0ieb0oqam1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E20",
+                    "episode_number": 20,
+                    "nombre": "Episodio 20",
+                    "portada": "/8nphlQaEHVutAQw2wkwt6D9tWDy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-81aokciek06i.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E21",
+                    "episode_number": 21,
+                    "nombre": "Episodio 21",
+                    "portada": "/agvyPDzhQFWTod0NMB5vuLcyeXJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ukz6853g4r21.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E22",
+                    "episode_number": 22,
+                    "nombre": "Episodio 22",
+                    "portada": "/kvIDudZUcghR2qlhZas6c6IQLGx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cpqt79hdawnx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E23",
+                    "episode_number": 23,
+                    "nombre": "Episodio 23",
+                    "portada": "/hMSq4ZgQcJGnlP2R8ejqlYoAw4I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d8wefah192kx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E24",
+                    "episode_number": 24,
+                    "nombre": "Episodio 24",
+                    "portada": "/4ThPLpfemxBiew1tGCoktCyw2JB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6g77rk4bu2go.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E25",
+                    "episode_number": 25,
+                    "nombre": "Episodio 25",
+                    "portada": "/bGxARSZUuDbgkX03TzrXSXcHgNJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eb8qtjcm3dkh.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E26",
+                    "episode_number": 26,
+                    "nombre": "Episodio 26",
+                    "portada": "/aIrFAxd14cA3vf0ieShje23KedZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cui2xkng4nnl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 4: Espectros"
+        }
+    ],
+    "added_date": "2026-11-30 23:59:30",
+    "created_at": "2026-11-30 23:59:30",
+    "updated_at": "2026-11-30 23:59:30",
+    "update_states": "No actualizado"
+}
