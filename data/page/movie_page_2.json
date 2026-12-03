@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796277098164",
+        "tmdb_id": "76163",
+        "titulo": "Los mercenarios 2",
+        "imagen": "/nnx0puR1AvuYH4iAg0WHH1QcYzE.jpg",
+        "type": "movie",
+        "year": "2012",
+        "etiquetas": [
+            "Acción",
+            "Aventura",
+            "Suspense"
+        ],
+        "rate": 6.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-03 00:51:38",
+        "created_at": "2026-12-03 00:51:38",
+        "updated_at": "2026-12-03 00:51:40",
+        "update_states": "No actualizado",
+        "calidad": [],
+        "status": "Released"
+    },
+    {
         "id": "1796277045405",
         "tmdb_id": "49021",
         "titulo": "Asesinos de élite",
