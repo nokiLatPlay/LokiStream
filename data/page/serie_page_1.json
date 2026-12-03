@@ -1,5 +1,26 @@
 [
     {
+        "id": "1796274789236",
+        "tmdb_id": "387",
+        "titulo": "Bob Esponja",
+        "imagen": "/7nCFpzcQ6pQttxCdvcKfjHkY9bE.jpg",
+        "type": "serie",
+        "year": "1999",
+        "etiquetas": [
+            "Animación",
+            "Comedia",
+            "Familia"
+        ],
+        "rate": 7.70000000000000017763568394002504646778106689453125,
+        "added_date": "2026-12-03 00:13:09",
+        "created_at": "2026-12-03 00:13:09",
+        "updated_at": "2026-12-03 00:13:18",
+        "update_states": "No actualizado",
+        "temporadas": 15,
+        "episodios": 320,
+        "status": "Returning Series"
+    },
+    {
         "id": "1796101637582",
         "tmdb_id": "259819",
         "titulo": "Rooster Fighter",
