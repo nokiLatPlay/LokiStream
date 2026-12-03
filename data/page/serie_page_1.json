@@ -1,5 +1,27 @@
 [
     {
+        "id": "1796275053231",
+        "tmdb_id": "1996",
+        "titulo": "Los Picapiedra",
+        "imagen": "/aLAGnSe7XCTTIXHlsbkTbtLEjG3.jpg",
+        "type": "serie",
+        "year": "1960",
+        "etiquetas": [
+            "Familia",
+            "Animación",
+            "Comedia",
+            "Kids"
+        ],
+        "rate": 7.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-03 00:17:33",
+        "created_at": "2026-12-03 00:17:33",
+        "updated_at": "2026-12-03 00:17:37",
+        "update_states": "No actualizado",
+        "temporadas": 6,
+        "episodios": 164,
+        "status": "Ended"
+    },
+    {
         "id": "1796274918237",
         "tmdb_id": "3854",
         "titulo": "El Espectacular Spiderman",
