@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796276541513",
+        "tmdb_id": "10483",
+        "titulo": "Death Race: La carrera de la muerte",
+        "imagen": "/bPvd43SWgCh6AED73XRsFoBVPwi.jpg",
+        "type": "movie",
+        "year": "2008",
+        "etiquetas": [
+            "Acción",
+            "Suspense",
+            "Ciencia ficción"
+        ],
+        "rate": 6.29999999999999982236431605997495353221893310546875,
+        "added_date": "2026-12-03 00:42:21",
+        "created_at": "2026-12-03 00:42:21",
+        "updated_at": "2026-12-03 00:42:23",
+        "update_states": "No actualizado",
+        "calidad": [],
+        "status": "Released"
+    },
+    {
         "id": "1796276432763",
         "tmdb_id": "9759",
         "titulo": "Cellular",
