@@ -1,0 +1,469 @@
+{
+    "id": "1796274918237",
+    "tmdb_id": "3854",
+    "titulo": "El Espectacular Spiderman",
+    "original_name": "The Spectacular Spider-Man",
+    "imagen": "/957mnVq6w3xIZwhO1isb4RWPatr.jpg",
+    "backdrop_path": "/fypGcrQCyb9vQ7L8AM6PHCjQSBC.jpg",
+    "type": "serie",
+    "year": "2008",
+    "etiquetas": [
+        "Action & Adventure",
+        "Animación",
+        "Kids",
+        "Familia"
+    ],
+    "temporadas_count": 2,
+    "episodios": 26,
+    "status": "Canceled",
+    "rate": 8.5999999999999996447286321199499070644378662109375,
+    "sinopsis": "La serie presenta a Peter Parker como un estudiante de preparatoria que en meses recientes ha adquirido los poderes y la identidad de Spider-Man.  Sus mejores amigos son Harry Osborn y Gwen Stacy, y mas adelante conoce a Mary Jane Watson.\n\nObtiene su primer empleo en el diario \"Daily Bugle\" dirigido por J. Jonah Jameson, e intenta conseguir algo de dinero para ayudar a su tia May.\n\nMientras debe lidiar con los problemas tipicos de todo adolecente y combatir el crimen en la Ciudad de New York.",
+    "cast": [
+        {
+            "name": "Josh Keaton",
+            "character": "Peter Parker / Spider Man (voice)",
+            "profile_path": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg"
+        }
+    ],
+    "first_air_date": "2008-03-08",
+    "last_air_date": "2009-11-18",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/957mnVq6w3xIZwhO1isb4RWPatr.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Supervivencia del más apto",
+                    "portada": "/ugyEeXEMrxchzW0DRnGnVQKSbxl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3fdno8bov9ft.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Interacciones",
+                    "portada": "/rGgJQMVfDJEyJZJtqr0mjwUKVZu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3of98tpffpbx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Seleccion natural",
+                    "portada": "/rxVzbEp3hjiT5Guy6jpeEGIe1De.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-962s97fj1y79.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Las fuerzas del mercado",
+                    "portada": "/7jyA4IQPWE9YfpoTZKrgvneqfU4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ryjxn0bu77ip.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Competencia",
+                    "portada": "/5vRqa92412pWxRvbUqUXhLpN9x1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kz076ayc29g1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "La mano invisible",
+                    "portada": "/3ohvK00RTfHdZ1XsnVPPlNL8cl0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zgspsdweazu2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Catalizadores",
+                    "portada": "/wfsZUVdgM8BNxphkBrG31VwJgzp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1l7s8wsrm4lo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Reacción",
+                    "portada": "/dkL7IiKh26MyzmKUs7NbW6uprO0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a64n2o33qrps.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "El principio de incertidumbre",
+                    "portada": "/aqV6QSw6Tt0RzSg66wfEqyV7jfG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dx9x27qwzlzh.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Persona",
+                    "portada": "/biwadRRR2FpYfsFinfSXW5BTb7L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sga2jsjiv4rm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Terapia de grupo",
+                    "portada": "/qDNAEXWqdAp6UGjLEQK9hKfMFsV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-92auoh9mf45k.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Intervención",
+                    "portada": "/fDw6w6UdYxu9uE3vCkN4xBVUFiH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-prhzckee2j28.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Naturaleza vs. La crianza",
+                    "portada": "/32qPZnIQrHqO7fO1eBvt40TinEV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wv4ltbg03arj.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/rONBGuiggABjRSQcvxw1z0KboVI.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Planos",
+                    "portada": "/v8S65oMW1RrYsAjctKRJ3ff6c6k.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-izqlqok77yxm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Pruebas destructivas",
+                    "portada": "/wq6NFHCkCPAb2SS2zKDl47JwwsK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2e5hj3zfqlsi.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Reforzamiento",
+                    "portada": "/leGtkPmZT3TqwDwYz7SFzHdp2yP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hjmslm89t1xo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Fuerza Bruta",
+                    "portada": "/qxmry3ahOMEnzWD9Jhjzea4ayJy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0go9kmhsgdeb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Primeros pasos",
+                    "portada": "/2FjXG59B9rDzA9gZgrBPj6vCtR3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rhgtkej35pn3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Dolores de crecimiento",
+                    "portada": "/g2NQHf6NjrglRZShoDhNjkLFEHP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xd9fv0tvegle.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Crisis de identidad",
+                    "portada": "/jlnfzNIiHH9tEYFzUKEwAtzsrwr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-li0c4ops631d.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Cómplices",
+                    "portada": "/wazuDm6URSUSpSQXwCnquQ2tzMa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ntapmlyan1zh.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Causa probable",
+                    "portada": "/z21SE2zhczrypZcV0EbHud6Y462.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5vcq9gkqmr15.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Gangland",
+                    "portada": "/iqVAggkGdPRtrf0mcOHYJ6bxzTw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iv930h5wba8s.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Subtexto",
+                    "portada": "/jiG7oEP1I34c8wtTtawqowcfpqM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bhh1hitzzy46.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Noche de estreno",
+                    "portada": "/qbdWhkVxwAEBBXAUz4zqfzEbAcr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6fvtly9igeu5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "El Impostor",
+                    "portada": "/aE1CeKfro3FQh99Wo9mj4pNBN2u.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zuc0clg32r2z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        }
+    ],
+    "added_date": "2026-12-03 00:15:18",
+    "created_at": "2026-12-03 00:15:18",
+    "updated_at": "2026-12-03 00:15:18",
+    "update_states": "No actualizado"
+}
