@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796773195",
+        "tmdb_id": "30131",
+        "titulo": "El Siete Machos",
+        "imagen": "/stghzuBSuhiBbvAIxrm8D0G8m1z.jpg",
+        "type": "movie",
+        "year": "1951",
+        "etiquetas": [
+            "Comedia",
+            "Western"
+        ],
+        "calidad": [],
+        "rate": 8.300000000000000710542735760100185871124267578125,
+        "status": "Released",
+        "added_date": "2026-12-08 18:39:55",
+        "created_at": "2026-12-08 18:39:55",
+        "updated_at": "2026-12-08 18:40:18",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796773147",
         "tmdb_id": "41294",
         "titulo": "Por mis pistolas",
