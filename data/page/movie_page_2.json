@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796773003",
+        "tmdb_id": "41296",
+        "titulo": "Gran Hotel",
+        "imagen": "/voU0hRrH7ILy6VYZ9cDe0sEK3WK.jpg",
+        "type": "movie",
+        "year": "1944",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 7.29999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-08 18:36:43",
+        "created_at": "2026-12-08 18:36:43",
+        "updated_at": "2026-12-08 18:37:09",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796772914",
         "tmdb_id": "45190",
         "titulo": "Su excelencia",
