@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796773076",
+        "tmdb_id": "82779",
+        "titulo": "El señor fotógrafo",
+        "imagen": "/qCqpxCygbxhZOv8YTEDZsYVrVBz.jpg",
+        "type": "movie",
+        "year": "1953",
+        "etiquetas": [
+            "Comedia",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 8.300000000000000710542735760100185871124267578125,
+        "status": "Released",
+        "added_date": "2026-12-08 18:37:56",
+        "created_at": "2026-12-08 18:37:56",
+        "updated_at": "2026-12-08 18:38:27",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796773003",
         "tmdb_id": "41296",
         "titulo": "Gran Hotel",
