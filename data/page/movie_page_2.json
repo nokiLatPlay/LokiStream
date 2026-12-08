@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796748842925",
+        "tmdb_id": "82787",
+        "titulo": "Soy un prófugo",
+        "imagen": "/3DfDpe2ACfjTgd8LliG6FwJqUvY.jpg",
+        "type": "movie",
+        "year": "1946",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "rate": 7.5999999999999996447286321199499070644378662109375,
+        "added_date": "2026-12-08 11:54:02",
+        "created_at": "2026-12-08 11:54:02",
+        "updated_at": "2026-12-08 11:54:05",
+        "update_states": "No actualizado",
+        "calidad": [],
+        "status": "Released"
+    },
+    {
         "id": "1796748715760",
         "tmdb_id": "45191",
         "titulo": "El barrendero",
