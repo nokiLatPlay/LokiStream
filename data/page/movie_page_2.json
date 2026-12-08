@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796772914",
+        "tmdb_id": "45190",
+        "titulo": "Su excelencia",
+        "imagen": "/tvWxAhI4Xhl9BXJLI1FRp6Mxwyq.jpg",
+        "type": "movie",
+        "year": "1967",
+        "etiquetas": [
+            "Comedia",
+            "Drama"
+        ],
+        "calidad": [],
+        "rate": 8.0999999999999996447286321199499070644378662109375,
+        "status": "Released",
+        "added_date": "2026-12-08 18:35:14",
+        "created_at": "2026-12-08 18:35:14",
+        "updated_at": "2026-12-08 18:36:03",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796748842925",
         "tmdb_id": "82787",
         "titulo": "Soy un prófugo",
