@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796781233",
+        "tmdb_id": "41298",
+        "titulo": "El Patrullero 777",
+        "imagen": "/yvKNyUKczXCWA9dg5IoHfOIfj2e.jpg",
+        "type": "movie",
+        "year": "1978",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 7.9000000000000003552713678800500929355621337890625,
+        "status": "Released",
+        "added_date": "2026-12-08 20:53:53",
+        "created_at": "2026-12-08 20:53:53",
+        "updated_at": "2026-12-08 20:54:17",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796780537",
         "tmdb_id": "82767",
         "titulo": "¡A Volar Joven!",
