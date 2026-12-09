@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796781679",
+        "tmdb_id": "1290821",
+        "titulo": "Shelter: El Protector",
+        "imagen": "/kOsqd5jFZ0p3O8Z0k0VQvBW2neW.jpg",
+        "type": "movie",
+        "year": "2026",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 7.70000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-08 21:01:19",
+        "created_at": "2026-12-08 21:01:19",
+        "updated_at": "2026-12-08 21:01:38",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781598",
         "tmdb_id": "10016",
         "titulo": "Fantasmas de Marte",
