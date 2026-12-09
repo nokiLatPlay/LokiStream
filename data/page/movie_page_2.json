@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796781850",
+        "tmdb_id": "45772",
+        "titulo": "Gnomeo y Julieta",
+        "imagen": "/qPbBWRwGvYoOJbEBFkLs8KWUcnP.jpg",
+        "type": "movie",
+        "year": "2011",
+        "etiquetas": [
+            "Animación",
+            "Familia"
+        ],
+        "calidad": [],
+        "rate": 5.9000000000000003552713678800500929355621337890625,
+        "status": "Released",
+        "added_date": "2026-12-08 21:04:10",
+        "created_at": "2026-12-08 21:04:10",
+        "updated_at": "2026-12-08 21:04:55",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781796",
         "tmdb_id": "27578",
         "titulo": "Los mercenarios",
