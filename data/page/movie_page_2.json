@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796775884",
+        "tmdb_id": "82776",
+        "titulo": "El ministro y yo",
+        "imagen": "/77sTJrC54qXyHxRTuaSDvpPlQHb.jpg",
+        "type": "movie",
+        "year": "1976",
+        "etiquetas": [
+            "Comedia",
+            "Drama"
+        ],
+        "calidad": [],
+        "rate": 7.20000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-08 19:24:44",
+        "created_at": "2026-12-08 19:24:44",
+        "updated_at": "2026-12-08 19:25:01",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796773195",
         "tmdb_id": "30131",
         "titulo": "El Siete Machos",
