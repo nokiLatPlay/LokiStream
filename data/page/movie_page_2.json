@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796781526",
+        "tmdb_id": "9654",
+        "titulo": "La Estafa Maestra",
+        "imagen": "/qmS0qlJ7JJFZFqv6iTVDXyjn97r.jpg",
+        "type": "movie",
+        "year": "2003",
+        "etiquetas": [
+            "Acción",
+            "Crimen"
+        ],
+        "calidad": [],
+        "rate": 6.79999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-08 20:58:46",
+        "created_at": "2026-12-08 20:58:46",
+        "updated_at": "2026-12-08 20:59:20",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781473",
         "tmdb_id": "40933",
         "titulo": "El bolero de Raquel",
