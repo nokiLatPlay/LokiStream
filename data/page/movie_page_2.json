@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796780537",
+        "tmdb_id": "82767",
+        "titulo": "¡A Volar Joven!",
+        "imagen": "/dVRCCgKPw93hJE46CFAFAVD82Fv.jpg",
+        "type": "movie",
+        "year": "1947",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 8.0999999999999996447286321199499070644378662109375,
+        "status": "Released",
+        "added_date": "2026-12-08 20:42:17",
+        "created_at": "2026-12-08 20:42:17",
+        "updated_at": "2026-12-08 20:42:37",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796780483",
         "tmdb_id": "45192",
         "titulo": "El profe",
