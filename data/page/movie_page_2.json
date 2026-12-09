@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796781473",
+        "tmdb_id": "40933",
+        "titulo": "El bolero de Raquel",
+        "imagen": "/fTnNcQIIkghGyYmNIGMCtgy4BoN.jpg",
+        "type": "movie",
+        "year": "1957",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 7.4000000000000003552713678800500929355621337890625,
+        "status": "Released",
+        "added_date": "2026-12-08 20:57:53",
+        "created_at": "2026-12-08 20:57:53",
+        "updated_at": "2026-12-08 20:58:09",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781415",
         "tmdb_id": "41311",
         "titulo": "El analfabeto",
