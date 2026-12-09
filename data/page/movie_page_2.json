@@ -1,5 +1,24 @@
 [
     {
+        "id": "1796781734",
+        "tmdb_id": "136418",
+        "titulo": "Redención",
+        "imagen": "/7y9HJW8qgcqEZuT9Ioj1CwpArD7.jpg",
+        "type": "movie",
+        "year": "2013",
+        "etiquetas": [
+            "Acción",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 6.20000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-08 21:02:14",
+        "created_at": "2026-12-08 21:02:14",
+        "updated_at": "2026-12-08 21:02:37",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781679",
         "tmdb_id": "1290821",
         "titulo": "Shelter: El Protector",
