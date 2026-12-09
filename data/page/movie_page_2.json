@@ -1,5 +1,23 @@
 [
     {
+        "id": "1796780357",
+        "tmdb_id": "41300",
+        "titulo": "Si yo fuera diputado",
+        "imagen": "/eVOCFDY2n29UQcksVzgsHWyoP7X.jpg",
+        "type": "movie",
+        "year": "1952",
+        "etiquetas": [
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 7.4000000000000003552713678800500929355621337890625,
+        "status": "Released",
+        "added_date": "2026-12-08 20:39:17",
+        "created_at": "2026-12-08 20:39:17",
+        "updated_at": "2026-12-08 20:39:38",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796780316",
         "tmdb_id": "40996",
         "titulo": "El bombero atómico",
