@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796781370",
+        "tmdb_id": "82784",
+        "titulo": "El Gendarme Desconocido",
+        "imagen": "/uqv69ruL7APgVQizjD2bsQRRinO.jpg",
+        "type": "movie",
+        "year": "1941",
+        "etiquetas": [
+            "Comedia",
+            "Crimen",
+            "Drama"
+        ],
+        "calidad": [],
+        "rate": 7.9000000000000003552713678800500929355621337890625,
+        "status": "Released",
+        "added_date": "2026-12-08 20:56:10",
+        "created_at": "2026-12-08 20:56:10",
+        "updated_at": "2026-12-08 20:56:29",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781300",
         "tmdb_id": "41308",
         "titulo": "El padrecito",
