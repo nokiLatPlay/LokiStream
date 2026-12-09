@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796781928",
+        "tmdb_id": "1948",
+        "titulo": "Crank: Veneno en la sangre",
+        "imagen": "/zSzDbylthJBPL4YX0khc9Sr6sew.jpg",
+        "type": "movie",
+        "year": "2006",
+        "etiquetas": [
+            "Acción",
+            "Suspense",
+            "Crimen"
+        ],
+        "calidad": [],
+        "rate": 6.70000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-08 21:05:28",
+        "created_at": "2026-12-08 21:05:28",
+        "updated_at": "2026-12-08 21:05:41",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781850",
         "tmdb_id": "45772",
         "titulo": "Gnomeo y Julieta",
