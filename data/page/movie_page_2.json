@@ -1,5 +1,25 @@
 [
     {
+        "id": "1796781796",
+        "tmdb_id": "27578",
+        "titulo": "Los mercenarios",
+        "imagen": "/qiKXe4xbXnXdrhQXmXpZwG4Qlkv.jpg",
+        "type": "movie",
+        "year": "2010",
+        "etiquetas": [
+            "Suspense",
+            "Aventura",
+            "Acción"
+        ],
+        "calidad": [],
+        "rate": 6.29999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-08 21:03:16",
+        "created_at": "2026-12-08 21:03:16",
+        "updated_at": "2026-12-08 21:03:40",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1796781734",
         "tmdb_id": "136418",
         "titulo": "Redención",
