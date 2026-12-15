@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797309627595",
+        "tmdb_id": "30980",
+        "titulo": "Toaru Majutsu no Index",
+        "imagen": "/3dvNJsc1qfTuOxTQyl0gzIybWGQ.jpg",
+        "type": "anime",
+        "year": "2008",
+        "etiquetas": [
+            "Animación",
+            "Sci-Fi & Fantasy",
+            "Comedia",
+            "Misterio"
+        ],
+        "rate": 7.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-14 23:40:27",
+        "created_at": "2026-12-14 23:40:27",
+        "updated_at": "2026-12-14 23:40:30",
+        "update_states": "No actualizado",
+        "temporadas": 3,
+        "episodios": 74,
+        "status": "Ended"
+    },
+    {
         "id": "1797309486677",
         "tmdb_id": "30981",
         "titulo": "Monster",
