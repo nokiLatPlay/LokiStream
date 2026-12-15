@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797303289468",
+        "tmdb_id": "21729",
+        "titulo": "Tengen Toppa Gurren-Lagann",
+        "imagen": "/geFiRX5g4nHNaw0uvA9wHZfPWIS.jpg",
+        "type": "anime",
+        "year": "2007",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 8.199999999999999289457264239899814128875732421875,
+        "added_date": "2026-12-14 21:54:49",
+        "created_at": "2026-12-14 21:54:49",
+        "updated_at": "2026-12-14 21:54:52",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 27,
+        "status": "Ended"
+    },
+    {
         "id": "1788762481805",
         "tmdb_id": "1429",
         "titulo": "Shingeki no Kyojin",
