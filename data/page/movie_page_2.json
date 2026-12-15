@@ -1,5 +1,24 @@
 [
     {
+        "id": "1797301473",
+        "tmdb_id": "739405",
+        "titulo": "Operación Fortune: El gran engaño",
+        "imagen": "/37zlKKOEJ2CqCYTF8rmCSPYo3Dv.jpg",
+        "type": "movie",
+        "year": "2023",
+        "etiquetas": [
+            "Acción",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 6.5,
+        "status": "Released",
+        "added_date": "2026-12-14 21:24:33",
+        "created_at": "2026-12-14 21:24:33",
+        "updated_at": "2026-12-14 21:24:53",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797301405",
         "tmdb_id": "866398",
         "titulo": "Beekeeper: El protector",
