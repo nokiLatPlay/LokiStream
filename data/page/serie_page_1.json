@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797310934700",
+        "tmdb_id": "30977",
+        "titulo": "Toaru Kagaku no Railgun",
+        "imagen": "/clPfDVNKT8hkmH7ydBSxQ3dxup9.jpg",
+        "type": "anime",
+        "year": "2009",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure",
+            "Comedia",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 7.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-15 00:02:14",
+        "created_at": "2026-12-15 00:02:14",
+        "updated_at": "2026-12-15 00:02:18",
+        "update_states": "No actualizado",
+        "temporadas": 3,
+        "episodios": 73,
+        "status": "Ended"
+    },
+    {
         "id": "1797309627595",
         "tmdb_id": "30980",
         "titulo": "Toaru Majutsu no Index",
