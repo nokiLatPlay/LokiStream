@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797305087329",
+        "tmdb_id": "12609",
+        "titulo": "Dragon Ball",
+        "imagen": "/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg",
+        "type": "anime",
+        "year": "1986",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 8.300000000000000710542735760100185871124267578125,
+        "added_date": "2026-12-14 22:24:47",
+        "created_at": "2026-12-14 22:24:47",
+        "updated_at": "2026-12-14 22:24:50",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 153,
+        "status": "Ended"
+    },
+    {
         "id": "1797304560735",
         "tmdb_id": "12598",
         "titulo": "Black Lagoon",
