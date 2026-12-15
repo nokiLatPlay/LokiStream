@@ -1,0 +1,2964 @@
+{
+    "id": "1797311161403",
+    "tmdb_id": "27845",
+    "titulo": "The Prince of Tennis",
+    "original_name": "テニスの王子様",
+    "imagen": "/lRPTi3UtXV2OSIQuXHjUcRm9393.jpg",
+    "backdrop_path": "/7apk7MDXON2zZ2ntXgaIusHrUNa.jpg",
+    "type": "anime",
+    "year": "2001",
+    "etiquetas": [
+        "Animación",
+        "Comedia"
+    ],
+    "temporadas_count": 7,
+    "episodios": 178,
+    "status": "Ended",
+    "rate": 8.300000000000000710542735760100185871124267578125,
+    "sinopsis": "Ryoma Echizen, un talentoso y arrogante tenista de 12 años, se une al club de tenis del instituto Seigaku tras mudarse de Estados Unidos a Japón. Mientras busca superar a su padre, un exjugador profesional, enfrenta desafíos y rivales decididos a arrebatarle el título de \"Príncipe del Tenis\".",
+    "cast": [
+        {
+            "name": "Mikako Takahashi",
+            "character": "Sakuno Ryūzaki (voice)",
+            "profile_path": "/5Cnw3N4vrr1HSrBYx6DHJiJifc4.jpg"
+        },
+        {
+            "name": "皆川純子",
+            "character": "Ryōma Echizen (voice)",
+            "profile_path": "/vylNOlXVmYFW8TJgq3Dvgoq1dy5.jpg"
+        },
+        {
+            "name": "Hiroki Takahashi",
+            "character": "Eiji Kikumaru (voice)",
+            "profile_path": "/lFwGUkR5Lj09FVz7s0xwFgQgeRi.jpg"
+        },
+        {
+            "name": "川本成",
+            "character": "Takashi Kawamura (voice)",
+            "profile_path": "/afODGQk1YV0Aop2DobO4BpizcZO.jpg"
+        },
+        {
+            "name": "Yuki Kaida",
+            "character": "Shūsuke Fuji (voice)",
+            "profile_path": "/ha1k44zoFz1Vlf7LIQBcWYMuCGI.jpg"
+        },
+        {
+            "name": "近藤孝行",
+            "character": "Shūichirō Ōishi (voice), Takaya Nomura (voice), Tatsunori Mori (voice)",
+            "profile_path": "/80t01IkasGucNSqHCp5XEImYPY.jpg"
+        }
+    ],
+    "first_air_date": "2001-10-10",
+    "last_air_date": "2005-03-30",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/5ycgVJ0H21IN35edCG1GhgfMpKf.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Un príncipe aparece",
+                    "portada": "/d3AHxSFoCzgEnfsJeqD47PYGoFN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-imnzrgvjyog3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Samurai junior",
+                    "portada": "/qhSlYeeDeMiDuWwTWf2rfv1Ic8i.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7acz3qhr82qg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "¡Llegan los titulares de Seigaku!",
+                    "portada": "/vP6VIsqvRt0VlfDs2fm5cJAHaur.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w35qjh8zorgw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Un hombre llamado Víbora",
+                    "portada": "/zMOff1ukJyJtZL3ofJjRSTvs1sa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i1tsmmpiut9b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "El tiro de la serpiente",
+                    "portada": "/vttqNW8dYEw6h4DqE7Y2txEo4ue.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l0gu6uwi8m07.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Un hombre, Nanjiroh Echizen",
+                    "portada": "/piPoFpbDEfymoWZVtGFGbDelQQz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aohwsrs9kohe.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Dos Ryomas",
+                    "portada": "/7uNP8SeEL5De8FZD0QldDPJqHFc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qf1y3ee8e7cu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Split step",
+                    "portada": "/blVzYqvtdqzzgwCqGrByxGMUDwE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tmn2ef97doe6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "El día duro",
+                    "portada": "/oi07qSLfNqYVl8hz9BfBjjEd1Xa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dit9tky5u3vz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "¡Contra-ataque! Otra vez Sasabe",
+                    "portada": "/oX6EkMwi8SPA5lAnt8JXB3pXk2e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-29j8mtjracmh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Ryoma vs Momoshiro",
+                    "portada": "/2jTkZKxEr8S1zKGZeB8CToHS5wS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2halkeyjyqn1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Los chicos Ah-Un",
+                    "portada": "/quzpcFHPcQKTT8mhMvYtfO6FGo5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h6nqbxb3yr96.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "¡Los hombres juegan dobles!",
+                    "portada": "/lB1RoQyhepkLQE2zbZd1d5nNicO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h0uc4f9l2l4a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Tsubame Gaeshi",
+                    "portada": "/3G1FZ1ElfYzqOVgj31ttOfXOucA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bdhm2n9iyphc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Sus respectivas luchas",
+                    "portada": "/uLz7x2nhG8vYFJ2Zd1mOeQEu97N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4s418utno0vc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Boomerang Snake",
+                    "portada": "/7kHg5ibFmPRJU0uwGPNiyEaLnBF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6263j0pktnv5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "La pequeña pose ganadora",
+                    "portada": "/wHSvzlHuhnDQ7R8azWLLcx1oD24.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nalnzvfjz5e5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Carta de amor",
+                    "portada": "/o5wev3j3tKBmcVY34e34fMaKmDI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ykjr9e7v37ao.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Ryoma se lesiona",
+                    "portada": "/2hXOOBthqSsuGdskwXYL2nDXheH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-otyn5z0552j3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Tiempo límite",
+                    "portada": "/98T9w6X8QXgnmyPG3OGccOcKt1o.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5pnd8bnem2mj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "¿Se calientan los ánimos en la pista?",
+                    "portada": "/sbcwGNOeDmLLJyFm1GLvhPuAHF8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yf3grna32zde.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Los problemas de Kaoru",
+                    "portada": "/4ub2AWpBWRRUGEYrrJdSJ5U6FoS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nnskito3xq50.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "¡Aquí llega! Inuis juice deluxe",
+                    "portada": "/5HHUiM6fZklNGfX2r845QpoLYSu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-da3knvvneh6m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "El día libre de Ryoma",
+                    "portada": "/3cpAYFTMVx0KfbZEjvXVCeK9M5p.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vf6fzwkh89rl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "El hombre más fuerte de Seigaku, Parte 1",
+                    "portada": "/5A87WPT4n71irfRBPoArM3w5YVd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-du90s6mngo2h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "El hombre más fuerte de Seigaku, Parte 2",
+                    "portada": "/5h58foGyXRe8GGycfohcwUkyLIj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7alkw9n9ozh5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/AknC39ZmQ6QqrJpVGfSsQh2jLPo.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "La aventura de Karupin",
+                    "portada": "/zkBESlotVG0Atzq4lRWruGrn8Wz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kl13bzsio5df.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "¿¡Aparece un nuevo titular!?",
+                    "portada": "/3uGXGZKRMxbouIenErpJ3vPAUNB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lzlzhjz2u2zd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Momo y el Víbora",
+                    "portada": "/lTHVDpvH192cqcdUCztCoIpGh6e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ct5pl3pvsf37.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "El escenario de Mizuki",
+                    "portada": "/dnNcsTZySCkugehUXx1jWn8N4Em.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bluxet8ugy9p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "La bolea lunar",
+                    "portada": "/7sdTKVCVo3ZZA5eTnKuO4aYfYNT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-86h2kr5tqfal.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "¡Suicidio! ¿¡Eiji ataca fingiendo que duerme!?",
+                    "portada": "/3P7v0K9fE4QUf0DoIYM7YdtMPZ0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f26ocpnhoboh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Tie break",
+                    "portada": "/xvf6Vl3WnYHXKsn9uIi2uuD3rSk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7ro7iabemb6a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Golpe giratorio con efecto",
+                    "portada": "/dvthvvuXxQ4GPXmveY4Tg2abcHr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g34iypyg1yci.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Drive B",
+                    "portada": "/suIg8uCvbFCPyZS2smicSB9fiKE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nt91pwznr3xn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Syusuke Fuji, el hermano mayor",
+                    "portada": "/nK1FjmEJvCIiH8btiCWutsUOph2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ualbztfjj0y9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "La pelota de tenis con la cara de Ryoma-kun",
+                    "portada": "/87E3MQwcRKZOxK0j742PVaxNUQe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-92dkw9a1m7yb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "¡Penalti!",
+                    "portada": "/6hP7WvTOkDKUDbwQTnz3Gn1kLcZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tgu1kq4467t4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Higuma Otoshi",
+                    "portada": "/7E6ofdS4pPqmfYueywTeQJ1qUm7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8lric44weg3n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E14",
+                    "episode_number": 14,
+                    "nombre": "Duelo bajo la lluvia",
+                    "portada": "/2FSKCQKl9MX6Pk0hoEHpNzLgtSz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uj2myckyvdoc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E15",
+                    "episode_number": 15,
+                    "nombre": "Problemas",
+                    "portada": "/yM0jCwHDtxXhtDWKrN0BWKBE4Mw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p4c5tbuvbexz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E16",
+                    "episode_number": 16,
+                    "nombre": "Dispárenle a Shuishiro",
+                    "portada": "/tpa5Wa9QtkSwRMSw7uzGcOXPYha.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8w4oefclclcc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E17",
+                    "episode_number": 17,
+                    "nombre": "Lucky Sengoku",
+                    "portada": "/49RGNHsX1DfX6M8EkD3AlYnDbii.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-03mpz3urfmpq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E18",
+                    "episode_number": 18,
+                    "nombre": "Jack knife",
+                    "portada": "/iPEtshWVFKVA2oII3rueFQdy8W4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uczno6frceu6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E19",
+                    "episode_number": 19,
+                    "nombre": "Diablo sobre la pista",
+                    "portada": "/xHd6OQlnj6TBbILuHTOi0bgAT8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ahnazmsa5z7p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E20",
+                    "episode_number": 20,
+                    "nombre": "Espíritu de samurai",
+                    "portada": "/tm3LWNcscXgAYQTzGoiUMcE5lwy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0sajs4aplfsm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E21",
+                    "episode_number": 21,
+                    "nombre": "¡No perderé!",
+                    "portada": "/3DG1cFBCVkHT6uTwiyKTwL194jH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p3ouq6vyjdl5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E22",
+                    "episode_number": 22,
+                    "nombre": "Momento decisivo",
+                    "portada": "/3xYNQj7MJ0Mw72bfwGCekflMUgv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vd1t8d9tlqcd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E23",
+                    "episode_number": 23,
+                    "nombre": "Otra clase de desafío",
+                    "portada": "/pdQR1Op218SUzQhVA7eI8TTPEXP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iyos7bo5k79r.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E24",
+                    "episode_number": 24,
+                    "nombre": "¡Podio de la fama del Seigaku!",
+                    "portada": "/vmvFa3f3Rh5SdmCyjwDOF4PB4WE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5u67ne0isqnk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E25",
+                    "episode_number": 25,
+                    "nombre": "El desafío de Inui",
+                    "portada": "/7qG26lRO5pZuwMpCLSk24e33u1n.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rz9oxr4kgq4j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E26",
+                    "episode_number": 26,
+                    "nombre": "La mayor crisis del Seigaku",
+                    "portada": "/ai78Ca1QCn2G9qDiJWZZflZGw36.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-guvpuh7qy7cx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E27",
+                    "episode_number": 27,
+                    "nombre": "El regreso de Momo",
+                    "portada": "/3aXB2W1xpQZ54z77wXNUuO3AmIk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wylz444m69xz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/uWCmXR7WBRFVME27dVaNZ3F83AT.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "El entrenamiento especial de Kaoru",
+                    "portada": "/2TS6F38wpdMW49zwjDSgYxnuWSW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ftfhuctpc46x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Hyōtei presiona cerca",
+                    "portada": "/z7OISpeHvTURtqTDQEIi2YK84nT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bl3o037r04ya.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Dobles para tres",
+                    "portada": "/dZHhTIQ85xMR548m2n6zBfYWlYZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zwhi71jxgvt0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Servicio Scud",
+                    "portada": "/4PM4fhsud0aLHaGw2Xymbkq8AtN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-douqpes3ofl7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "La peor pareja de dobles",
+                    "portada": "/cRdG2VEiKIFvFNNNtIZ0u2CR8As.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2pot601b0wjp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Prejuicio inocente",
+                    "portada": "/3nKmVTLYzxRju1l30XNLR219qT1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-89vm4qu5g8o0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Potencia contra potencia",
+                    "portada": "/f3UwU6qi5POcQwcovnTEwdjZAnz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gzc6sgkdlo0l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "¡La batalla de Hadōkyū!",
+                    "portada": "/csUIXwVF7xcu3pKEJKp4rtEHu1q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-498rmweofg8f.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Servicio desaparecido",
+                    "portada": "/lLCv8cTqMNBo0sRAH0wg1I8f16e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v2grzt1x90i4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "El último contraataque triple",
+                    "portada": "/xxfO0Sc0TSTKkZchIXr2m7YXZM2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-banxeahp7b8w.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "División de caricatura es Teni Puri",
+                    "portada": "/iXfJjsNHrJjPceQyM4jOaSnE2NC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-axy7jxs3jjaz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Se un pilar de Seigaku",
+                    "portada": "/cEI3eEBAdwibgtQvDwyOHbL3VHG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aou8n6icgtga.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "Melodía del colapso",
+                    "portada": "/k5uKOhsS459DGvVELzOW6q4ZyFT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yfx0ow1raiz4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E14",
+                    "episode_number": 14,
+                    "nombre": "El último servicio",
+                    "portada": "/hvmXsTuLQMwbLjzNC9vCJbZtDOH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e2ejlvjlz1hp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E15",
+                    "episode_number": 15,
+                    "nombre": "Desempate interminable",
+                    "portada": "/w6e5RCTuHA2HKU37y01D7b3kCan.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4dacoq3zdkiu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E16",
+                    "episode_number": 16,
+                    "nombre": "¿Quién debe ser fijo?",
+                    "portada": "/kaYe3kyL5O1lJLFFietGdsqF8IR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x36lffqgllg3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E17",
+                    "episode_number": 17,
+                    "nombre": "Tenis versus Ping Pong",
+                    "portada": "/aacX5z2hwlkjqpuheeeQFsbUgxa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dgueul8n09kz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E18",
+                    "episode_number": 18,
+                    "nombre": "La cita",
+                    "portada": "/tkfsyY5ej9RS9rfEd53nCNrxw1u.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-49cyk0nrpcqx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E19",
+                    "episode_number": 19,
+                    "nombre": "Kaido juega a ser Ryoma",
+                    "portada": "/wlNNIISQ4oQMbHQJYHS0pyDsB2l.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vq4lizg1u2a1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E20",
+                    "episode_number": 20,
+                    "nombre": "La decisión de Tezuka",
+                    "portada": "/nzw65GzugGZPOUBf5W51V6zICO8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5p4l96qbd9p6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E21",
+                    "episode_number": 21,
+                    "nombre": "Un mensaje para Ryoma",
+                    "portada": "/sRKx61LNlFy8RS3VLlJTXbY9jWx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lt9l70bcugr2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E22",
+                    "episode_number": 22,
+                    "nombre": "Adiós Tezuka",
+                    "portada": "/xwt2F8RhNu2sYIL1VjGADh4O0Gd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qztlpuzka4q3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 3"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/uWCmXR7WBRFVME27dVaNZ3F83AT.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Seigaku vs. Jousei Shounan",
+                    "portada": "/8c4gUGMy0ucyeBhAHVTeCZJrVKs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-93aa3iejo92l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "La lucha entre la calma y la pasión",
+                    "portada": "/def9pnkKm0FqDTwjYLzAoej1zbM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-feovx7oa2izw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "Voltaje de trueno",
+                    "portada": "/Aqi7Aavfy8GJW5Wkd9RcDe7bBgg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ckhxn0ghao8t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "Formación",
+                    "portada": "/nd9fezc7cta7fYnamkG4ZSA8xtJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3divpj0j9xw9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "Técnicas de principiantes",
+                    "portada": "/rroXYGRtfR19x8IP1N5dUHIuiqf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-081eur5akis1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "La serpiente contra la falsa serpiente",
+                    "portada": "/g2QfcKjThURlaPjsVTzrBn5HeBn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-thimd17wt1kl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "La seducción de Hanamura",
+                    "portada": "/iePOfus3h3kDq3z7gIakXwdGXvv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w47c3b01nxzv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "El mejor logro",
+                    "portada": "/4UFls4HzxwBTtt34hAnxa3Cse2g.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-67utwnxhq5zc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "Impulso profundo",
+                    "portada": "/cAIl8mxKhIvcSmpc4vcA5w1PxkF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vlem2cqdh31l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "Después del juego mortal",
+                    "portada": "/lDWX66COqCdy7AdvPasjA6cCMW9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2jcv3xw7ujxn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E11",
+                    "episode_number": 11,
+                    "nombre": "Sube el ritmo",
+                    "portada": "/mqTNNLplIBakuJSbaApI7g4WZEA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6so0l8y7s3hr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E12",
+                    "episode_number": 12,
+                    "nombre": "Colección Extra \"La vieja historia del tenis\" y \"Detective Puri\"",
+                    "portada": "/u4lWlCVFe8JkLyUSwllVDFtQlxE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dnx0iigus633.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E13",
+                    "episode_number": 13,
+                    "nombre": "El príncipe del Boliche",
+                    "portada": "/ux8Zzwuf3geknWlC1PCVA6gwVcp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6ncoj8kdrffb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E14",
+                    "episode_number": 14,
+                    "nombre": "Seigaku, Da Da Da Dan",
+                    "portada": "/w6rNmK3i22qeGY2DzMiGB66HKxl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bkjk126due8z.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E15",
+                    "episode_number": 15,
+                    "nombre": "Tareas en el voleibol de playa",
+                    "portada": "/imcugknMpaILSI0Y3dJKGo2gdsy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1dw2idu4gkd9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E16",
+                    "episode_number": 16,
+                    "nombre": "El capitán de la Segundaria Rokkaku",
+                    "portada": "/nbCBlJWL3NeTtxt4mPifDJx2Sqi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q3svrpdy5b7j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E17",
+                    "episode_number": 17,
+                    "nombre": "El hombre de la raqueta larga",
+                    "portada": "/7Jy6ZS7HKVEFmPzQzsIHty9PUQh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f5lj5kq2fayh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E18",
+                    "episode_number": 18,
+                    "nombre": "Lanza el Hadōkyū",
+                    "portada": "/8qnFsR7F5eGp3xAr4TIfca0n84T.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9ieqhxlq3dsa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E19",
+                    "episode_number": 19,
+                    "nombre": "La técnica secreta de Kikumaru",
+                    "portada": "/i5kFt2p02ldJ3Px6IgMLCd1lJYd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nw5if83hbsj3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E20",
+                    "episode_number": 20,
+                    "nombre": "Media vuelta y hake mate",
+                    "portada": "/zvErNX56e1osSJJY6Ja2kNiqdiL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q5pzpif9bw0z.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E21",
+                    "episode_number": 21,
+                    "nombre": "¡Quema Ryoma!",
+                    "portada": "/3A77xSQOOtrUqlYLXQ8jgnMYug8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-63v41ipcwhub.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E22",
+                    "episode_number": 22,
+                    "nombre": "El remate final",
+                    "portada": "/uWk56gYURDr7dFBbMwdrAYQDFRy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2dkmwb3qd3u7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E23",
+                    "episode_number": 23,
+                    "nombre": "El príncipe del billar",
+                    "portada": "/j7RwVicT9ShvUJPFGnZmWGUUDr0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l13nftbbckuo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E24",
+                    "episode_number": 24,
+                    "nombre": "La raqueta maldita",
+                    "portada": "/brV5hfjNkovKcp983bDSfQogTaG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ska0xf3enp1i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E25",
+                    "episode_number": 25,
+                    "nombre": "Capitán Ōishi",
+                    "portada": "/bVEmyzHe8G8WJwPZPcP25hA29O6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wz519ok5nql6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E26",
+                    "episode_number": 26,
+                    "nombre": "¡A comer los Rikkaidai!",
+                    "portada": "/aaYUvc7j3LWd0ORxbAQtVbcmDXG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gy6873b75r5w.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 4"
+        },
+        {
+            "temporada": "Temporada 5",
+            "season_number": 5,
+            "poster_path": "/uWCmXR7WBRFVME27dVaNZ3F83AT.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S05E01",
+                    "episode_number": 1,
+                    "nombre": "Los susurros de Mizuki",
+                    "portada": "/46e56rNKQ1dznArB3GWXiAXLGJ5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xbqrqj2x4aiv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E02",
+                    "episode_number": 2,
+                    "nombre": "Noche en vela",
+                    "portada": "/z87kpjgpPTeS9EKkdaa1cDYZSLn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-skrkqju73igo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E03",
+                    "episode_number": 3,
+                    "nombre": "Ryōma vs Sanada",
+                    "portada": "/9Q7ACBfEbzHBWWUKw25Ltn3ZX7T.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yez21i99hkgr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E04",
+                    "episode_number": 4,
+                    "nombre": "Ryōma completamente derrotado",
+                    "portada": "/3sJkus4rZOPXmhT1lJ7nGOv5Oko.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mw8m6ru4nat4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E05",
+                    "episode_number": 5,
+                    "nombre": "Salida al campo de entrenamiento",
+                    "portada": "/2DCjvWyr5Lxf1dsesc7nCsWmY4p.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8pd6aou5urqt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E06",
+                    "episode_number": 6,
+                    "nombre": "¿¡El capitán aparece!?",
+                    "portada": "/zXlV2KhWm0Za2w8iL5iNBLBxlJe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wjh8u4gnhf4j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E07",
+                    "episode_number": 7,
+                    "nombre": "¡Sorpresa en el campo de entrenamiento!",
+                    "portada": "/13MfroU0acj1k3ZcYvr6wlylLgl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kj8p7i5yzm83.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E08",
+                    "episode_number": 8,
+                    "nombre": "Biatlón de tenis",
+                    "portada": "/pAxZHMF1VR1WUblZq3AQAnlZu7I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cca6i6qoswc9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E09",
+                    "episode_number": 9,
+                    "nombre": "¡Vuela! Kabaji",
+                    "portada": "/rspk9yvstpge6KO1sc7w1Uakizt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zwetl0mjhxeh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E10",
+                    "episode_number": 10,
+                    "nombre": "Shūsuke Fuji, el genio original",
+                    "portada": "/ofWcEH5EdkyD52YrCVY7V6BGLlK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m07fijvxrpye.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E11",
+                    "episode_number": 11,
+                    "nombre": "Hadōkyū vs el saque Scud",
+                    "portada": "/cb1Hx19KryLhwvNwuVicwl9mWnu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3y3ghki56q8m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E12",
+                    "episode_number": 12,
+                    "nombre": "Atobe el hermoso",
+                    "portada": "/eMcwyqBHO76gbtk3spQaQBew6hO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-on1egrf9ksg3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E13",
+                    "episode_number": 13,
+                    "nombre": "¡Ryōma va!",
+                    "portada": "/qXbeI5hdsTzuULSmk8TCHhDZgPT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sczvzqk66yd2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E14",
+                    "episode_number": 14,
+                    "nombre": "Colección de extras historia de los tiros",
+                    "portada": "/fViUkr35onIOgm3OgOYTYmwVUUb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mn24zpe9hzrj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E15",
+                    "episode_number": 15,
+                    "nombre": "Sanada y Yukimura",
+                    "portada": "/v7YmGVM5dS3OE5fNP8XiYlHqIjH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x5uxuwwtzkyl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E16",
+                    "episode_number": 16,
+                    "nombre": "La final del torneo comienza",
+                    "portada": "/dSZfzCBq8HKiSaXJ6MlW74FW3Tg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-za12u3mbkvlg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E17",
+                    "episode_number": 17,
+                    "nombre": "Ceremonia de batalla",
+                    "portada": "/6XChRjBombwM2A6wPsDgl7nB5Jy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wuf2wkmnqkrz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E18",
+                    "episode_number": 18,
+                    "nombre": "Dobles sobre la cuerda floja",
+                    "portada": "/h8rDlOBkfese95f3DONylgEUXyd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wb6aqe9qjit1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E19",
+                    "episode_number": 19,
+                    "nombre": "Niō ve a través de Kikumaru",
+                    "portada": "/18sUMaFPQkzxIf8onOG0W3bogOn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z9x6ttmz4ujy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E20",
+                    "episode_number": 20,
+                    "nombre": "La decisión de Yagyū",
+                    "portada": "/s5oLGjIZu81pzwyj8b9CdOGfHrP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o8cyfpms1y2x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E21",
+                    "episode_number": 21,
+                    "nombre": "¡¡Inui aúlla!!",
+                    "portada": "/6TAdzAl5EJ4vzG0vkZpHf9MsWag.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q78tltalf824.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E22",
+                    "episode_number": 22,
+                    "nombre": "Recuerdos de la conclusión",
+                    "portada": "/naXblxRXBIwLVDJBlmoOMOQX7sF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mhf9qsj26zpq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E23",
+                    "episode_number": 23,
+                    "nombre": "La trampa roja de Kirihara",
+                    "portada": "/3uTQUlGPyDLvV9JAQuLxO8HF9yH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fxksrrps08gs.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E24",
+                    "episode_number": 24,
+                    "nombre": "Fuji furioso",
+                    "portada": "/vzTFYKEyDJzABg1EIOmg3QjdWx3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-u2zkmdnh5h2l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E25",
+                    "episode_number": 25,
+                    "nombre": "¡Confrontación! Ryōma vs Sanada",
+                    "portada": "/am4dCTG7WZrW2ogbpmvnDvHq1L0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8kmql3ox1jq1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E26",
+                    "episode_number": 26,
+                    "nombre": "¡Secreto! El saque invisible",
+                    "portada": "/tgb6HAdOd3NxU1oa5b6gAV6fyQG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jqyo0s4pu1dj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S05E27",
+                    "episode_number": 27,
+                    "nombre": "¡Conclusión! ¿Cuál de los dos vencerá?",
+                    "portada": "/crXemP7DyeajlAgi79TypG1C7Ug.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lf65pg53csh6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 5"
+        },
+        {
+            "temporada": "Temporada 6",
+            "season_number": 6,
+            "poster_path": "/uWCmXR7WBRFVME27dVaNZ3F83AT.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S06E01",
+                    "episode_number": 1,
+                    "nombre": "La balada del Samurai",
+                    "portada": "/tmtIlYx8SXIcqdaXR0IbjRc8N5b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i9qfo2izlbs5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E02",
+                    "episode_number": 2,
+                    "nombre": "¡Queremos ver a Tezuka!",
+                    "portada": "/3lI4OktpF3xcrv87AthEah9voik.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lo8tvyzogo2y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E03",
+                    "episode_number": 3,
+                    "nombre": "No rendirse nunca",
+                    "portada": "/bfBSptWUHpvscSLHbxAXBqHbgc1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-acnr6p60gxb0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E04",
+                    "episode_number": 4,
+                    "nombre": "La familia Zany Teni-Puri",
+                    "portada": "/fyOzn5V2fYpQcGx1K474M5H4Hey.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l73qswabr7dn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E05",
+                    "episode_number": 5,
+                    "nombre": "El mejor chef de sushi en Japón",
+                    "portada": "/gz5BpXE1QTyMihu83dOoqu5okgf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9lx084dau223.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E06",
+                    "episode_number": 6,
+                    "nombre": "Mi príncipe",
+                    "portada": "/cyjcOyVRJaeDoLq0n5vYyoULRkK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ton4f9l9z7vg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E07",
+                    "episode_number": 7,
+                    "nombre": "Las vacaciones de verano de Kikumaru",
+                    "portada": "/brQ41eEQKzG0XGpv5Kb3R0jAm69.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bhcxnzonfnli.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E08",
+                    "episode_number": 8,
+                    "nombre": "Campamento de selección junior, reunidos",
+                    "portada": "/s50gphTL33W7hL7Ue8xeUN40ZJp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4yupfs02folx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E09",
+                    "episode_number": 9,
+                    "nombre": "El miembro que no era de confianza",
+                    "portada": "/8cHyfo0ZB3riKboyFsMnqd0KOwF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ciej816oqfzx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E10",
+                    "episode_number": 10,
+                    "nombre": "¡Ryoma contra Kirihara! Más allá de la furia de batalla",
+                    "portada": "/6plpe7oRPUWBbS6WEvtPzMHG7rN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vyar9sf7pxe8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E11",
+                    "episode_number": 11,
+                    "nombre": "¡Sengoku Kiyosumi renace!",
+                    "portada": "/hkz4TIRZUxG5WcQVnvsa93uNAsn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4m992gsaslcr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E12",
+                    "episode_number": 12,
+                    "nombre": "¡Bienvenido de nuevo, Tezuka Kunimitsu!",
+                    "portada": "/wXq1JLm6QgNStI7rZqQ79iDsX1m.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o7q3f1zzlesc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E13",
+                    "episode_number": 13,
+                    "nombre": "El último enfrentamiento",
+                    "portada": "/kNmbjCUy6gLMCRW4K9XsdEWfiwW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vzyc36vm42pm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E14",
+                    "episode_number": 14,
+                    "nombre": "El niño que vino de América",
+                    "portada": "/272zApdMD4deqq5rKlKRq29jfsZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mlg6eke0o8w3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E15",
+                    "episode_number": 15,
+                    "nombre": "La elección de Tezuka",
+                    "portada": "/zQj8WhFsw7fsS2vAzgQEYpTSHSj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-88vjchv3h0fp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E16",
+                    "episode_number": 16,
+                    "nombre": "¡Formación! Un equipo de ensueño",
+                    "portada": "/1nA7SoxRfloe1OWRjEzPbpT8QRJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2ln6n6h6tt2i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E17",
+                    "episode_number": 17,
+                    "nombre": "ryoma y kevin",
+                    "portada": "/9TqbTVIvLTOyQQjbyjtV5pIByZa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nzwcjv18fsc4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E18",
+                    "episode_number": 18,
+                    "nombre": "La ambición del equipo de EE. UU.",
+                    "portada": "/xFdlMRySy0ydCxErFQ6IPQJQ4qh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8hz96g9gehfw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E19",
+                    "episode_number": 19,
+                    "nombre": "¡La más poderosa! Atobe y Sanada",
+                    "portada": "/70ydThHtH5vaCeChbvaKjaisuAW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hvowbz1yihe3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E20",
+                    "episode_number": 20,
+                    "nombre": "Escenario del panadero",
+                    "portada": "/mvWxdn8yTe80THRLuCYawEEwK4i.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uzva0pgxkdef.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E21",
+                    "episode_number": 21,
+                    "nombre": "El tango hacia la destrucción",
+                    "portada": "/uexEowsStSLrBIWVo0ICdBxdEkT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g6iekzsgy2md.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E22",
+                    "episode_number": 22,
+                    "nombre": "Dúo de chicos magníficos",
+                    "portada": "/jFdMAHQk3iUOAH4pQuB9weYG6EM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-azkw5n2nwasx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E23",
+                    "episode_number": 23,
+                    "nombre": "Marionetas dolorosas",
+                    "portada": "/mol8vcDSoUAcBypTTaOgdZjSgR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ttp5hurw46ay.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E24",
+                    "episode_number": 24,
+                    "nombre": "bobby max la bestia",
+                    "portada": "/oHsYLofWiuh5HusmDtrEzdBheyF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ndoh69fby6xe.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E25",
+                    "episode_number": 25,
+                    "nombre": "Desafiando los límites",
+                    "portada": "/f0xKv3M9Fd1dXP69HasSYcgE9GC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ujbnuchmrmw6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E26",
+                    "episode_number": 26,
+                    "nombre": "Máquina de tenis vs genio",
+                    "portada": "/1mumBGAofPa1IPetPtHoNjJzJPc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r4whoxwpp5zo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E27",
+                    "episode_number": 27,
+                    "nombre": "batalla de 1 mm",
+                    "portada": "/xyqyu0eqzxNFaTdXLkCRKbaCSCB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-drqxoskl15ca.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E28",
+                    "episode_number": 28,
+                    "nombre": "¿Quién jugará?",
+                    "portada": "/vCRx8dVgP6rrRc4OLZM1ZmN1olG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mtqcaciycxgl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E29",
+                    "episode_number": 29,
+                    "nombre": "La bola fantasma que desapareció",
+                    "portada": "/iJ4EKmO8m9PBjr63EKsqkFFFp3i.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jpy8gwznn6w8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E30",
+                    "episode_number": 30,
+                    "nombre": "La confrontación largamente esperada - Ryoma vs. Kevin",
+                    "portada": "/gFSLYhtqyebXHyrlPXNhQn7sHZT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8uulges62dcj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E31",
+                    "episode_number": 31,
+                    "nombre": "Espejismo",
+                    "portada": "/oMtS9i2POYuGtqYNoNOiJOYtFSb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a770r9if1402.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E32",
+                    "episode_number": 32,
+                    "nombre": "juego y partido",
+                    "portada": "/81qMZaYiVhqzRhxVmVS1JdPxLyu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nulsb2udv7iy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E33",
+                    "episode_number": 33,
+                    "nombre": "¡Corre, Momo!",
+                    "portada": "/odNENR0axlIolbzKqgCV3sFTiQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0adtb0wkz0yv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E34",
+                    "episode_number": 34,
+                    "nombre": "Los recuerdos de la pareja dorada",
+                    "portada": "/m933I91V2XoVifGQHCb7SXd57EH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9g7cvk22cbqw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E35",
+                    "episode_number": 35,
+                    "nombre": "El mundo desconocido de Kaidoh",
+                    "portada": "/wmROIhsHLTtCLuGpQ46jnuB7DsC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b0pn6vxg46me.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E36",
+                    "episode_number": 36,
+                    "nombre": "Los impactantes planes secretos de Seigaku",
+                    "portada": "/ks2ponGyCEItMvKXiDqmDLmu8O0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2v5xx6c7ysgm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S06E37",
+                    "episode_number": 37,
+                    "nombre": "¿La familia Tenipuri va a Hawái? - Navidad en la Familia Tenipuri",
+                    "portada": "/fFmqazJxkncT8wY7GkqFElQhJtK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s4wp65in6eng.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 6"
+        },
+        {
+            "temporada": "Temporada 7",
+            "season_number": 7,
+            "poster_path": "/uWCmXR7WBRFVME27dVaNZ3F83AT.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S07E01",
+                    "episode_number": 1,
+                    "nombre": "La especialidad de Seigaku, otra vez",
+                    "portada": "/tGOPVymyauHxjaB9XI1AvBfqyGA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x85b0qtffrje.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E02",
+                    "episode_number": 2,
+                    "nombre": "¡Eternos rivales! Momoshiro contra Kaidoh",
+                    "portada": "/ycYkDMqaCAywHzIr4YYdYPNgv0C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mcu8m6lvopnp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E03",
+                    "episode_number": 3,
+                    "nombre": "Decisión de Ryoma",
+                    "portada": "/bJArpggvDWjeX6Dw7BFGO8RftGZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s62onib2z9ms.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E04",
+                    "episode_number": 4,
+                    "nombre": "pensamientos vacilantes",
+                    "portada": "/gMWe35OXBBOLZKupyGbLrSrzd5J.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f9h8d4f68t87.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E05",
+                    "episode_number": 5,
+                    "nombre": "¡Sé apasionado, Echizen!",
+                    "portada": "/bSxVIuaQ1mVK9ipq1FJfQYkMI9y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-axufpw50p8bu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E06",
+                    "episode_number": 6,
+                    "nombre": "A mi querido amigo",
+                    "portada": "/oHQWVD1aWwi2QWiApqZbC5v8er3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6bm0w1xvn1jf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E07",
+                    "episode_number": 7,
+                    "nombre": "Adiós Seigaku",
+                    "portada": "/vytkDrSsghpSQ8kUdA1qNzxJnba.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zblr3o4fxytx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E08",
+                    "episode_number": 8,
+                    "nombre": "Samurai en Nueva York",
+                    "portada": "/2npd1uPJvcKsDE8lvi8aWRHm0Fx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v5bxiigexckk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E09",
+                    "episode_number": 9,
+                    "nombre": "Tezuka Kunimitsu contra Fuji Syusuke",
+                    "portada": "/9p3NNDa6DEhuOoCOqiNdDcrElHU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0h9v384um7fo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E10",
+                    "episode_number": 10,
+                    "nombre": "Gravedad en el tercer año",
+                    "portada": "/9EOSZ9CD6tFygJurHf0VW1Dwr9Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-87csaidv1276.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E11",
+                    "episode_number": 11,
+                    "nombre": "Climax",
+                    "portada": "/4iXCXumoX93DLjjtRDaW2l9xVzF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2mxg8trutn2h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E12",
+                    "episode_number": 12,
+                    "nombre": "Promesa inolvidable",
+                    "portada": "/7d5wdUI5Q7dT2UcJBoAwngLoWyp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p9p46p3occ32.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S07E13",
+                    "episode_number": 13,
+                    "nombre": "adios principe",
+                    "portada": "/7jb6JB1rK35IQxL738qpcAlzVtP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-essrp9b18nd5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 7"
+        }
+    ],
+    "added_date": "2026-12-15 00:06:01",
+    "created_at": "2026-12-15 00:06:01",
+    "updated_at": "2026-12-15 00:06:01",
+    "update_states": "No actualizado"
+}
