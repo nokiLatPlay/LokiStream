@@ -1,5 +1,28 @@
 [
     {
+        "id": "1797311878772",
+        "tmdb_id": "37546",
+        "titulo": "∀ガンダム",
+        "imagen": "/A9qBOkOlVe9URj7dsTifv4FbF6T.jpg",
+        "type": "anime",
+        "year": "1999",
+        "etiquetas": [
+            "Animación",
+            "Drama",
+            "Action & Adventure",
+            "War & Politics",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 6.5999999999999996447286321199499070644378662109375,
+        "added_date": "2026-12-15 00:17:58",
+        "created_at": "2026-12-15 00:17:58",
+        "updated_at": "2026-12-15 00:18:03",
+        "update_states": "No actualizado",
+        "temporadas": 2,
+        "episodios": 50,
+        "status": "Ended"
+    },
+    {
         "id": "1797311320801",
         "tmdb_id": "22254",
         "titulo": "Phantom: Requiem for the Phantom",
