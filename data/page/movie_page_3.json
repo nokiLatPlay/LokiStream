@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797302691",
+        "tmdb_id": "278924",
+        "titulo": "Mechanic: Resurrection",
+        "imagen": "/dW5hpLuobfl6k9Tvajxv0b1e9u.jpg",
+        "type": "movie",
+        "year": "2016",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Suspense",
+            "Aventura"
+        ],
+        "calidad": [],
+        "rate": 6.0999999999999996447286321199499070644378662109375,
+        "status": "Released",
+        "added_date": "2026-12-14 21:44:51",
+        "created_at": "2026-12-14 21:44:51",
+        "updated_at": "2026-12-14 21:45:09",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797302642",
         "tmdb_id": "299054",
         "titulo": "Los mercenarios 4",
