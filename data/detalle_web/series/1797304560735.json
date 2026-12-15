@@ -1,0 +1,435 @@
+{
+    "id": "1797304560735",
+    "tmdb_id": "12598",
+    "titulo": "Black Lagoon",
+    "original_name": "BLACK LAGOON",
+    "imagen": "/PTmMkCIMZ8m0Dc1FtEkVRZ12r3.jpg",
+    "backdrop_path": "/9Sz85jzgFAt2NUWV6e9AfJUSRkM.jpg",
+    "type": "anime",
+    "year": "2006",
+    "etiquetas": [
+        "Action & Adventure",
+        "Animación",
+        "Drama",
+        "Crimen"
+    ],
+    "temporadas_count": 1,
+    "episodios": 23,
+    "status": "Ended",
+    "rate": 8,
+    "sinopsis": "La serie narra las aventuras de una compañía de transportes, no muy favorecida ante los ojos de la ley, establecida en la ciudad ficticia de Roanapur, en Tailandia. Se centra en el conflicto interno de Okajima Rokuro (Rock). Éste es un ejecutivo de una empresa japonesa que es secuestrado por la organización Black Lagoon, y que decide pasarse a sus filas después de ver la humillación a la que le han sometido sus jefes y el sistema al cual pertenece. Cerca de él se encuentra Rebeca (Revy \"Two-Hands\"), una joven china-americana muy buena con el manejo de armas pero bastante intolerante; ella protegerá a Rock a pesar de todos los sucesos que se presentan. Los acompañan Dutch, el jefe deBlack Lagoon, y Benny, un experto en informática y sistemas de comunicación.",
+    "cast": [
+        {
+            "name": "Megumi Toyoguchi",
+            "character": "Revy (voice)",
+            "profile_path": "/qrnzkvoaODEplqhtkcyDgUa3Qtp.jpg"
+        },
+        {
+            "name": "Daisuke Namikawa",
+            "character": "Rock (voice)",
+            "profile_path": "/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+        },
+        {
+            "name": "磯部勉",
+            "character": "Dutch (voice)",
+            "profile_path": "/qP5vQMIbLNvSsSFkEMLZRVt4ZW5.jpg"
+        },
+        {
+            "name": "Hiroaki Hirata",
+            "character": "Benny (voice)",
+            "profile_path": "/mMWEdlssJm3TVuXW4Wb7pQeX20Z.jpg"
+        }
+    ],
+    "first_air_date": "2006-04-09",
+    "last_air_date": "2006-12-20",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/9aEcyAdybnt7mdhBTxxAzZYAHUs.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "El Black Lagoon",
+                    "portada": "/7DVDlStmXQK5R27adCLatIuC5Qx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t40ympfybwk7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Cielo de manglares",
+                    "portada": "/nFzizZkCuo2hdfUNsAti24m4GTd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://mp4upload.com/embed-po7wf4q7megd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "A la caza del barco",
+                    "portada": "/p8ThByuQLQJy3Hq13Oj2LcwojFQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-4jjudie4eirf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El retorno de las Águilas",
+                    "portada": "/2MEgMrE261fdoxZLpzu2uef5xqN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-80t203efpy0d.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Águilas cazadoras y Águilas cazadas",
+                    "portada": "/h68sRIkNpCImoAioz0D1gZbuIcI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rewqrp1x73pv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Calmaos, tipos duros",
+                    "portada": "/bD7ySetZgvAP2xGS5LaKuyj491E.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ng09l77fjxea.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Rasta Blasta",
+                    "portada": "/q4DyEkvkBsk1RfKPGjwhMomaAkd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-x3oocgvm5k68.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Criada letal",
+                    "portada": "/uM5b0NW5fpNaesdpX3Z6bwufI51.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-4mvkm04lc5xl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "La camarera imparable",
+                    "portada": "/yxmzED47OMDnevQB3xAqqVOsUyd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-39o7o9sqacow.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "La Revolución Lock'n Load",
+                    "portada": "/dISh8BnFP9YMy4lfqjx4pxf2HAv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s3ty5p2r6tdu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Guerrillas en la jungla",
+                    "portada": "/31HFgaiwvuRVVuYobNLOEREy65f.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-h3lt88gzcpgf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Llegan los vampiros mellizos",
+                    "portada": "/1yo5FMA3njKkfQRBCfvQ96wSwSn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-jw773qep84ot.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Un sangriento cuento de hadas",
+                    "portada": "/eTzJpRwKqnT7GP8EsAbYkpR68ni.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-wcynw8bj4dqk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "El canto del cisne al amanecer",
+                    "portada": "/yQDfj1rg7CYwm6rqo7tLyuLUdXj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-eezpsg57rtln.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Dollar Jane",
+                    "portada": "/1Ci1QgxwYHZVvJIa6KEmiH4VR5C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-o0fzmftr95u0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "La parada de los monstruos de Roanapura",
+                    "portada": "/xvWllhUQbOtxv9z7PVR8fb4oOme.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-9ckmrkyrh44p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "La buena estrella del Sr. Benny",
+                    "portada": "/ijNOxwOemBMB8m3jplAVOTsNuKs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-i143qjx0o94e.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "El paraíso gangsta del Fuji",
+                    "portada": "/jiX7UR7nsyIy1pr2iv87wLlaLJR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-4bo7kf0t129h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "La sucesión",
+                    "portada": "/aGmRkridzA5BaaJTeOQ18SzT5gw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-jkxtag83ay1b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Las dos soldaditas de papa",
+                    "portada": "/7fVPsQthQNl4PpRHrZyUMQrKEIa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-xbb2ttp611cd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "La torre oscura",
+                    "portada": "/5buQ4wFlfjMtn7gvT8QQHaQPn5x.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-2oxzct9p74ap.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "La venganza de Blancanieves",
+                    "portada": "/r4k1JGW27ViThFkJ3STxKDWvBlX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-bibodms3law8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Los pistoleros",
+                    "portada": "/iDCQwDKf4ppzyQpYH2oBl3doe3G.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wlb15u6zytl6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        },
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-8mtvzt2vk9dy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-14 22:16:00",
+    "created_at": "2026-12-14 22:16:00",
+    "updated_at": "2026-12-14 22:16:00",
+    "update_states": "No actualizado"
+}
