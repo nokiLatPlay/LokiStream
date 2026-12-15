@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797299643",
+        "tmdb_id": "1197306",
+        "titulo": "Rescate implacable",
+        "imagen": "/eLBWBW4hariYCgTS5BL1tpMAYiG.jpg",
+        "type": "movie",
+        "year": "2025",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 6.70000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-14 20:54:03",
+        "created_at": "2026-12-14 20:54:03",
+        "updated_at": "2026-12-14 20:54:27",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797299162",
         "tmdb_id": "107",
         "titulo": "Snatch. Cerdos y diamantes",
