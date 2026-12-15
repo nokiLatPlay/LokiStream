@@ -1,0 +1,1083 @@
+{
+    "id": "1797311992905",
+    "tmdb_id": "39379",
+    "titulo": "Full Metal Panic!",
+    "original_name": "フルメタル・パニック！",
+    "imagen": "/tU547xrMnex3F042WcUTCtuDxaA.jpg",
+    "backdrop_path": "/r5jl8KCfUtAqB1tvCJ7wxCew1ZK.jpg",
+    "type": "anime",
+    "year": "2002",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 4,
+    "episodios": 61,
+    "status": "Ended",
+    "rate": 7.20000000000000017763568394002504646778106689453125,
+    "sinopsis": "Narra la historia de Sousuke Sagara, un militar sin sentido común para vivir como un civil que se mete en un instituto de preparatoria como protector de Chidori Kaname dando situación a muchas escenas divertidas.",
+    "cast": [
+        {
+            "name": "Tomokazu Seki",
+            "character": "Sousuke Sagara (voice)",
+            "profile_path": "/jGQC9KkfNMh2wBgizw81GLX2KN2.jpg"
+        },
+        {
+            "name": "Satsuki Yukino",
+            "character": "Kaname Chidori (voice)",
+            "profile_path": "/fb9LqdOZPNjlXq3uHriBOmIe2WP.jpg"
+        },
+        {
+            "name": "Michiko Neya",
+            "character": "Melissa Mao (voice)",
+            "profile_path": "/A1mqjatShQZJSTXFdm4fTkQXv83.jpg"
+        },
+        {
+            "name": "Rio Natsuki",
+            "character": "(voice)",
+            "profile_path": "/46BlB9cVS0Qq0XnG0lhqbbdbZna.jpg"
+        },
+        {
+            "name": "Shin-ichiro Miki",
+            "character": "Kurz Weber (voice)",
+            "profile_path": "/yL9Tx2HZgK7t5AssYl6oGE9bjdj.jpg"
+        },
+        {
+            "name": "Mamiko Noto",
+            "character": "Shinji Kazama (voice)",
+            "profile_path": "/wCSD7Umgzc66p8VGXrrMZtSLSuS.jpg"
+        },
+        {
+            "name": "木村郁絵",
+            "character": "Kyoko Tokiwa (voice)",
+            "profile_path": "/lA95IMcTrnEensE7eEQ8Hml4KHb.jpg"
+        },
+        {
+            "name": "ゆかな",
+            "character": "Teletha \"Tessa\" Testarossa (voice)",
+            "profile_path": "/AeRUkifrHsx0ZYfRRf64gChACyg.jpg"
+        },
+        {
+            "name": "Tomomichi Nishimura",
+            "character": "Cmdr. Richard Mardukas (voice)",
+            "profile_path": "/nDy0ANhUPUGkpSprwuiCbq4Hrwn.jpg"
+        }
+    ],
+    "first_air_date": "2002-01-08",
+    "last_air_date": "2018-07-18",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/tU547xrMnex3F042WcUTCtuDxaA.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "El chico que me gusta es un sargento",
+                    "portada": "/ydsgdrTTJfDEOI2dPHogoBZUx3s.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ola1ajrq5pea.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Quiero protegerte",
+                    "portada": "/h7rxP4yyFonIds0lANlFuYTCjTZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w1gv6zcgvwgm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Pánico de lencería",
+                    "portada": "/k9N5DJZSuICaaoLOE32BkSfGePL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n4k4iyuj1317.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Secuestro",
+                    "portada": "/d7ZdAncblSJcYwuoLEc8WYyrRJf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xzqfges0jrdm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "El susurrante",
+                    "portada": "/ufXNbChMD9R1aVbyykZ6XgqhYD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bxrt1cfcumrm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Todavía vivos",
+                    "portada": "/itGi4wOIPfEoa21E2MOfJmfusBE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sqltkg3et8u7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Chico conoce a chica",
+                    "portada": "/bzh0iHDhP1k6Wwov0ZnQWdZPh4r.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1n01n73wcelb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Estabilizado temporalmente",
+                    "portada": "/n27nQ4FqqwkAHG22fx5kz40v7Hq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l9n7qtd1jej5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Un piso franco peligroso",
+                    "portada": "/nN67c2GVzbJfyzk9sG5YJrD8DsN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-c2vg9euvvwcg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Corre, corre, corre",
+                    "portada": "/6kE94GXMK4KPNDVHG0uj0ibcX0I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xgf4dwltndns.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "El despertar del Behemoth",
+                    "portada": "/aIFxuFld7Tchk8j99sZoGXQPD53.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f3stfuhnevnn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Función de una sola noche",
+                    "portada": "/hSP6YHGUMOanvlZXNuyYz5hubd5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7kdp59xtq9np.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Un gato y el Rock & Roll de un gatito",
+                    "portada": "/cvbOwWbySq08wL3I4Sne7YL7Zah.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kxmbp32o78yy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "¿Se está incendiando Narashino?",
+                    "portada": "/zZLpdBAciDXdME5389KiQhSRmiD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dkbrsnnk1k1u.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "El viento creciente en la Patria, 1° Parte",
+                    "portada": "/5xr27txQ3OoOYRwL4U88qYc7yYp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f9wmgyyrtslr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "El viento creciente en la Patria, 2° Parte",
+                    "portada": "/q1Kji9EuyVJbDDqv0SnkB3LJkQm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cnkdvay49xrj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "El viento creciente en la Patria, 3° Parte",
+                    "portada": "/4J0aHbPILRNB3RSzjF3WqmQxohI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9l22kehfkl6p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Fiesta en lo profundo del mar",
+                    "portada": "/m4JXxAummR98ovswDFCj4dxyrFC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qrm4qikzl9a3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Adquiriendo seis y siete",
+                    "portada": "/iZSO5zOG63B4rZwhEkjQBl67TWQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p3fzej45vn5i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "El Fuego Venenoso",
+                    "portada": "/kGO0CnXMtt7BZuPiG4t9297qlNi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gwmkriu38jyt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Trampa en la Profundidad",
+                    "portada": "/3sieGU5CKMQ71kTdqLzryZccBFK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-31be5y8zjwcj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Toma del Mando",
+                    "portada": "/uCBfeVGf5AOGRObJIsjK3DWxrSl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v5e1qzgc1d3x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Campo de Gigantes",
+                    "portada": "/uFvznUcTdh9htj0tFIvBh2BFyjE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6eeptg98lxyu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "En el Azul",
+                    "portada": "/cKWwmT7gxC6fJOJ6ZsoCkFQCdoC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dks9o8i165tb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Full Metal Panic!"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/xfVlV0mZYYJZ9Zx9RzewZHr5ap2.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "El hombre que vino del sur/ Desperdicié mi hora del almuerzo",
+                    "portada": "/eLIK27Hklr2hdurDkVUutTmBea.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k60urz7b9yqy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Ilusión de verano",
+                    "portada": "/5GVH8ogozghJYK9z6815QblenHk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wyf1wihopine.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "La colina de la hamburguesa artística/ Con todo el corazón",
+                    "portada": "/zXFkp8y1uG5KL9RV6VaEmEDSMuT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nhvtmr55oieo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "La cola de caballo/ Paciente de la Oscuridad",
+                    "portada": "/s7ky4EslzBrF3DmMSBkUymst0HK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y044rzm1u9sq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Pelea Limpia y Pelea Sucia/ Transgredir con buenas intenciones",
+                    "portada": "/xfPhwO8WZA1wc1xAJAVtH1QP2nF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1eb849j949rr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Al grito de guerra",
+                    "portada": "/cIHDb7vhyKu3aobieX5xVggwcTU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-li01nr5iv00i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "El día de la llegada de la diosa (Sufrimiento)",
+                    "portada": "/yehhiToHBqiQ6DxOhC7yN9GOgZv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e40vh24cc976.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Llega una diosa a Japón",
+                    "portada": "/loIOR44XLvGJkQlQ4CvoitOSNCv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5d5fefc8oao6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Estilos sin códigos morales",
+                    "portada": "/iE4KoTgm1bJWCJnnR7OYzUW8WFV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-u9uqzrupkiu7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "El pájaro azul que no se puede controlar",
+                    "portada": "/7w5EQJW4hEOOni5KLgHuYwj1XqU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-77o3go7xf7th.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Peligro en la quinta clase",
+                    "portada": "/uhHVxCzc5efAudt4KJ7BXprRsPY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qu9n5wq2skjr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "",
+                    "portada": "",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sn4tm6xiixy6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Full Metal Panic? Fumoffu"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/g40IZeELxvecDuwMh8AZLfzkfJF.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "El final de los días",
+                    "portada": "/ixzkszYHeWgss2tcbUX9M7rGkr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-23lxaknphrbf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Lo que se encuentra debajo de la superficie del agua",
+                    "portada": "/ieztkMCCWSN7BRZ8VTGxk5GclYM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vghd9dr5aq7l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "El laberinto y el dragón",
+                    "portada": "/6v1txdkSVeFoeix0hwFCA05trPP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1ql0easpu7b8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Luz del día",
+                    "portada": "/3tm5eZFXKLJoKP6YLWRJA8CfOT9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ahtulberp6fu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Hermosa Sicilia",
+                    "portada": "/7zdb4NZIhmALGLSN4qQ9oW4CPI6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n25ckcf9xth3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "A las puertas del paraíso",
+                    "portada": "/xt40gFYoFsKhbOM9RxsEDi9wefU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wfilhlxu87gw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Abandonado",
+                    "portada": "/gIj9EAVuOr1AhUdTWe6JtTXFXYU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bjcyrin0m5x0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "El ritmo de la jungla",
+                    "portada": "/tfC8xpzqIDzGyDTAtLBucPJZj7U.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mlipqjxhw03j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "El problema de ella",
+                    "portada": "/1aX4NxF3EmU4Fg9ztBUkImDV2kW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-600t38dv1lrb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "Dos en Hong Kong",
+                    "portada": "/cSsd4xsAdQ2c7R3uePONM20iK0N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-btf7j1i9ecq2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "El problema de él",
+                    "portada": "/zX5S6KpWzLrJcgSowdY4kFRYfzM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-58qmq3w5pdeq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Hong Kong en llamas",
+                    "portada": "/vOIuNXfN8bdfVikMEp200ovUhyH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vc2vf917vhq7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "Continuando día a día",
+                    "portada": "/4pIynVHUgpUtTWp56riwH2B7IAg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6ivccrx69gqa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Full Metal Panic! The Second Raid"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/30NLHTP8iVS5s2ejtDJEIRsrcqK.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Hora Cero",
+                    "portada": "/aWhF5lnzuyUdLguPOXfjDrsBicV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9jqzzc1la76t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "Control de Daños",
+                    "portada": "/dksvpiPHT8qbhF986VB2mFkLiAN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1him55038as7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "Un gran porcentaje",
+                    "portada": "/rzJAvxKSNseOT4Ssr8vLjCOsdhN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nj5fw5yscorh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "Por mi cuenta",
+                    "portada": "/yTqcghaVaczHIS5npA1rXaTqeZr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2mlvzqbzkasy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "Bienvenido a la jungla",
+                    "portada": "/yAMWRcW1pTZaQpAzOEwRAJrmTxb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0kz9yuii25re.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "Descanso Podrido",
+                    "portada": "/tXWviuqsRgymDKeOdisfQQpQPZK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9ca6cwiti6l9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "Matanza Gigante",
+                    "portada": "/bHeMqxHI6mscTQrWL4e1s0lu0Dm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1zd90e8i683b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "Fuerza de un Hombre",
+                    "portada": "/AlxPHgvdMesDtcDt2uG9rZ9uU36.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-92ifyxcngf5z.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "La bruja caída",
+                    "portada": "/68shZAj0Ys64wHGFRoqzDirREkS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-loutivuk28ss.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "Adelante, adelante",
+                    "portada": "/yFFXI29IivhohFXg4jW2I0IRpY6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ugn0fnc6mm95.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E11",
+                    "episode_number": 11,
+                    "nombre": "Noche tormentosa",
+                    "portada": "/gV2Pr2HAlV4AhAqZ7gmpha4QllG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3phwg0twalad.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E12",
+                    "episode_number": 12,
+                    "nombre": "Alegrame el dia",
+                    "portada": "/hewLodnXcIytXy1z7hhAm56lpp3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hwfifpgtw48h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Full Metal Panic! Invisible Victory"
+        }
+    ],
+    "added_date": "2026-12-15 00:19:52",
+    "created_at": "2026-12-15 00:19:52",
+    "updated_at": "2026-12-15 00:19:52",
+    "update_states": "No actualizado"
+}
