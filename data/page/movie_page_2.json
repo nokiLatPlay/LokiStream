@@ -1,5 +1,24 @@
 [
     {
+        "id": "1797299162",
+        "tmdb_id": "107",
+        "titulo": "Snatch. Cerdos y diamantes",
+        "imagen": "/ziWecvSRGjqeNKPx3kMqlYwssDo.jpg",
+        "type": "movie",
+        "year": "2000",
+        "etiquetas": [
+            "Crimen",
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 7.79999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-14 20:46:02",
+        "created_at": "2026-12-14 20:46:02",
+        "updated_at": "2026-12-14 20:46:20",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797299117",
         "tmdb_id": "4108",
         "titulo": "Transporter",
