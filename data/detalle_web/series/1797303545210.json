@@ -1,0 +1,883 @@
+{
+    "id": "1797303545210",
+    "tmdb_id": "9103",
+    "titulo": "Kimagure Orange Road",
+    "original_name": "きまぐれオレンジ☆ロード",
+    "imagen": "/3U2ssrc49I4mtX0bQwi7sWi2qB1.jpg",
+    "backdrop_path": "/2uWeRVhnK0Jr4lOvmVD4gIAz0Fh.jpg",
+    "type": "anime",
+    "year": "1987",
+    "etiquetas": [
+        "Animación",
+        "Comedia",
+        "Sci-Fi & Fantasy",
+        "Drama"
+    ],
+    "temporadas_count": 1,
+    "episodios": 48,
+    "status": "Ended",
+    "rate": 6.79999999999999982236431605997495353221893310546875,
+    "sinopsis": "Kyosuke, un adolescente con poderes especiales, se enamora de Madoka, una chica que actúa diferente en privado y en público. Al mismo tiempo, trata de no herir a Hikaru, quien se siente atraída por él. Mientras él lucha por mantener su secreto, sus hermanas no parecen preocuparse tanto.",
+    "cast": [
+        {
+            "name": "Hiromi Tsuru",
+            "character": "Madoka Ayukawa",
+            "profile_path": "/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+        },
+        {
+            "name": "Toru Furuya",
+            "character": "Kyosuke Kasuga",
+            "profile_path": "/2et31Lo8I0gRbyYFaOu3TBRby7U.jpg"
+        },
+        {
+            "name": "原えりこ",
+            "character": "Hikaru Hiyama",
+            "profile_path": "/vC1qrStEXd2ujancWhilKn5ewag.jpg"
+        },
+        {
+            "name": "Chieko Honda",
+            "character": "Kurumi Kasuga",
+            "profile_path": "/jwiQU6VwXjeqx3U3KDXItzMJ5JJ.jpg"
+        },
+        {
+            "name": "富沢美智恵",
+            "character": "Manami Kasuga",
+            "profile_path": "/42Au1FT7mGOghHcrlX8g44v6dTG.jpg"
+        },
+        {
+            "name": "富山敬",
+            "character": "Takashi Kasuga",
+            "profile_path": "/d0ZWVc1fGF6JYJ6hpkK6ciwjQqk.jpg"
+        },
+        {
+            "name": "難波圭一",
+            "character": "Seiji Komatsu",
+            "profile_path": "/qazcRBlCE0XJMeXIiSUvPcZNsd8.jpg"
+        },
+        {
+            "name": "Kenichi Ogata",
+            "character": "Jingoro",
+            "profile_path": "/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
+        },
+        {
+            "name": "Naoki Tatsuta",
+            "character": "Kazuya Hatta",
+            "profile_path": "/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+        },
+        {
+            "name": "Yasunori Matsumoto",
+            "character": "Mitsuru Hayakawa",
+            "profile_path": "/12vPpqoppN12i3Zk313dwQsUQYi.jpg"
+        },
+        {
+            "name": "Yūsaku Yara",
+            "character": "Master",
+            "profile_path": "/73cpMM1uWJiiZ1u4BymUQmTb22j.jpg"
+        },
+        {
+            "name": "Masami Kikuchi",
+            "character": "Yūsaku Hino",
+            "profile_path": "/K04o1MqKbw5Vxjwe2WoKKCsrcV.jpg"
+        },
+        {
+            "name": "中島千里",
+            "character": "Ushiko",
+            "profile_path": "/mBofNtgjVgUKf4zvci9mYEPOUQu.jpg"
+        },
+        {
+            "name": "鈴木勝美",
+            "character": "Umao",
+            "profile_path": "/4762dGg2VlPlnCqonH6VcMAiXqm.jpg"
+        },
+        {
+            "name": "川島千代子",
+            "character": "Hikaru's Mother",
+            "profile_path": "/uCL7tlnrLjx0Fx1jC0su5WckMoX.jpg"
+        }
+    ],
+    "first_air_date": "1987-04-06",
+    "last_air_date": "1988-03-07",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/ixN9gGjfw5ecnK2qjgkTBPl1cvg.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "¡Un alumno nuevo! El tímido primer amor",
+                    "portada": "/ah9tIfaba9KKTm9lznZ4n6cZnmb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s5afuuflha28.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Un besito de limón para aquella chica",
+                    "portada": "/jJtojZcZcLaN6voRVM5XHEWDkyN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lyqhcnbizxg9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Cambios de humor, la primera cita en los botes de remos",
+                    "portada": "/zsfG1jHE7ZFqPHN3lFM0V6hSQne.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q7hu6t47mqmd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "¿¡Hikaru?! El alboroto de la experiencia C",
+                    "portada": "/44u3CwekIRDxAJDSuw6vOLrnApE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9x90kik170up.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Un secreto para dos, el complicado empleo a tiempo parcial",
+                    "portada": "/nmAf0DufJQQF9M7HgDG61qgRQeO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vlljceve9i80.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Ese tío es un rival, los exámenes parciales del amor",
+                    "portada": "/nSMitHg2em2tVvw2LwjiqfWg2Cf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9orgioadljor.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "La vida privada de Madoka, el beso chispeante",
+                    "portada": "/hgpAJcQ9on89ctqYTjiyoQ7cVXN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bfiieqqq7kra.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Tu sonrisa, la oportunidad fotográfica de la playa",
+                    "portada": "/a6mN4vGQDzcinGWPRCy9mtz3MIm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7o820nuwxbm8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Kurumi enseña métodos para ligar",
+                    "portada": "/gFEVVrXonPxvXkZK5LymGYKmlAa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gwvsqg5fly8v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "¿Un sueño premonitorio? Hikaru se muere",
+                    "portada": "/5zyRf0GDlF8HOMnIJj1m4UKRHJo.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xy5hsv886i20.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "¡No hagas sonar las campanas de boda!",
+                    "portada": "/61Euw1DStPL4c9segBISSfdfK4I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mysb557o81w5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "¿Estudiar en América? Adiós, Madoka",
+                    "portada": "/cujSwpQUA2bmTyHUjU2dPDmCoHG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0zmgzclodcuf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "¡Fijando la mirada! La gran transformación de Hikaru",
+                    "portada": "/64jBJdeBG70B1J3MW2D7kLyqZBe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2ykldiqsjowf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "¡Un sueño premonitorio! Madoka odia a los hombres débiles",
+                    "portada": "/3JDXcgI1TNKFkQbhjZ0xQP9nyvR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8gg4579ijjj0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "La decisión de Madoka. Poner fin al triángulo amoroso",
+                    "portada": "/MaXwBPGGor0bMh4T60x2pSxxKh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xhka56z9jc5u.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Lo creas o no, Madoka ha visto un OVNI",
+                    "portada": "/7jcWxigrtvEOOloo056Wx111ED0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fx2d0jbdkkqw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "¡La tentación del verano! De repente, una doble cita",
+                    "portada": "/wCMBrqqdUvEoHFXStjgqlze9Ayl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b2kfe2tbvkwn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "¡El reto de Madoka! La legendaria ola gigante del fantasma de la playa",
+                    "portada": "/pN8dhIhRg3Q1alIqrpnOnevnXAM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yq0ld224q8i4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Una experiencia para dos, la isla prohibida del amor",
+                    "portada": "/kSakb5l8pAkk15REm5PFqKgn3TF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l962ocgeqocp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "¡Hikaru es testigo! Los campamentos de verano están llenos de peligros",
+                    "portada": "/i1zul7Br47Z8OX79i7Piqc0K6WF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7f73j248trup.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "¡Kyosuke en apuros! El dulce susurro de la cumbre borrascosa",
+                    "portada": "/csXms2lDX2rYt5SHcBM9StkUYz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uapmvpaxn8y5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "¡Relación adulta! El secreto del regreso matutino de Madoka",
+                    "portada": "/7ppvbv2CSC8Ixwi9bQHPohkL2fz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-spyoed0nu6u7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "¡La pelea entre Kyosuke y Madoka! La maratón del amor",
+                    "portada": "/4VMPoFkkYWWJ6w3Gp2zKa9Trhhp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6zslmy7f7yiy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "¡Aparece Kazuya! ¡Cuidado con el niño terrorífico!",
+                    "portada": "/bQx34sfkYcMrINpMPHsXJnveyL4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1f8443ce17ll.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Una autosugestión peligrosa! La transformación de Kyosuke",
+                    "portada": "/pA7QpQWOl068KfS9O1CDVjEOSn0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-seerwjc1cf4x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "¡Kyosuke se convierte en niño! El acercamiento a Madoka",
+                    "portada": "/lTY3LhZd5tpXXCt34KQo12yeysc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fjvsbn23y853.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "¡Madoka en el punto de mira! La demostración de hombría de Kyosuke",
+                    "portada": "/lwCtBbzuoFGs34H6Osnf60lZTCU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fej6d3sjrbn4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "¡Una decisión peligrosa! La gran aventura de Manami",
+                    "portada": "/qoo6Q1yJ2ezJkB2egw19NMTph96.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2h0xrjlbhi3h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "¡No llores Jingoro! El celo del amor y la juventud",
+                    "portada": "/pThQpYnDQRpI8VXyrYlH7Zrhktb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tuex9ua8mzuf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "¡La historia de las hojas de los árboles! El episodio infernal del primer amor de Kurumi",
+                    "portada": "/wjDDBJvxjEyqiGH2nd36D8pCYtu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0l3gc9hdjeaz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "¡Madoka y Yuusaku! La marcha de la fuga de los jóvenes amantes!",
+                    "portada": "/fBat2jzHoTsGTxECCqT7fRSUZiQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t7tealkr0eta.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "¿El cumpleaños llega dos veces? Kyosuke hace un salto en el tiempo",
+                    "portada": "/n1FSfx0vV2GcyozefeicmnKnSnC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-duhd8ix79i1i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "¡Extraña Madoka! 120% de sinceridad con unas setas",
+                    "portada": "/pAinpnRdR9V40r0ot737cveVkh8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qbt6exxx995a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "Raíces de infarto. Madoka en el misterioso pueblo",
+                    "portada": "/n7Lokpr5DDt69N0DePCaoUAWolG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jps2zxj7xtcd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "¡Perversiones con cámara! El robot Kyosuke",
+                    "portada": "/parNnghBJzrAb1gFIqtIlzSrbnM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zd05rhea474n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E36",
+                    "episode_number": 36,
+                    "nombre": "¡Adios Kyosuke! Los poderes sobrenaturales, grabados en video",
+                    "portada": "/tNvttTmsrEeou201oqDUvxq9te2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ey3anfkmrih6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E37",
+                    "episode_number": 37,
+                    "nombre": "¡Nobleza naranja! El duelo de Madoka bajo la tormenta de nieve",
+                    "portada": "/AaCt0EbDuLzIU3NFKlpnCBQD3Aw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i5wju7ojmzaf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E38",
+                    "episode_number": 38,
+                    "nombre": "¡Kyosuke viaja en el tiempo! Triple Navidad",
+                    "portada": "/uoPzZeNym48Yh0XnB8bv0K2RIoR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kpays1bwh09g.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E39",
+                    "episode_number": 39,
+                    "nombre": "¿Madoka hipnotizada? Kyosuke, un Año Nuevo peligroso",
+                    "portada": "/tlOBdDp0MYJdc930sfjb3vSQ34w.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-48kf88abq0m6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E40",
+                    "episode_number": 40,
+                    "nombre": "¡El primer sueño del año! El contraataque del monstruo Jingoro",
+                    "portada": "/kmIoKDDoccEVuIoRdDaRxJ2uKjv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tsvhjkmlvcw3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E41",
+                    "episode_number": 41,
+                    "nombre": "¡Madoka paralizada! El mágico reloj de Kyosuke",
+                    "portada": "/ne6C6s1WPtZz6AwxXj02klVeAxn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1fijivf156dh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E42",
+                    "episode_number": 42,
+                    "nombre": "¡Madoka es todo un éxito! Kyosuke finalmente se declara",
+                    "portada": "/hgZfeksYXEj3sr7MbaoZCeTBSRB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9cm3tlftpzyh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E43",
+                    "episode_number": 43,
+                    "nombre": "Hikaru destrozada. Persigueme hasta la costa invernal",
+                    "portada": "/hH43fWghVkqevXMEVQBME1ER3F5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-us0u7ubnnbyk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E44",
+                    "episode_number": 44,
+                    "nombre": "¿El sabor del amor? El infernal San Valentín de Kyosuke",
+                    "portada": "/8QNRGQPXrcOvvutwjhlJgOu6IWW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qajbf4wcpfpw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E45",
+                    "episode_number": 45,
+                    "nombre": "Hikaru ha fallecido. Y todos se han ido",
+                    "portada": "/habY9WMLSNYzqfn011CfmqkmZDS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7gidlzo1kd7l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E46",
+                    "episode_number": 46,
+                    "nombre": "¡Una noche de plata! Una telecabina para los dos solos",
+                    "portada": "/8fwjzBktEjE2ifwrP6A08cKp79l.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dwb6iut0bcrg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E47",
+                    "episode_number": 47,
+                    "nombre": "El presentimiento de una despedida. En busca del primer amor de Madoka",
+                    "portada": "/jQ6iV7PDBWG4uwgJTQfaMOuwr7b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4yv644xtiq5d.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E48",
+                    "episode_number": 48,
+                    "nombre": "El amor está atrapado, y volver a empezar",
+                    "portada": "/rSXNlaFSryX7GXQeVDvtoLQ2JdK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v1qfc5qgbjst.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-14 21:59:05",
+    "created_at": "2026-12-14 21:59:05",
+    "updated_at": "2026-12-14 21:59:05",
+    "update_states": "No actualizado"
+}
