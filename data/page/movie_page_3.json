@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797302491",
+        "tmdb_id": "384018",
+        "titulo": "Fast & Furious: Hobbs & Shaw",
+        "imagen": "/3KHGWvWDfMa8enQqezGim3aMBQw.jpg",
+        "type": "movie",
+        "year": "2019",
+        "etiquetas": [
+            "Acción",
+            "Aventura",
+            "Comedia"
+        ],
+        "calidad": [],
+        "rate": 6.79999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-14 21:41:31",
+        "created_at": "2026-12-14 21:41:31",
+        "updated_at": "2026-12-14 21:41:48",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797302437",
         "tmdb_id": "385687",
         "titulo": "Fast & Furious X",
