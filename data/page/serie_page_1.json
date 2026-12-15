@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797307783138",
+        "tmdb_id": "21734",
+        "titulo": "La Super Dimension Fortress Macross",
+        "imagen": "/rF4dltR2NIaNx5zYpKl9x50zCBP.jpg",
+        "type": "anime",
+        "year": "1982",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy",
+            "War & Politics"
+        ],
+        "rate": 7.9000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-14 23:09:43",
+        "created_at": "2026-12-14 23:09:43",
+        "updated_at": "2026-12-14 23:09:45",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 36,
+        "status": "Ended"
+    },
+    {
         "id": "1797307696801",
         "tmdb_id": "21311",
         "titulo": "Michiko a Hatchin",
