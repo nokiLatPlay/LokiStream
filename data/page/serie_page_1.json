@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797311161403",
+        "tmdb_id": "27845",
+        "titulo": "The Prince of Tennis",
+        "imagen": "/lRPTi3UtXV2OSIQuXHjUcRm9393.jpg",
+        "type": "anime",
+        "year": "2001",
+        "etiquetas": [
+            "Animación",
+            "Comedia"
+        ],
+        "rate": 8.300000000000000710542735760100185871124267578125,
+        "added_date": "2026-12-15 00:06:01",
+        "created_at": "2026-12-15 00:06:01",
+        "updated_at": "2026-12-15 00:06:09",
+        "update_states": "No actualizado",
+        "temporadas": 7,
+        "episodios": 178,
+        "status": "Ended"
+    },
+    {
         "id": "1797310934700",
         "tmdb_id": "30977",
         "titulo": "Toaru Kagaku no Railgun",
