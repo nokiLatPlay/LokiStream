@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797311992905",
+        "tmdb_id": "39379",
+        "titulo": "Full Metal Panic!",
+        "imagen": "/tU547xrMnex3F042WcUTCtuDxaA.jpg",
+        "type": "anime",
+        "year": "2002",
+        "etiquetas": [
+            "Animación",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 7.20000000000000017763568394002504646778106689453125,
+        "added_date": "2026-12-15 00:19:52",
+        "created_at": "2026-12-15 00:19:52",
+        "updated_at": "2026-12-15 00:19:56",
+        "update_states": "No actualizado",
+        "temporadas": 4,
+        "episodios": 61,
+        "status": "Ended"
+    },
+    {
         "id": "1797311878772",
         "tmdb_id": "37546",
         "titulo": "∀ガンダム",
