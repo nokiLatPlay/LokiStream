@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797308150933",
+        "tmdb_id": "21735",
+        "titulo": "Macross 7",
+        "imagen": "/AksZ3koOISOL2lRbpXWiNbOxXOE.jpg",
+        "type": "anime",
+        "year": "1994",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure"
+        ],
+        "rate": 6.9000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-14 23:15:50",
+        "created_at": "2026-12-14 23:15:50",
+        "updated_at": "2026-12-14 23:15:53",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 49,
+        "status": "Ended"
+    },
+    {
         "id": "1797307783138",
         "tmdb_id": "21734",
         "titulo": "La Super Dimension Fortress Macross",
