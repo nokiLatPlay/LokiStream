@@ -1,0 +1,1264 @@
+{
+    "id": "1797310934700",
+    "tmdb_id": "30977",
+    "titulo": "Toaru Kagaku no Railgun",
+    "original_name": "とある科学の超電磁砲",
+    "imagen": "/clPfDVNKT8hkmH7ydBSxQ3dxup9.jpg",
+    "backdrop_path": "/cGgqLzBGUY0dxsE5i3W7SXBGRbe.jpg",
+    "type": "anime",
+    "year": "2009",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Comedia",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 3,
+    "episodios": 73,
+    "status": "Ended",
+    "rate": 7.4000000000000003552713678800500929355621337890625,
+    "sinopsis": "En una ciudad donde gran parte de las personas tiene poderes sobre humanos que pueden ser explicados por medio de la ciencia, Misaka Mikoto es conocida como “Railgun” uno de los pocos Esper que llegaron al nivel 5 el máximo nivel de poder que se puede poseer.",
+    "cast": [
+        {
+            "name": "Rina Sato",
+            "character": "Mikoto Misaka (voice)",
+            "profile_path": "/kk0Tir25lDqdqYHHnYCpknGgZCa.jpg"
+        },
+        {
+            "name": "Satomi Arai",
+            "character": "Kuroko Shirai (voice)",
+            "profile_path": "/v95wU1gpSLAOJS5yKFTxyheXAW2.jpg"
+        },
+        {
+            "name": "Aki Toyosaki",
+            "character": "Kazari Uiharu (voice)",
+            "profile_path": "/crZpbb0ILJnH7mIYZV2l4uqQx1J.jpg"
+        },
+        {
+            "name": "Kanae Ito",
+            "character": "Ruiko Saten (voice)",
+            "profile_path": "/te4l0fzbfhtKWqNHPYdGZBXMmxt.jpg"
+        },
+        {
+            "name": "Minako Kotobuki",
+            "character": "Mitsuko Kongou (voice)",
+            "profile_path": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg"
+        },
+        {
+            "name": "Atsuko Tanaka",
+            "character": "Harumi Kiyama (voice)",
+            "profile_path": "/pacuup8TMK9SFsSJOY8jlbyzkFt.jpg"
+        },
+        {
+            "name": "Atsushi Abe",
+            "character": "Toma Kamijo (voice)",
+            "profile_path": "/b59PickRsrhT6kaUKN2dD8c7ip.jpg"
+        },
+        {
+            "name": "Kana Ueda",
+            "character": "Mii Konori (voice)",
+            "profile_path": "/us6FMwXCeSUR2YyByxVcgOUjiIA.jpg"
+        }
+    ],
+    "first_air_date": "2009-10-02",
+    "last_air_date": "2020-09-25",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/mQ0yxtEgZa0eyWdlvGQtJKFkYZZ.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Electromaster",
+                    "portada": "/sQhU1Qw991RwBPX1USWYOEdO8lf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-13waohrgh23p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Tienes que Hidratarte si vas a Trabajar Bajo el Sol",
+                    "portada": "/lI8Adi0mmCmz7sCIJdJR4XcOa6L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tdr7akzpksi3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Tokiwadai Bajo Fuego",
+                    "portada": "/eVPrf0L3yVL0WmArGxyeWRZ4AHv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-c4q86xdcjolv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Leyendas Urbanas",
+                    "portada": "/kh6zqRBKgXhmyvzTEJnWOCb1oPH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7o36seg2qtsv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Cierto Entrenamiento de un Par de Novatas",
+                    "portada": "/ay3DddmNq5t73RCg56hfKSqijuX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-luaengeiswm7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Todos son bastante entusiastas en este tipo de cosas",
+                    "portada": "/2yawu4PnJGswxX0aHNR8zqmyzzl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x9x828ujugpp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Habilidades y Fuerza",
+                    "portada": "/lHzQBZI7E4eHnZqITxwzDYpl9MJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-36etygm7pzl9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Level Upper",
+                    "portada": "/bNYU8nRsf8U9M8nggj9HX23OroC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zl54jd9089fy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Reporte Mayoritario",
+                    "portada": "/8op5Y340tMs3ohR4qwK585hH2kR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9jgn9fagynqy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Mayoría Silenciosa",
+                    "portada": "/oCOxiJhnvKiAN5oaBD5WAc0sGHT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6gm05a5xhw9o.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Kiyama-sensei",
+                    "portada": "/mP0rgcql3gLdptgry6wMJfhHbWk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-muot42pyq6f4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Explosión AIM",
+                    "portada": "/oDwLc9Scg7DxS1ldMz99gnceLQU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q3ah53l5ampp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Con un bikini, las personas sólo ven el top y la parte de abajo",
+                    "portada": "/kY2WESFVQ7DVpf1cQmQ3ILlW3tU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d4awx6xhbsps.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Talleres Especiales",
+                    "portada": "/2mhNcIPoyQnMtrsMiiMxukR63Ce.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p7bpdwggffu8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Skill-out",
+                    "portada": "/exf1CM0WW1PjN9P3XglZcieXoS5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tljbwhk3o5ba.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Ciudad Academia",
+                    "portada": "/oEbxndfnK9ckUtjslgCEGN0tHsa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8r9l8l41elqw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "Ortografía del verano",
+                    "portada": "/sXEXmQvMbSuW5h9hnBdrZ3idPaW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-282puz5awbif.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Jardín Asunaro",
+                    "portada": "/4GRRizgw8ce3ROTwnTnEm8RoaFB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b360fvpyq3zo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Festival de Verano",
+                    "portada": "/xddolC0B0zGzdswLGMTCKMzu2s8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-463riuu65zjb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Poltergeist",
+                    "portada": "/qaf8l8YzOQppPoVqWnuYLEur8An.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vs3lj7vkqxjn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Voz",
+                    "portada": "/6EFZSugqhZfm6mWbPb0Uz5pnyb3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ykt2w02oa326.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Nivel 6, Una persona ordinaria alcanza la voluntad de los cielos",
+                    "portada": "/zAxwMO4Ft6kQUpf8N3iwcOPLMIs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xzl07hsujw9k.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Ahora, ¿Que es lo que ves?",
+                    "portada": "/yn0ANhn5X4Oq7tPqS7rUHIEfRug.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ktt8d890q655.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Queridas Amigas Mías",
+                    "portada": "/1OHZBRxmtwRRhUMW20cySsTuYy4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3dtpt83rdjcy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Toaru Kagaku no Rērugan"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/suNl45owxdnVlQrxVl9MrXsYACX.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Railgun",
+                    "portada": "/nonGkxM0Lk2hcEWSu190onovrMz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-whivthg5kd3z.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Vida interrumpida (Crítico)",
+                    "portada": "/aNeKaFwFitxIz3r1EFA4Lplxa72.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1ebwpcxab8tx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "El plan de producción en masa de Railgun (Proyecto Radio Noise)",
+                    "portada": "/hfqkbWCgiYE48JZBGqJ9AJF8wzq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kktys3n6qg40.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Hermanas",
+                    "portada": "/iqRdjG7lcOIpSMwOAwaLS1rQKIr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5tz6sdr3riga.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Proyecto de ascenso al poder definitivo (Proyecto del cambio a Nivel 6)",
+                    "portada": "/o3MBG1WVVKUlRyNkVDDkShtokCC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-35nudezj2idq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Por qué puedo verlas a todas",
+                    "portada": "/p0po1GhLGVWHXKNHypvB5Yw9pkm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ngy9iq7mbimm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Me gustaría ayudarse, oneesama",
+                    "portada": "/cpKPp7PYaNJOmiyrXw3QAxjxsEB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4mqxfxumndgj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "ITEM",
+                    "portada": "/q10TUI8ahpWkpAOqyrtCmhrP8SS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ctbpml6vkvmu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Rastro de poder (Acosador AIM)",
+                    "portada": "/aUyQwQLjtbNALxzBavGBuvBf3GW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tjbzuou74o6r.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Desestabilizador de particulas (Meltdowner)",
+                    "portada": "/tYBwjQlUGqb9FRfKpFqXJOiuz9z.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q3cw1imknca4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Máquina expendedora",
+                    "portada": "/bc5dPtf9tu5q8R6eHSsy7pHRJv9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r3n5c16tn42c.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Diagrama de árbol (Tree Diagram)",
+                    "portada": "/cktumWtZPl0SZf4cFJsbXzByx8y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iqu72iozws0b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Un solo camino (Accelerator)",
+                    "portada": "/gPybFveZ4D96JqrFQokMtzfDlCu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pcx87sgq52tf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E14",
+                    "episode_number": 14,
+                    "nombre": "Promesa",
+                    "portada": "/iVeKYC1IpGrcmeMXSuiYENGwpY7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8v3yg9khm9on.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E15",
+                    "episode_number": 15,
+                    "nombre": "El más débil (Kamijou Touma)",
+                    "portada": "/aMVo6EvEZ0DCDy0LowbAIfNbN0G.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-55r608chy2ux.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E16",
+                    "episode_number": 16,
+                    "nombre": "La hermandad",
+                    "portada": "/lJayfnT3Gs0wjtfCcBWuUkObUeU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qsfsleoqesg7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E17",
+                    "episode_number": 17,
+                    "nombre": "Grupo de estudio",
+                    "portada": "/8MGU1vIJzeOdZD73GbM8JTyyc0C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gvsyr6cd6are.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E18",
+                    "episode_number": 18,
+                    "nombre": "Movimiento",
+                    "portada": "/m9GAovU3wRw1WEdqGjeXCE69cJx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ug93vlwnrb1z.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E19",
+                    "episode_number": 19,
+                    "nombre": "Junta de investigacion de Ciudad Academia",
+                    "portada": "/7M0x4ZfB9S3X6SuMfYKUyCbi31l.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2k3vlksqmsdd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E20",
+                    "episode_number": 20,
+                    "nombre": "Febri",
+                    "portada": "/fXHLdSyEFX1PR6COzkhjvibKZaQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3bfztkiisxd4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E21",
+                    "episode_number": 21,
+                    "nombre": "La oscuridad",
+                    "portada": "/yQM7jPEZkBguxUhYVJOWkuFnizt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ygkx5wywrb24.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E22",
+                    "episode_number": 22,
+                    "nombre": "STUDY",
+                    "portada": "/dFYq9pjVB1umohiGsFzVED3CdG0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9h1g0c3bz8l5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E23",
+                    "episode_number": 23,
+                    "nombre": "El amanecer de una revolución (Silent Party)",
+                    "portada": "/wf43QpHQsLVJ0VCv4eE3EtqZX2j.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9b3fcs7gy6h3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E24",
+                    "episode_number": 24,
+                    "nombre": "Fiesta eterna",
+                    "portada": "/nmXDTTrP64UTwqPOWtkwLxHvFdc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-klxogv8y53xp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "To Aru Kagaku no Railgun S"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/n7uqQXmFPqKDCmZ1TB7mcjYqsWV.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "Superpoderoso (Nivel 5)",
+                    "portada": "/ywWHgTysv9KcyIpPLQA19xF64Wc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fesmdy4x6klw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Festival Daihasei",
+                    "portada": "/8XJlVgS4WzA4PJpkC8fezmeaxgJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z2wlk87rcdlg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Caza de globos",
+                    "portada": "/1DOdZ9hmuLmoKlQSKlKrLMf4Was.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d6u3qs0hq440.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Manipulación",
+                    "portada": "/hMW61FAsv4SKn00370tHy3kYPfm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-81xs4mv9zvvk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "La confianza",
+                    "portada": "/878PMTkvrv1gGj7uXsapAvo75le.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-spa51hclk5s0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Empieza la batalla",
+                    "portada": "/wLJqmN3eegQ52qaHtehtnnhG4GZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zhharatwxh4u.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Los ojos son más fieles que los oídos. (Los ojos son más confiables que los oídos)",
+                    "portada": "/nlsRFmCzhcrg8aFrCTkBjK59WhW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6b8s19bbhcdv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "Cañón de riel x salida mental",
+                    "portada": "/2vUA4R43gSErvuU0BQmjvmpKq8c.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wd4fsla3gd2r.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Kozaku Mituri",
+                    "portada": "/2eKPMVcAPimKWrhdXJHjiB307ou.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fejrhanp4fz8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "Clon Dolly",
+                    "portada": "/3JJgTN8BB5IrK9mdVj2sTzwKChj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3e40ztsf0ht5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "Unirse a la batalla",
+                    "portada": "/dHGlrPR5TltETAFSEnB207XhV3j.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w3ldhulst0wa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Exterior",
+                    "portada": "/46rqldyGyV9JIZnEJmQBW3pEdTk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zn510r6d8qjk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "SYSTEM (Los que llegan a la voluntad del cielo en un solo cuerpo humano)",
+                    "portada": "/hkWLQMBlK5Q9jnqfXveL6v1CkWv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oddupo460s64.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E14",
+                    "episode_number": 14,
+                    "nombre": "Dragon Strike (Mandíbula del Rey Dragón)",
+                    "portada": "/mG1fTdg0KgdNZoxVzJ8VlCvUZwV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w71yozj8pxbp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E15",
+                    "episode_number": 15,
+                    "nombre": "Promesa",
+                    "portada": "/t5yb8Ajsqhma8gEeWA7wHg8gUn3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-skod4l0gmhe4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E16",
+                    "episode_number": 16,
+                    "nombre": "Clasificador de sueños (Dream Ranker)",
+                    "portada": "/bouz87STLOYgRMyu6GeUdLGQSh2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bsy6gmknkyjd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E17",
+                    "episode_number": 17,
+                    "nombre": "Precognición",
+                    "portada": "/1NzwmetdaAL4P7BkUibobOAjRYc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ua3jymp308pz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E18",
+                    "episode_number": 18,
+                    "nombre": "Busto Superior",
+                    "portada": "/5lkgWfOFgaol9Tmdfd5S2nWXkg9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wnozntot5ew5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E19",
+                    "episode_number": 19,
+                    "nombre": "Extraña coincidencia",
+                    "portada": "/gNj9t9D189EwWSzb9Elctvbe49Z.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-spk1htfazxn8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E20",
+                    "episode_number": 20,
+                    "nombre": "Tener una buena (Ha Det Bra)",
+                    "portada": "/vDaeihJmOS4OE7e4PeR25ulCqlb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fxrln68cczlg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E21",
+                    "episode_number": 21,
+                    "nombre": "'Doble' (Doppleganger]",
+                    "portada": "/9V7h5rbASm3ja9FRd5To7F6J9k.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xlu0xvipfv5y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E22",
+                    "episode_number": 22,
+                    "nombre": "Carroñero (Scavenger)",
+                    "portada": "/nD5ZfQj7iikofVtDIYIpb4vGKih.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e8azezn4qnwr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E23",
+                    "episode_number": 23,
+                    "nombre": "Posesión (Possession)",
+                    "portada": "/8vQZhZhDggIpV7O7Xm3suOa4Inq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hxvrr2dtchx3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E24",
+                    "episode_number": 24,
+                    "nombre": "Difusión",
+                    "portada": "/MKYsfXIgLX8mJke6Xb8OwpEVbX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yeacl8fusiv8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E25",
+                    "episode_number": 25,
+                    "nombre": "Mis queridas amigas",
+                    "portada": "/d4LG0LHEzGGga0S8aQfTRNVe65c.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z7nfuyllz9ph.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "To Aru Kagaku no Railgun T"
+        }
+    ],
+    "added_date": "2026-12-15 00:02:14",
+    "created_at": "2026-12-15 00:02:14",
+    "updated_at": "2026-12-15 00:02:14",
+    "update_states": "No actualizado"
+}
