@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797301405",
+        "tmdb_id": "866398",
+        "titulo": "Beekeeper: El protector",
+        "imagen": "/gBdhYoROX6SHE3vVnBfEHI7Ojma.jpg",
+        "type": "movie",
+        "year": "2024",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 7.29999999999999982236431605997495353221893310546875,
+        "status": "Released",
+        "added_date": "2026-12-14 21:23:25",
+        "created_at": "2026-12-14 21:23:25",
+        "updated_at": "2026-12-14 21:24:04",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797299643",
         "tmdb_id": "1197306",
         "titulo": "Rescate implacable",
