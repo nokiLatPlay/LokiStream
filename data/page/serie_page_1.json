@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797304560735",
+        "tmdb_id": "12598",
+        "titulo": "Black Lagoon",
+        "imagen": "/PTmMkCIMZ8m0Dc1FtEkVRZ12r3.jpg",
+        "type": "anime",
+        "year": "2006",
+        "etiquetas": [
+            "Action & Adventure",
+            "Animación",
+            "Drama",
+            "Crimen"
+        ],
+        "rate": 8,
+        "added_date": "2026-12-14 22:16:00",
+        "created_at": "2026-12-14 22:16:00",
+        "updated_at": "2026-12-14 22:16:03",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 23,
+        "status": "Ended"
+    },
+    {
         "id": "1797303545210",
         "tmdb_id": "9103",
         "titulo": "Kimagure Orange Road",
