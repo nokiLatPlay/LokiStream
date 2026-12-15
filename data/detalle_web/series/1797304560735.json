@@ -14,7 +14,7 @@
         "Crimen"
     ],
     "temporadas_count": 1,
-    "episodios": 23,
+    "episodios": 24,
     "status": "Ended",
     "rate": 8,
     "sinopsis": "La serie narra las aventuras de una compañía de transportes, no muy favorecida ante los ojos de la ley, establecida en la ciudad ficticia de Roanapur, en Tailandia. Se centra en el conflicto interno de Okajima Rokuro (Rock). Éste es un ejecutivo de una empresa japonesa que es secuestrado por la organización Black Lagoon, y que decide pasarse a sus filas después de ver la humillación a la que le han sometido sus jefes y el sistema al cual pertenece. Cerca de él se encuentra Rebeca (Revy \"Two-Hands\"), una joven china-americana muy buena con el manejo de armas pero bastante intolerante; ella protegerá a Rock a pesar de todos los sucesos que se presentan. Los acompañan Dutch, el jefe deBlack Lagoon, y Benny, un experto en informática y sistemas de comunicación.",
@@ -122,6 +122,22 @@
                         {
                             "nombre": "Vimeo",
                             "url": "https://vimeos.net/embed-rewqrp1x73pv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Cotos de caza iluminados por la Luna",
+                    "portada": "/vLRJFjIK4a8CCFjmQPIHj0dXuJc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Mp4upload",
+                            "url": "https://www.mp4upload.com/embed-wlpsrsk59xwr.html",
                             "type": "streaming",
                             "language": "Sub",
                             "quality": ""
