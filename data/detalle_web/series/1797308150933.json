@@ -1,0 +1,897 @@
+{
+    "id": "1797308150933",
+    "tmdb_id": "21735",
+    "titulo": "Macross 7",
+    "original_name": "マクロス7",
+    "imagen": "/AksZ3koOISOL2lRbpXWiNbOxXOE.jpg",
+    "backdrop_path": "/1uF9kDS4SqUQv0zTbVyHntrFvPV.jpg",
+    "type": "anime",
+    "year": "1994",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 1,
+    "episodios": 49,
+    "status": "Ended",
+    "rate": 6.9000000000000003552713678800500929355621337890625,
+    "sinopsis": "Una banda de rock debe jugar un papel clave en la defensa de una flota de colonias espaciales.",
+    "cast": [
+        {
+            "name": "Nobutoshi Canna",
+            "character": "Basara Nekki (voice)",
+            "profile_path": "/oYexnQo5k8MY2iYztDlr403H8rx.jpg"
+        },
+        {
+            "name": "Tomo Sakurai",
+            "character": "Mylene Flare Jenius (voice)",
+            "profile_path": "/AnJoKAXXwkUnYXO6S9SA2d5sjdr.jpg"
+        },
+        {
+            "name": "Takehito Koyasu",
+            "character": "Gamlin Kizaki (voice)",
+            "profile_path": "/8uBkNDKPNmp9JWgMUI02NVyfhi1.jpg"
+        },
+        {
+            "name": "Show Hayami",
+            "character": "Maximilian Jenius (voice)",
+            "profile_path": "/HU9LZJdb4H8coHiSaHiUprcFm1.jpg"
+        },
+        {
+            "name": "高乃麗",
+            "character": "Veffidas Feaze (voice)",
+            "profile_path": "/tzyRBSSYVy8hVBXBksDgBu5XQB9.jpg"
+        },
+        {
+            "name": "Masashi Sugawara",
+            "character": "Ray Lovelock (voice)",
+            "profile_path": "/hknlaSfQi9SvYX33uyiR8PrPmaM.jpg"
+        },
+        {
+            "name": "井上瑤",
+            "character": "Ivane Geperuniti (voice)",
+            "profile_path": ""
+        },
+        {
+            "name": "高乃麗",
+            "character": "Akiko Hojo (voice)",
+            "profile_path": "/tzyRBSSYVy8hVBXBksDgBu5XQB9.jpg"
+        },
+        {
+            "name": "Rio Natsuki",
+            "character": "Miho (voice)",
+            "profile_path": "/46BlB9cVS0Qq0XnG0lhqbbdbZna.jpg"
+        },
+        {
+            "name": "大林隆介",
+            "character": "Exsedol Folmo (voice)",
+            "profile_path": "/vX9XqfSkE4N5VTdbW3iCrqk4chs.jpg"
+        },
+        {
+            "name": "竹田えり",
+            "character": "Milia Fallyna Jenius (voice)",
+            "profile_path": "/ceLIUzOE2TaAztiJVjmT47P91qC.jpg"
+        },
+        {
+            "name": "岩男潤子",
+            "character": "Sally (voice)",
+            "profile_path": "/bKyMLT1MgDTnXafsq2ur32VMwY5.jpg"
+        },
+        {
+            "name": "Hiroki Takahashi",
+            "character": "Kinryuu (voice)",
+            "profile_path": "/lFwGUkR5Lj09FVz7s0xwFgQgeRi.jpg"
+        },
+        {
+            "name": "日比野朱里",
+            "character": "Billy (voice)",
+            "profile_path": "/1uU95ziw8A4WY6obbyARvuH0QuZ.jpg"
+        },
+        {
+            "name": "長沢美樹",
+            "character": "Jessica (voice)",
+            "profile_path": "/vawayMgXfIm2in79OQVS5WJeYp2.jpg"
+        }
+    ],
+    "first_air_date": "1994-10-16",
+    "last_air_date": "1995-09-24",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/zBWL8ws3iRxrFTTR7TAQw2B5aiV.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/sjuC5etFHYZrjMvO3r3jdeWBSEG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-as4hqfvxnlro.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/imIScs853X7YAjU71mqzCDDIQfZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0cvlr15w4u6a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/mZegIGf64K6w7rkeYv5Erk0mjqs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xo3es2r3qshi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/qsUWDUYhv92lPIoUkhm2HDBfbPi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2x4or9uxku40.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/xhZAbDIQhd944iCWyIoAHjgaYhE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3yio0268qfff.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/lPoiC5xvGKLNmZWA6pNUU8SzYCb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mj6i544846dk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/nH5LRVR9NqlXHZYG8ziC07jjgWN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fker4r55ckkg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/orLCnXA5oyowLVfdTgdA2AJtREv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2ya3u2olsg7b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/9Pry7ZyCLT9BVixZUqXERsC1tyz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-21qom9923epb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/yxQW4ARF4hP4o40fXQoWzrZKW8J.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6ieusm6qhvzw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/hASB34zFf0vu8McteiTMFxRIvX0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o3y2eqk4dsmq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/mvLnOIcP8zfVRMX48BEYGYV9SUA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ps0h5wtdbtpv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/2WtHdaYExRxLSeGV4OLf6ej4be0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m0fm4phudt3s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Episodio 14",
+                    "portada": "/yHT8d4JM6x5plKKr9z4J3c7A78V.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gw4lw7vfz43w.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Episodio 15",
+                    "portada": "/22I2iHQwEaoLQgpjmsrqxPRpMdt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vdgrbajb55wh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Episodio 16",
+                    "portada": "/zCjMpJQqLuvoroNgjBsBbgrBhwb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-odacl5gmdequ.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "Episodio 17",
+                    "portada": "/fk3fjmzHezcicEIppQPCh4Rp1V3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kkc1rlh59sbc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Episodio 18",
+                    "portada": "/pJK9XDC5356UNpHu5JCfxZSMwhs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8ml98sd2s96t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Episodio 19",
+                    "portada": "/9eOsWWOp8P5nOIDhcFW3mfa1RSv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2yjzz1zqicrp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Episodio 20",
+                    "portada": "/1rbXJ1KFuIcyNdmhYpTbGVgAnW2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ihau162i6plv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Episodio 21",
+                    "portada": "/uIW9NgimFglFiL0h1pt77xpr7Pr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5jujqewet2bl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Episodio 22",
+                    "portada": "/sk0bfSdWl8NWITm4hXgGlBrNAci.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-chcdf1e7hw52.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Episodio 23",
+                    "portada": "/8DvoM3uroikgX61CcFpd0rKKpop.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m8zrzo51wets.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Episodio 24",
+                    "portada": "/p9V5oYzvq8bf9xnUOVXaL8g3723.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-82f3vg04wg2d.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Episodio 25",
+                    "portada": "/v5k7TQXJh3YyNvhfghRYCg1S3GF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wlqxvuad7vea.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "Episodio 26",
+                    "portada": "/cwfHpbbrtWiFTHRIZ9DXzap3SRc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5mg14t42f4qk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "Episodio 27",
+                    "portada": "/dDGhms5I4ECXX0koK3ye64hRW62.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hvpkka1t75v3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "Episodio 28",
+                    "portada": "/ma9kB4lnVf00AIulHQSThuoNCNo.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7rx16tej363m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "Episodio 29",
+                    "portada": "/vBQ5ANILnFGPnTTX2B6XVaWzA6I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ivjn8moesxc2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "Episodio 30",
+                    "portada": "/czJFSz7uVLI6ozTfLi8SzQlAivH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z2s24qxq3k42.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "Episodio 31",
+                    "portada": "/zjnnE4JpZ31817yX2L2gHoBwiBt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z2o8rkq76j48.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "Episodio 32",
+                    "portada": "/up7yyg8YG47a9aCyFT8JhmsZ2vv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r37p89ryeckd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "Episodio 33",
+                    "portada": "/alkZr6O3GaPJ1MR6gEhodXhSisU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8qc36tndr6yu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "Episodio 34",
+                    "portada": "/ahPgY3th6Vpfwm7eoFVVYpiTQ5b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-69mn0hy5e7dk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "Episodio 35",
+                    "portada": "/eDqyMT9laBQPC3Lxhg7y58tvZkR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sz511tnf8dfv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E36",
+                    "episode_number": 36,
+                    "nombre": "Episodio 36",
+                    "portada": "/khmboXYPOGBoPEN4a93PEzb3B6C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gu64anb2focc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E37",
+                    "episode_number": 37,
+                    "nombre": "Episodio 37",
+                    "portada": "/7pbX0aV7cvqIjQx1msxlYfbQnXA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zmhg2zg8dy2o.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E38",
+                    "episode_number": 38,
+                    "nombre": "Episodio 38",
+                    "portada": "/hUQKIaDCuC3yaoZ697YTg3Fc5ft.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cm8h8rz90w46.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E39",
+                    "episode_number": 39,
+                    "nombre": "Episodio 39",
+                    "portada": "/mxJHpohm4jeekfR1sJ0LlhN2Kid.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q73f3gqqzfx4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E40",
+                    "episode_number": 40,
+                    "nombre": "Episodio 40",
+                    "portada": "/lS4DFo9dh7U6YhCQpkScfZwWM3u.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ivdnao6u73tm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E41",
+                    "episode_number": 41,
+                    "nombre": "Episodio 41",
+                    "portada": "/isPy9G2ypglDXAtGh4Whuxsbpw9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zc4d9t8mbi1r.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E42",
+                    "episode_number": 42,
+                    "nombre": "Episodio 42",
+                    "portada": "/4VO2YRis0MUBjeQHuo3VazLVJe8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xba5ctj567fi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E43",
+                    "episode_number": 43,
+                    "nombre": "Episodio 43",
+                    "portada": "/hbakLxGV313OvC9b8Aq8JAFCV1Z.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4dzrk1yyo38i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E44",
+                    "episode_number": 44,
+                    "nombre": "Episodio 44",
+                    "portada": "/zBOYQRopKCMEujuzkpmrusQGVeU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m2nodhb4p28b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E45",
+                    "episode_number": 45,
+                    "nombre": "Episodio 45",
+                    "portada": "/ypu8Ekh2aUpsd0Ai6OCem4egYNJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ycinjqn4it8m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E46",
+                    "episode_number": 46,
+                    "nombre": "Episodio 46",
+                    "portada": "/giUhB7JxIGanqW2ynAEeym8f4np.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nomo5c9dqu56.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E47",
+                    "episode_number": 47,
+                    "nombre": "Episodio 47",
+                    "portada": "/A7z80YqKxRYh4wM3aqjyzFkUSeA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r88ffv7mo4q6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E48",
+                    "episode_number": 48,
+                    "nombre": "Episodio 48",
+                    "portada": "/bdyK2h7yo0ODHP3Gp9DALeGGsLz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ltdhnvf1p3uz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E49",
+                    "episode_number": 49,
+                    "nombre": "Episodio 49",
+                    "portada": "/zIGcDFPXPMikYZEPTFmsY1cr6Fx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6dbugw3hzq9e.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-14 23:15:50",
+    "created_at": "2026-12-14 23:15:50",
+    "updated_at": "2026-12-14 23:15:50",
+    "update_states": "No actualizado"
+}
