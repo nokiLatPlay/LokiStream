@@ -1,0 +1,540 @@
+{
+    "id": "1797307543103",
+    "tmdb_id": "17149",
+    "titulo": "Vampire Knight",
+    "original_name": "ヴァンパイア騎士",
+    "imagen": "/cD7fAY2SKCQYbFPQ2tU02MctDO5.jpg",
+    "backdrop_path": "/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg",
+    "type": "anime",
+    "year": "2008",
+    "etiquetas": [
+        "Animación",
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+    ],
+    "temporadas_count": 2,
+    "episodios": 26,
+    "status": "Ended",
+    "rate": 8.199999999999999289457264239899814128875732421875,
+    "sinopsis": "Lo único que Yūki recuerda de su infancia es que a los 5 años, perdida en el invierno, fue atacada por un vampiro fuera de control, situación en la que fue rescatada por otro vampiro, llamado Kaname Kuran. Él la llevó con Kaien Cross, quien se convierte en su padre adoptivo y más adelante, en el director de la Academia Privada Cross. Sin embargo, la academia de elite oculta un secreto: los alumnos de la Clase nocturna son en realidad vampiros. El director y Kaname creen que es posible una convivencia pacífica de humanos y estos; así pues, Yuuki, junto con otro estudiante, llamado Zero Kiryuu, deberán ser guardianes de este secreto y procurar que la Clase diurna nunca se entere de la naturaleza de la otra.",
+    "cast": [
+        {
+            "name": "Daisuke Kishio",
+            "character": "Kaname Kuran",
+            "profile_path": "/cH2JIa3Uc2k95yIuB462GwocPuT.jpg"
+        },
+        {
+            "name": "Yui Horie",
+            "character": "Yuki Cross",
+            "profile_path": "/73yQlMWaiOMrhvPCNyOCbbCkILZ.jpg"
+        },
+        {
+            "name": "Mamoru Miyano",
+            "character": "Zero Kiryu",
+            "profile_path": "/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+        },
+        {
+            "name": "Junichi Suwabe",
+            "character": "Akatsuki Kain",
+            "profile_path": "/4S7c3n3r07A83HvkLrnWZGVhiHg.jpg"
+        },
+        {
+            "name": "皆川純子",
+            "character": "Ruka Souen",
+            "profile_path": "/vylNOlXVmYFW8TJgq3Dvgoq1dy5.jpg"
+        },
+        {
+            "name": "Eri Kitamura",
+            "character": "Rima Toya",
+            "profile_path": "/6aclsUgkBYm0868ZDyqegGHKTZt.jpg"
+        },
+        {
+            "name": "Fumiko Orikasa",
+            "character": "Shizuka Hio",
+            "profile_path": "/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
+        },
+        {
+            "name": "Hiroki Yasumoto",
+            "character": "Toga Yagari",
+            "profile_path": "/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
+        },
+        {
+            "name": "Hirofumi Nojima",
+            "character": "Haruka Kuran",
+            "profile_path": "/sKj8nGVxv4hci3xuZgiFYPZvaX5.jpg"
+        },
+        {
+            "name": "Jun Fukuyama",
+            "character": "Hanabusa Aido",
+            "profile_path": "/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
+        },
+        {
+            "name": "Susumu Chiba",
+            "character": "Takuma Ichijo",
+            "profile_path": "/3nUZrr5ghmqGxBgEfgX0wVMeUnN.jpg"
+        },
+        {
+            "name": "水野理紗",
+            "character": "Sayori Wakaba",
+            "profile_path": "/3zk9Eqv19LQOU2unCHi2bJgwxmX.jpg"
+        },
+        {
+            "name": "Mai Nakahara",
+            "character": "Maria Kurenai",
+            "profile_path": "/s8DBmM540SRlRzUplaapMaDo8vV.jpg"
+        },
+        {
+            "name": "Mamoru Miyano",
+            "character": "Ichiru Kiryu",
+            "profile_path": "/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+        },
+        {
+            "name": "保志総一朗",
+            "character": "Senri Shiki",
+            "profile_path": "/kBULhALfWrkacAuX9KZHBx27nfJ.jpg"
+        }
+    ],
+    "first_air_date": "2008-04-08",
+    "last_air_date": "2008-12-30",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/cD7fAY2SKCQYbFPQ2tU02MctDO5.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/2CmgqE92zjUISmfhlsyShwAOOG5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d38hyr7hxdf5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/usgBBdaKEq4Vf5WlDErHAAUCjrc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wifn4b6xc79x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/6E4IUdnTXEyOU2oKIkQ6OmcyLdF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ku4njowyaeu8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/kthVL5PfvzjrBBcEEztwIUypmVw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3kruc6d267jb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/23ACJmm9bqKtaprceUxNkLh5DPf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9wwrngjaip65.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/n1iNnlR1IEj0n1ln4lt8J4jQ5A.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-06x3e06fyq1u.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/ofTbqlqDt2gCXBHjn0cdPUTul4F.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fg8ujgajb5xn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/6HxogogUroGwjiS7rJKvvRi8ErP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lj8rs62f09t0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/zFY0p7BjhZahTVWdvbp6UcvILo0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kp4k0vrjouwo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/8BcriPLzddDUrkT2WmHP5GjHSxG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-56x3eanxl3b1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/jbWQX79LeVgOrvj8sDvp3X8b8fp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gni3rnfagz69.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/ibzuKQDIVKwrdMknWcjcCvPislA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r8wi0gctvyg2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/98jup0fp6c2s21WUldA4TdZp7eW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8d1wldxdhxxz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Vampire Knight"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/2gbSKDQt7Nt80gG0NPZwLHSsaOV.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/mWk1UgRuwsJmMzw9wZl655pG2La.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-swljlo6ldvt8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/sjD2oCXBHbgOVym5RyPbkuysABT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n858k46wteo0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/oGhVrgCMHaboR58mvw5q91HwwVv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-io2u410mllrt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/t06Ucw0Tjyys0L4sVQEkOJavkIY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4vcrqrl2pedo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/wS7wMUmHWtgxLpFKvrIO8QNeU1u.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ji0gn3e8ijy8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/9sVb6zifguHUKgbz9jhwpnvxeR3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b0hsl0cimtny.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/aerCdW0fmPfIEippICRJCHrh7IT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ol80smufujxq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/qlGWJz36yEzVXPsjZnVBRobJgTu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9u5fafvriwsy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/x2Y039T5q1qlBQExMGqDMkF8MHr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3u83mn0w7p7h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/qO3A9GYXJUpjNUOndSx5zC8eNGO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r9u19d0nznec.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/vfH4aapFCAH4YQUtVsXKO2YkSyM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jnjamatp33ha.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/qNN78U8nUglmVqX7HLytZuPrM5J.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4hbv023rwxi7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/9qosWQLqdW59hFiH1pBXzDGghuP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eq0qor1fcrcr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Vampire Knight: Guilty"
+        }
+    ],
+    "added_date": "2026-12-14 23:05:43",
+    "created_at": "2026-12-14 23:05:43",
+    "updated_at": "2026-12-14 23:05:43",
+    "update_states": "No actualizado"
+}
