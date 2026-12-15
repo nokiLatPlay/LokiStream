@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797302837",
+        "tmdb_id": "168259",
+        "titulo": "Fast & Furious 7",
+        "imagen": "/yWG5W4tKCQweHEdnKV4YEvqOBGx.jpg",
+        "type": "movie",
+        "year": "2015",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 7.20000000000000017763568394002504646778106689453125,
+        "status": "Released",
+        "added_date": "2026-12-14 21:47:17",
+        "created_at": "2026-12-14 21:47:17",
+        "updated_at": "2026-12-14 21:47:35",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797302792",
         "tmdb_id": "238713",
         "titulo": "Espías",
