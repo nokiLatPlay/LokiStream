@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797302642",
+        "tmdb_id": "299054",
+        "titulo": "Los mercenarios 4",
+        "imagen": "/2qxRrkayxSYiib4JCYRM3sasQe0.jpg",
+        "type": "movie",
+        "year": "2023",
+        "etiquetas": [
+            "Acción",
+            "Aventura",
+            "Suspense"
+        ],
+        "calidad": [],
+        "rate": 6,
+        "status": "Released",
+        "added_date": "2026-12-14 21:44:02",
+        "created_at": "2026-12-14 21:44:02",
+        "updated_at": "2026-12-14 21:44:19",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797302598",
         "tmdb_id": "337339",
         "titulo": "Fast & Furious 8",
