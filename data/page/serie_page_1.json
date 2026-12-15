@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797305188297",
+        "tmdb_id": "13265",
+        "titulo": "Dennou Coil",
+        "imagen": "/saVHPT3O0Llc37wcHk3o5pxaucd.jpg",
+        "type": "anime",
+        "year": "2007",
+        "etiquetas": [
+            "Animación",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 7.5,
+        "added_date": "2026-12-14 22:26:28",
+        "created_at": "2026-12-14 22:26:28",
+        "updated_at": "2026-12-14 22:26:30",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 26,
+        "status": "Ended"
+    },
+    {
         "id": "1797305087329",
         "tmdb_id": "12609",
         "titulo": "Dragon Ball",
