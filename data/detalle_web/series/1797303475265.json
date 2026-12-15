@@ -1,0 +1,955 @@
+{
+    "id": "1797303475265",
+    "tmdb_id": "1095",
+    "titulo": "Ghost in the Shell: Stand Alone Complex",
+    "original_name": "攻殻機動隊 STAND ALONE COMPLEX",
+    "imagen": "/cN5xiie7ZvN5JbXdsl1YA09Sh8i.jpg",
+    "backdrop_path": "/2rvFW70UeOMCTXGmYHij1bwHCiu.jpg",
+    "type": "anime",
+    "year": "2002",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Crimen"
+    ],
+    "temporadas_count": 2,
+    "episodios": 52,
+    "status": "Ended",
+    "rate": 8.199999999999999289457264239899814128875732421875,
+    "sinopsis": "En un futuro no muy lejano, el mundo se encuentra totalmente computerizado. Seres humanos con interfaces y cerebros artificiales se funden con máquinas alcanzando un nuevo nivel de existencia entre el mundo físico y la red digital. Para combatir los crímenes relacionados con las nuevas tecnologías ha sido creada una fuerza de choque antiterrorista con individuos 'mejorados' capaces de perseguir toda clase de criminales tanto en el mundo real como en el virtual. La Teniente cyborg Motoko Kusanagi y sus compañeros de la Sección 9 deben resolver una delicada crisis de rehenes, detener un tanque de asalto de última generación fuera de control y determinar la causa de los misteriosos suicidios de una serie de robots obsoletos. Todo ello antes de afrontar el desafío sin precedentes del esquivo pirata informático conocido como el 'Hombre que ríe'.",
+    "cast": [
+        {
+            "name": "Atsuko Tanaka",
+            "character": "Motoko Kusanagi (voice)",
+            "profile_path": "/pacuup8TMK9SFsSJOY8jlbyzkFt.jpg"
+        },
+        {
+            "name": "Akio Otsuka",
+            "character": "Batou (voice)",
+            "profile_path": "/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+        },
+        {
+            "name": "阪脩",
+            "character": "Daisuke Aramaki (voice)",
+            "profile_path": "/9H4Mr8CuifB8rtah1Psh6RpXE1d.jpg"
+        },
+        {
+            "name": "鈴木泰明",
+            "character": "Kubota (voice)",
+            "profile_path": "/yWFz2ZbxAR8GRgFVKTH5BY9ZHD6.jpg"
+        },
+        {
+            "name": "小野塚貴志",
+            "character": "Paz (voice)",
+            "profile_path": "/9WVRLtiUrfYnPIqEeDtLDYCKYa9.jpg"
+        },
+        {
+            "name": "Rikiya Koyama",
+            "character": "Hideo Kuze (voice)",
+            "profile_path": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+        },
+        {
+            "name": "山口太郎",
+            "character": "Borma (voice)",
+            "profile_path": "/4fJMC6twt0WZdbj5dBDVPi8rdKh.jpg"
+        },
+        {
+            "name": "Toru Okawa",
+            "character": "Saito (voice)",
+            "profile_path": "/dkVP18qK730qbki25nogZzBbfuM.jpg"
+        },
+        {
+            "name": "玉川砂記子",
+            "character": "Tachikoma (voice) / Uchikoma (voice) / Togusa's Wife (voice)",
+            "profile_path": "/652TiFmGTnXmx0s3yvZsQcwPBvd.jpg"
+        },
+        {
+            "name": "住友優子",
+            "character": "Nasami Kurta (voice)",
+            "profile_path": "/nby2ZaXT4JCIFOuZNgHKvVPlgpn.jpg"
+        },
+        {
+            "name": "Yutaka Nakano",
+            "character": "Ishikawa (voice)",
+            "profile_path": "/qpI179YMdnMPaiH2rqieep3SYC3.jpg"
+        },
+        {
+            "name": "関口英司",
+            "character": "Akafuku (voice)",
+            "profile_path": "/A1k5RpfMg3Vxl2415ZgVt4FQT9t.jpg"
+        },
+        {
+            "name": "大野エリ",
+            "character": "Operator (voice)",
+            "profile_path": ""
+        },
+        {
+            "name": "伊藤亜矢子",
+            "character": "Ran (voice)",
+            "profile_path": "/ifSsptd2vOWHv2Ta2MVSoQWIfWk.jpg"
+        },
+        {
+            "name": "檜山修之",
+            "character": "Sugi (voice)",
+            "profile_path": "/yxAzBPZGSzec9rtulmORY84ijzT.jpg"
+        }
+    ],
+    "first_air_date": "2002-10-01",
+    "last_air_date": "2005-01-08",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/fNDw3yhQA12kpK1k42ezXr3Vxi2.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Sección 9",
+                    "portada": "/tFi2OjRJsuBQZOc3b9inksy8Bv8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-01linzn5aopm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Sobre la pista",
+                    "portada": "/lMUBpNj50g5XRlhKD6UHX9ZTFI4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3f3jrciyaa57.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Una molesta rebelión",
+                    "portada": "/v476ukFJQeV9OSkUJkv7GkkqxNi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3qcilb5d6m3j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El dispositivo visual que ríe",
+                    "portada": "/qAH9l6KLM8xQBkjQyXRAoP9Gp4C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m1hxmnuhuwai.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "La gallina de los huevos de oro canta",
+                    "portada": "/1iqrj6efbPGTGMKmFGg0L7fbJZQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vyux9n4r3dom.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "El baile de los imitadores",
+                    "portada": "/30zrqjTNu6NI9PpWMaYwxTVZZ9x.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sabs8pskvjnz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Idolatría",
+                    "portada": "/9ZWNOtl10TaIzuAIbPwDy2Kmyse.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7w393zmfswdt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Corazones extraviados",
+                    "portada": "/6GPCmbYuCy1jUWBwVsaCtKUnO6g.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-27xdk13iz0if.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Chat, chat, chat",
+                    "portada": "/fxEhGc8wF7mvdbsPcCBnISrI5OT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hi06fqxh3fjh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Travesía en la jungla",
+                    "portada": "/s7DX8Um1qVM8iuyBTK4cLn6n5kV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ghci5ch2own3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "El bosque de los subimagos",
+                    "portada": "/yhPeL6piLQO8yhZLXnrow5hLrD6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xlesrvlbavtj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "El tachikoma fugitivo. El sueño de un director de cine",
+                    "portada": "/s9Quy12TakW4Roxqmk6sOgKPin3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h6xel9ejdsgd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Terroristas",
+                    "portada": "/pHyKGWhqY5zMBCrjgGbb1aaqSGS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g5l7hl139500.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Capitalismo automatizado",
+                    "portada": "/cIs5eELone0N7M3vN1pSH9PLUcD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w28lj3estjos.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "La era de las máquinas",
+                    "portada": "/654R6GK9eyzAbp33vhWU1UaLRvI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-873nmmrhl29e.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Una grieta en el espíritu",
+                    "portada": "/ibsUmH1V276J0Sz0lGfgdU6JS4l.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o8gmdhfhcuws.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "La verdad sobre el romance inconcluso",
+                    "portada": "/nTLS073HPmL1ZFZBBfixSIwE5rE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-32xg3dqy4ron.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Dueto de asesinos",
+                    "portada": "/7sG5M7jLmMbzQIr4OzIjcyAVQ3y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r052z6prudqk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "El abrazo de una red enmascarada",
+                    "portada": "/6b7Bd4WfJP7evwPEsXVXIPaoQ0g.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ijje77ow0gvp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Medicación desaparecida",
+                    "portada": "/yH6i6SNmJOwExMDzzLh5EGZpisZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3rsn8p5myp21.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "El rastro que dejamos atrás",
+                    "portada": "/ukHLowOGcVtEFAc927rfKLE6DUo.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7f3i9618v7h5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Injerto corporativo",
+                    "portada": "/3mGCNZlA0jnpXY16QttrrZYwtfD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cknu0b0grmbm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "El final alternativo de la dicotomía",
+                    "portada": "/yyvDoMxke4B7BmYe9U6rkyKIm8w.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lthch7yrh3k1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Puesta de sol en la ciudad solitaria",
+                    "portada": "/enxd97KfAHIholSAzqVITwN66fX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sw63hnbo06pf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Lluvia de balas",
+                    "portada": "/h2joNhmkGLCP4KJASbKvJVeQal7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xup4mbwck4po.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "El renacimiento de la Sección 9 de seguridad pública",
+                    "portada": "/tVLqrAB7ZaKAVT3wfYFbgXYoaw1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xzvd0s0jcxl1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/6DQeIqgTKxTuGezgvHiNXlaYWkq.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Reinicio",
+                    "portada": "/25srjvrkrE3RQJB17zfcU72bxKK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gqcv4h48r6ic.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Yo, glotón",
+                    "portada": "/diwyfcLnmwxPnJU42tPf9GTvGCL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3sld88kdufe4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Sábado noche y domingo por la mañana",
+                    "portada": "/bvhxwyeuRe5RboVp1OFscJOVrPO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o7kwzssljv6w.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Enemigo natural",
+                    "portada": "/m7P62FbqV9D2keeuXCL7KJLHkG6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dyu6c2e0bhk8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Aquellos con un motivo",
+                    "portada": "/15momlurGKSXSwqqiuhHqYOmlwl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ma7pn31y8fie.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Excavación",
+                    "portada": "/pkJEreDZ8iuvz7nbguSHgmS9KTH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4s31241x3jdu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Pu239",
+                    "portada": "/wjsN3188DxknFZ4RevMSCbHDT7R.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wfp05mghhdtn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Imitación de comida",
+                    "portada": "/hXMCVEmlsFtDxMkjBCbATTt0Iw2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wcywgubiod86.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Ambivalencia",
+                    "portada": "/jRNu6YSLST4WeIs2P2Jim2NW68x.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i3kyfaf6uxfb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Juicio",
+                    "portada": "/7QiqbeHkrhtjXonNcAHpnuyN2aM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e2re4ov0swch.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Afecto",
+                    "portada": "/xyIpdYw96AviH31BX4ZYOGPsuxO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zoz3ob1ubpua.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Selecon",
+                    "portada": "/opsnIx3L3xYnb2PGOYQTsfmgFOy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lhxby8lnawcg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Maquillaje",
+                    "portada": "/bZqnXb1ihviE1Ir70L2OsBILF4w.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kmf46y76nm9e.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E14",
+                    "episode_number": 14,
+                    "nombre": "Cara de póquer",
+                    "portada": "/8DDHkzgQnM4llWX08xegrGyv15V.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tcs37c6p3kb0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E15",
+                    "episode_number": 15,
+                    "nombre": "PAT",
+                    "portada": "/sVKFFlgB8BU7o7Snn6a5BY5Et43.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ezvpajgnqkzq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E16",
+                    "episode_number": 16,
+                    "nombre": "Otra oportunidad",
+                    "portada": "/178gKYVRrWSNFPe6xVuvSGUBmwh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7mp1aa29b4xn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E17",
+                    "episode_number": 17,
+                    "nombre": "Red data",
+                    "portada": "/gwFyJiMld1NW3oWKDEGVT9hmPh1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m4zw6rjlrcdx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E18",
+                    "episode_number": 18,
+                    "nombre": "Transparente",
+                    "portada": "/f7GmEp0pryXGCarOyGROwwBlq8b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-spbsjyt5jjul.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E19",
+                    "episode_number": 19,
+                    "nombre": "Reacción en cadena",
+                    "portada": "/rFcWsdJSSEMgMKKrFj2R7OrN499.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qr9z49euabi0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E20",
+                    "episode_number": 20,
+                    "nombre": "Fabricar niebla",
+                    "portada": "/bxBnYNzCeEhN0IpB9MxjTJ3ArK5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dgge8ebt24ie.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E21",
+                    "episode_number": 21,
+                    "nombre": "Vergüenza",
+                    "portada": "/5ZDqOAUkQCWXyMMK6UVhxw2McH3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fkjj5l64v58t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E22",
+                    "episode_number": 22,
+                    "nombre": "Proceso inverso",
+                    "portada": "/5uY7UxZuNxwleQUXBZngi8JI929.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ll6d95dzpa6s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E23",
+                    "episode_number": 23,
+                    "nombre": "Ley marcial",
+                    "portada": "/4M8jaEeGvnr04FpKVpRDVSf2NL2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cy07jopz74ie.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E24",
+                    "episode_number": 24,
+                    "nombre": "Poder nuclear",
+                    "portada": "/28z3oB43IqkZapq2oW4Yecnrm4R.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-c3ew0xi0wi07.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E25",
+                    "episode_number": 25,
+                    "nombre": "A este lado de la justicia",
+                    "portada": "/sVR3y8LztTgjZfgevBSc2zjwVBk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a62jkoes3qhd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E26",
+                    "episode_number": 26,
+                    "nombre": "GIG infinito",
+                    "portada": "/jBJliLvZa6KdKn3krsQMGVyz9JA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7xftpqzaix5m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Ghost in the Shell: Stand Alone Complex 2nd GIG"
+        }
+    ],
+    "added_date": "2026-12-14 21:57:55",
+    "created_at": "2026-12-14 21:57:55",
+    "updated_at": "2026-12-14 21:57:55",
+    "update_states": "No actualizado"
+}
