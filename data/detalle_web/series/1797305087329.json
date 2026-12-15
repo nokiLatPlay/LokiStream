@@ -1,0 +1,2532 @@
+{
+    "id": "1797305087329",
+    "tmdb_id": "12609",
+    "titulo": "Dragon Ball",
+    "original_name": "ドラゴンボール",
+    "imagen": "/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg",
+    "backdrop_path": "/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
+    "type": "anime",
+    "year": "1986",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 1,
+    "episodios": 153,
+    "status": "Ended",
+    "rate": 8.300000000000000710542735760100185871124267578125,
+    "sinopsis": "En su búsqueda de las legendarias bolas de dragón, la atractiva y sofisticada Bulma se topa con Son Goku, un ingenuo muchacho dotado de una fuerza extraordinaria, y juntos se embarcan en la mayor aventura de todos los tiempos. En su camino encuentran amigos inolvidables como el genial Tortuga Duende o el bandido Yamcha y peligrosos enemigos como el Emperador Pilaf, dispuesto a todo para arrebatarles las esferas mágicas y convertirse en amo del mundo.",
+    "cast": [
+        {
+            "name": "Masako Nozawa",
+            "character": "Son Goku (voice)",
+            "profile_path": "/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+        },
+        {
+            "name": "Chikao Ohtsuka",
+            "character": "Tao Pai Pai (voice)",
+            "profile_path": "/j3UBKXO0c1lJaEx0SUbxlvSZCsI.jpg"
+        },
+        {
+            "name": "Mayumi Tanaka",
+            "character": "Kulilin (voice)",
+            "profile_path": "/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+        },
+        {
+            "name": "Hirotaka Suzuoki",
+            "character": "Tien Shinhan (voice)",
+            "profile_path": "/pgFcxD6dazHWy3KFobU6gDz0iCJ.jpg"
+        },
+        {
+            "name": "Mami Koyama",
+            "character": "Lunch (voice)",
+            "profile_path": "/4KjDxYsa7mMh8gbqSKCV2DixDAx.jpg"
+        },
+        {
+            "name": "Takeshi Aono",
+            "character": "Piccolo Daimao (voice)",
+            "profile_path": "/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
+        },
+        {
+            "name": "Toshio Furukawa",
+            "character": "Piccolo Jr. (voice)",
+            "profile_path": "/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+        },
+        {
+            "name": "江森浩子",
+            "character": "Chaozu (voice)",
+            "profile_path": "/igA6ftYG0lxckcsxH40cZ9y4zh2.jpg"
+        },
+        {
+            "name": "Kohei Miyauchi",
+            "character": "Kame Sen'nin (voice)",
+            "profile_path": "/zmA0Pf53wW2VbaBT54NDtGCPQNQ.jpg"
+        }
+    ],
+    "first_air_date": "1986-02-26",
+    "last_air_date": "1989-04-19",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/mtHmlrNPILtYk2Cifgdc17skERh.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Bulma y Son Goku",
+                    "portada": "/811ZVDZ5RZQsQVw1vokmiWDeHPD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zdth4vqtc2ti.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "¡Aaah! ¡Las bolas no están!",
+                    "portada": "/tttTiUlFeDjPTlBZUDqdXFlpHdM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0yp5xo2o08s4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "La Nube Kinton de Tortuga Duende",
+                    "portada": "/NwtuzjizZe0ld3qFo5eH7AOxkV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iuhlq93ychvh.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El demonio secuestrador Oolong",
+                    "portada": "/hNz34qEjEiAtm5T1ZfRorYJvm2e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l3jcla8akksa.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Yamcha, el poderoso y cruel bandido del desierto",
+                    "portada": "/jIH6pGcngXzpmpR5isXOJgZ8Aqk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x2p6g9gdubwl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Visitantes a medianoche",
+                    "portada": "/iOj2OHm1lN9nW02GBJcELqXzORB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k27wunblpvak.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Gyumaoh del Monte Frypan",
+                    "portada": "/lXNWnD2ULWx7XRIunytDnMGUg3Y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mvexacnwk0xb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "El Kame Hame Ha de Tortuga Duende",
+                    "portada": "/9nYsbfaSzFpMgRuR4tkCBJ3TjMB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1z4y1smho7cj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "El talento especial del Jefe Conejo",
+                    "portada": "/wOgfP2qTcshUkadvoPrKHxCL9xH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eas2uapvay04.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "¡Han robado las bolas de dragón!",
+                    "portada": "/fq5CP4OiNptLjeyzgkQqaJSU74e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vil0wncxaa7a.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "¡Finalmente aparece el dragón!",
+                    "portada": "/jARVthiISdEOF99Z7U5vVBKZNDn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vul5qxf2go5u.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "El deseo a Shenron",
+                    "portada": "/usTsPzgPakadFCCPqOmxvks87sy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d3gp3gu4s7m5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "La gran transformación de Goku",
+                    "portada": "/7MhgDcTkC9UOFzoCJ0YcgGXcRsr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yk78a0ccd72t.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "¿El rival de Goku? ¡Aquí está!",
+                    "portada": "/uCSlm2I0HS2TzVVra35KaYM6GRP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zhjta85bl9ty.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Lunch, una chica peculiar",
+                    "portada": "/37WCDTHTZ5HPTSAdalVjfP1dAsy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7mzymmn1ku01.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Lección 1: la búsqueda de la piedra",
+                    "portada": "/6oecRAP6w7DHLL05wOSxVsHpTuD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jnia94c6s961.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "¡Arriesgando la vida! El reparto de leche",
+                    "portada": "/3pP4kcbvC1gizm6dpubys3kxokS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hpuowjw4pulf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Duro entrenamiento al estilo de Tortuga Duende",
+                    "portada": "/5CIG6F1suEAA0Q185it93txqWUu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sgpwi07z4by8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "¡Comienza el Gran Torneo de Artes Marciales!",
+                    "portada": "/4U2njQbogdeZls5JEH5dRIA1dlF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1gjssf4hu6kl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "¡¿Surgirá?! El poder del entrenamiento",
+                    "portada": "/3DTs5JaqFlKalJyOCXPcWhlVyqT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o2178y7icd73.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "¡Cuidado, Krilin!",
+                    "portada": "/tdnhJAlNPtBH2pk1Efck4XqSNGC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7d43m8jcf262.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Yamcha vs. Jackie Chun",
+                    "portada": "/cR91YPHNU2vWIZioI9eQ1a6teJM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nsmbvju1onma.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "¡Aquí está! El poderoso Giran",
+                    "portada": "/weHQ0N4jnzQ6r6qF45fFNCEmYdG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-apu8q46l7t40.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "La batalla desesperada de Krilin",
+                    "portada": "/v6dvkqdbKmqk4wIVJEviMCbyW7L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ja6n0xtgxz4y.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "¡En pie, Goku! El temible Tenku Pekeji Ken",
+                    "portada": "/9YsSzMOCgq5ZzLu9LcnAVnVMABE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h38wul7qnfu8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "¡La gran final! Kame Hame Ha",
+                    "portada": "/jnBUuOKdldsx7RJSj99IHWfg4Ct.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lzjt68c78eeq.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "Goku: el peor de los aprietos",
+                    "portada": "/rzU6tIKNXW4WlT1IKtkzGk9BIMn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-juph3zbyqrqv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "¡Choque! Poder contra poder",
+                    "portada": "/7ZMo16JYZxLu2Py3VKc9KrF6E4W.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6yhp8jo3ypna.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "Regresa la aventura. El lago errante",
+                    "portada": "/3595kpxexiVgPSQPwiPIfAyr36Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-450k5mnl3l62.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "Pilaf y el ejército misterioso",
+                    "portada": "/607GPdThxVMbXpkl7nAIzmTM4Em.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ozphvvqcxd5o.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "¡Qué miedo! ¡El falso Goku hace su aparición!",
+                    "portada": "/oQ6cjjxSCId7wmr8gyl7Cw2NVbZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bbgp02s5abel.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "¡¿Desaparecida?! La fortaleza voladora",
+                    "portada": "/qxocEykxwhOmOyZggkA8S9K5MRe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ur08eoiez3ns.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "La leyenda del dragón",
+                    "portada": "/gb10uIxVL9x11vsl2xGixq2qZtx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8kc4602izcpy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "El cruel Ejército Red Ribbon",
+                    "portada": "/7uZkNrtOymJxsZCegtVPvLzNvem.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vsdyilq0gy3d.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "La chica del norte, Suno",
+                    "portada": "/vgsuWrQVRgDI4TjhOwomyLDroze.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jxvz1p35ztr2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E36",
+                    "episode_number": 36,
+                    "nombre": "El terror de la Muscle Tower",
+                    "portada": "/8pgZjjaIjjzKbGbqx2JwK1oBTqK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g1es5tknty6p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E37",
+                    "episode_number": 37,
+                    "nombre": "Aparece el Ninja Murasaki",
+                    "portada": "/2ib9mexrisexKxMo8jjDPQ1lPLv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6psq0gf5mgi5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E38",
+                    "episode_number": 38,
+                    "nombre": "¡Temible! La técnica de la multiplicación",
+                    "portada": "/mU8CQsERbi0n0jtRwYjBYcCUavb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q3l73sscgyzr.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E39",
+                    "episode_number": 39,
+                    "nombre": "El misterioso Androide Nº 8",
+                    "portada": "/8FQFrtI4xtenc8VWUqoVFPlDZMi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4slk0p1nmavj.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E40",
+                    "episode_number": 40,
+                    "nombre": "¿Qué harás, Goku? El horripilante Buyon",
+                    "portada": "/kJFEUecrfFML5U8VrMAB0WCQKac.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ran4fu0v5s53.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E41",
+                    "episode_number": 41,
+                    "nombre": "El fin de la Muscle Tower",
+                    "portada": "/x6ON5RQ1ACNfh1E9NZqoL3deMCa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wudpzqt5b81p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E42",
+                    "episode_number": 42,
+                    "nombre": "¡Peligro inminente! Ánimo, Hatchan",
+                    "portada": "/4sHHeeJpcQxnjTcSWYYnwv62x1S.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k6gsxnz84fsn.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E43",
+                    "episode_number": 43,
+                    "nombre": "La casa de Bulma en la Capital del Oeste",
+                    "portada": "/bSnRk6x4PJbQEyX1nGUK1KM7Cha.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4en4wdwpydhc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E44",
+                    "episode_number": 44,
+                    "nombre": "Goku, amigos y un montón de peligros",
+                    "portada": "/4vqulw9qBJt5H0StLI0P91Mj9UE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zpg6q8kttu9b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E45",
+                    "episode_number": 45,
+                    "nombre": "¡Cuidado! La trampa aérea",
+                    "portada": "/qKQHczj5m2wBznN2HB5NQIdBvd1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kqmm8yh5u7k6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E46",
+                    "episode_number": 46,
+                    "nombre": "El gran error de Bulma",
+                    "portada": "/8rnH3Q0maXXRpzDCt7uBoA8gpTl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7zmzkl9y1kc3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E47",
+                    "episode_number": 47,
+                    "nombre": "¡La Kame House descubierta!",
+                    "portada": "/nhXwcMm88k9Yzdot7PdNhydw5gB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y9yt0km8yjfz.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E48",
+                    "episode_number": 48,
+                    "nombre": "¡El General Blue lanza su ataque!",
+                    "portada": "/eGgW6YbiBrbLbrgcj5JWvT0esqa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8jqpd9xt38ov.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E49",
+                    "episode_number": 49,
+                    "nombre": "Lunch en peligro",
+                    "portada": "/miDdFZrQhFHW3FcehcTYdrajV6Z.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uy86vcabraul.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E50",
+                    "episode_number": 50,
+                    "nombre": "La trampa de los piratas",
+                    "portada": "/aHmkkdZ6z2U87Bdwlb6O7Ad3Bik.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mqpk2beods32.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E51",
+                    "episode_number": 51,
+                    "nombre": "El guardián de las profundidades marinas",
+                    "portada": "/5kzZdVWsLH2olPrCIlWE1QTq8Jl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b85mr0zibsbh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E52",
+                    "episode_number": 52,
+                    "nombre": "¡Ya está! Se descubre el tesoro",
+                    "portada": "/7uy2CrykKNtB4RzjQcvP1s9G25l.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kxgqjn5ve34m.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E53",
+                    "episode_number": 53,
+                    "nombre": "El terror de los ojos brillantes",
+                    "portada": "/cYYRkovzrtlL9B3hVY4iyxHlmof.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g2byjvbmedol.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E54",
+                    "episode_number": 54,
+                    "nombre": "¡Corre, corre! La gran huida",
+                    "portada": "/n46Nuw6Wfb1jniTBHf9F7Dt9179.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-83h2ix8arg5r.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E55",
+                    "episode_number": 55,
+                    "nombre": "¡Ncha! La persecución de la Villa Pingüino",
+                    "portada": "/1drXLHTa46Nl8jZeCGKenAq3dpS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-00y2g36qbk25.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E56",
+                    "episode_number": 56,
+                    "nombre": "¡Uhohoi! Arale sube a la nube",
+                    "portada": "/96wdiWNSlKeRvVOHqsghEfSC9N4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zzppha5y2dhn.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E57",
+                    "episode_number": 57,
+                    "nombre": "¡Duelo! Arale contra Blue",
+                    "portada": "/2YlzOuHhlcHOcpvDq3OFSo77yVE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-95mggpet1vep.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E58",
+                    "episode_number": 58,
+                    "nombre": "La tierra sagrada encantada de Karin",
+                    "portada": "/sEaaxERfHrjRA549mccPITC2XaW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h9gbhczjty4z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E59",
+                    "episode_number": 59,
+                    "nombre": "¡Ya está aquí! El mejor asesino del mundo, Tao Pai Pai",
+                    "portada": "/7g23RCT8tJUCl0PLDDdSGlLF1oW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aq84895on6of.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E60",
+                    "episode_number": 60,
+                    "nombre": "¡Desafío! El Kame Hame Ha contra el Dodonpa",
+                    "portada": "/4tWvm0qUciGmcGE1T2uUVZRAEvD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-11p2ckvco5bk.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E61",
+                    "episode_number": 61,
+                    "nombre": "Karin de la Torre Karin",
+                    "portada": "/rnyLJ5doMfqPztChYSDb1Nm2Ebp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ahrh4ryb254m.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E62",
+                    "episode_number": 62,
+                    "nombre": "¡¿Funciona?! Los efectos del Agua Sagrada",
+                    "portada": "/aW0PE5FJJXr05eUPg9IbOp5eP1b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-po3yznd5kfcb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E63",
+                    "episode_number": 63,
+                    "nombre": "El contraataque de Son Goku",
+                    "portada": "/k1Zx8fUmKGnoorw7WhZeNk10B9j.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-unqtfp24g5fl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E64",
+                    "episode_number": 64,
+                    "nombre": "El fin de Tao Pai Pai",
+                    "portada": "/iv1QEaKtLrX1p0YUaBWeZYUrfFT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m6058y3y2ut7.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E65",
+                    "episode_number": 65,
+                    "nombre": "¡Adelante, Goku! Comienza el asalto",
+                    "portada": "/7ptF44HwqkiFHIGefYYYF00bN87.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mb88olq77r90.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E66",
+                    "episode_number": 66,
+                    "nombre": "La resistencia desesperada del Ejército Red Ribbon",
+                    "portada": "/bYw61w7DdkT3gwmkRJ2qzg9RWpg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-upnxccu8is4j.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E67",
+                    "episode_number": 67,
+                    "nombre": "El Comandante Red muere",
+                    "portada": "/wInurecLd2ddwPXJz3X8a8KUGa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-seruyp61epnn.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E68",
+                    "episode_number": 68,
+                    "nombre": "La última bola de dragón",
+                    "portada": "/rQBDOy7U5XURHn47YlmLeK2wJUl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-89m5dm3qznl8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E69",
+                    "episode_number": 69,
+                    "nombre": "¿A que es guapa? Babá, la Adivina",
+                    "portada": "/b5Tttmly8slOBPecYlb33HKXRVx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-epzkya34ull9.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E70",
+                    "episode_number": 70,
+                    "nombre": "¡Al ataque! Nuestros cinco luchadores",
+                    "portada": "/iiQhcLD81S959qAQcP2PXVJ9jC9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2d1uyopv39hf.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E71",
+                    "episode_number": 71,
+                    "nombre": "Gran batalla sangrienta a muerte",
+                    "portada": "/bDKd7rLpufoIfcP4pGKfjDBTFOL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ck9s5clp14ab.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E72",
+                    "episode_number": 72,
+                    "nombre": "¡El turno de Goku! El Váter del Diablo",
+                    "portada": "/saF5YE41Dd1PIsQklyDluIhd0sa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dzsvd8dnc4xp.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E73",
+                    "episode_number": 73,
+                    "nombre": "¡¿La técnica mortal Akumight Kosen?!",
+                    "portada": "/5QIsnjGgA5YL4JWC9TEGAQPDe5F.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x5rnbvkjy9oe.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E74",
+                    "episode_number": 74,
+                    "nombre": "El misterio del quinto hombre",
+                    "portada": "/xcRDZnXJ90AofOH1dsD2n7jpKrE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-46s9e760kdzw.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E75",
+                    "episode_number": 75,
+                    "nombre": "¡Choque! Un adversario formidable",
+                    "portada": "/ibr2DcT235v4FZaJEg29g6uZzVs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oyglqkyd0zsx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E76",
+                    "episode_number": 76,
+                    "nombre": "¿La verdadera identidad del hombre enmascarado?",
+                    "portada": "/x55gba4USAs8Jys6wyhgt9M4vIS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2x8pm3dvke3c.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E77",
+                    "episode_number": 77,
+                    "nombre": "La gran estrategia de Pilaf",
+                    "portada": "/nSUA2rFJycQCrE6PFNa5oP6m392.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ectxa19tvp0k.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E78",
+                    "episode_number": 78,
+                    "nombre": "El regreso de Shenron",
+                    "portada": "/sBBCkopxdGq3t0cB5OKLzTK3UdQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7hubifcmpbcq.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E79",
+                    "episode_number": 79,
+                    "nombre": "La calabaza devoradora de hombres de Kinkaku y Ginkaku",
+                    "portada": "/i7tx97S35sHrvkG3k7xtDbqDhgq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tmg82naasbe2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E80",
+                    "episode_number": 80,
+                    "nombre": "¡Combate crucial por el honor! Goku contra Ten Long",
+                    "portada": "/oq1qLegrqnM7xBVbzsV6ekRGjDD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qp593gkq01n5.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E81",
+                    "episode_number": 81,
+                    "nombre": "Goku va a la tierra de los demonios",
+                    "portada": "/hbfDLoiwe5m3S667vXWc0PBjjm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9isijtrs5ekz.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E82",
+                    "episode_number": 82,
+                    "nombre": "El violento monstruo Inoshikacho",
+                    "portada": "/i3jXDOwW8P9XgQGgw8lv8q0cjDE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-klx7wdzmtr66.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E83",
+                    "episode_number": 83,
+                    "nombre": "¡Date prisa, Goku! El Gran Torneo de Artes Marciales",
+                    "portada": "/5lwhi7dLh16NHE8WunnhN87iBJl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5wqdl6kx5q93.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E84",
+                    "episode_number": 84,
+                    "nombre": "¡A convertirse en el mejor luchador del mundo!",
+                    "portada": "/wKP6ThRvQLHzqtDHx52IAPFnHi8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jd82ekhv4f99.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E85",
+                    "episode_number": 85,
+                    "nombre": "¡Concentrados en la victoria! La supervivencia en la fase previa",
+                    "portada": "/mMvWLg2EhdyzeucqpraCJUPmsxO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ci4gxjoeqy83.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E86",
+                    "episode_number": 86,
+                    "nombre": "¡Decididos! Los ocho valientes",
+                    "portada": "/fApksLy7IHhesYRpeHrh71WMqi2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ubknhhf5jsvg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E87",
+                    "episode_number": 87,
+                    "nombre": "¡Enfrentamiento! Yamcha contra Ten Shinhan",
+                    "portada": "/yI6V4mV8vqJLkAdRIUi0tUq3S4K.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qqmfxw0ofq26.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E88",
+                    "episode_number": 88,
+                    "nombre": "¡Cuidado, Yamcha! El temible Ten Shinhan",
+                    "portada": "/he0XG1eBKzkc1s0HZqWwo2EztEV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fmgvha6bv8mc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E89",
+                    "episode_number": 89,
+                    "nombre": "¡Terror! El resentimiento de la Luna llena",
+                    "portada": "/auzdrG2RwwZEaFCDe29wmDg6TXl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8jkse7m9e20a.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E90",
+                    "episode_number": 90,
+                    "nombre": "¿Có-có-cómo? ¿El Dodonpa?",
+                    "portada": "/mZjbmBHjWtxrJiEjimRgB9rcReH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qsbaszv2c3mi.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E91",
+                    "episode_number": 91,
+                    "nombre": "¡Remontada! La gran estrategia matemática de Krilin",
+                    "portada": "/iC8dctYLFoNqo7t8ddF5d6fqZ3W.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9ff4o6j3p5ta.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E92",
+                    "episode_number": 92,
+                    "nombre": "¡Gracias por la espera! ¡Es el turno de Son Goku!",
+                    "portada": "/ySdOraPrI3VttwGKmoUnVXbjLh2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ir27nx6n1krm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E93",
+                    "episode_number": 93,
+                    "nombre": "¡Combate igualado! Ten Shinhan vs. Jackie Chun",
+                    "portada": "/8MJVHUDWIA1Fu6i33TAmSu999Ex.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n8p9xmitjy4y.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E94",
+                    "episode_number": 94,
+                    "nombre": "¡Qué miedo! La nueva técnica de la escuela del Duende Grulla",
+                    "portada": "/pGkJ1GoCOTfactriYG1EKuF2U7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l47ib47xp0pg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E95",
+                    "episode_number": 95,
+                    "nombre": "¡Lucha! Goku contra Krilin",
+                    "portada": "/3UBbrB2dEiO6e2G2owOdmSygDUD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lqshcl0mpber.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E96",
+                    "episode_number": 96,
+                    "nombre": "¡No puede ser, Goku! La gran estrategia de Krilin",
+                    "portada": "/7pb8onVJlsbMRL3zulJoyCXJLTt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j33xefwh7w6l.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E97",
+                    "episode_number": 97,
+                    "nombre": "¡Final! ¿Quién será el mejor luchador del mundo?",
+                    "portada": "/7FzeGsKuRMDFzzxeOKVC1nLRJAh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fobk70tltxb3.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E98",
+                    "episode_number": 98,
+                    "nombre": "Técnicas especiales: el Haikyu Ken y el poder de combate",
+                    "portada": "/xqQiY5SP1tTB7azqycl2JZ0t4tt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-agioqfoc5fpa.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E99",
+                    "episode_number": 99,
+                    "nombre": "El dilema de Ten Shinhan",
+                    "portada": "/jc1SDfiCis3K7Djrr52d2AdzHqV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mz9dxrcloe7p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E100",
+                    "episode_number": 100,
+                    "nombre": "¡¿A vida o muerte?! El último recurso",
+                    "portada": "/sHE8yLlhiJb8KaWx8OJOgPNqQba.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-djohd96o4o3c.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E101",
+                    "episode_number": 101,
+                    "nombre": "¡El torneo acaba! Y entonces…",
+                    "portada": "/8jwCvhhJnGgdqlKnmT2sLJzlJLV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fvlbha40ted7.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E102",
+                    "episode_number": 102,
+                    "nombre": "La muerte de Krilin. ¡Un complot aterrador!",
+                    "portada": "/geInrcxVN1ScTjI7DLWyD1gK9rj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8jc1saxhx9eb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E103",
+                    "episode_number": 103,
+                    "nombre": "¡El terror de Piccolo Daimaoh!",
+                    "portada": "/wrodkgbvaYTPa4Hpp2Vf3ltAzw3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ygsgf73l9i78.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E104",
+                    "episode_number": 104,
+                    "nombre": "¡Vuelve a la vida, Son Goku!",
+                    "portada": "/yRigtkA6mQGi7de1TZi5CCkJndH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-peaapwxxb89a.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E105",
+                    "episode_number": 105,
+                    "nombre": "Un tipo extraño. ¡Aquí está Yajirobe!",
+                    "portada": "/zfHzQr08sO6EAy6s8i4bXIcXkKd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jk82sbrdyghl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E106",
+                    "episode_number": 106,
+                    "nombre": "Bestia demoníaca: ¡La llegada de Tambourine!",
+                    "portada": "/s9umzVQDvb9zU9iizy0IVSDytGa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-par7az0iggh8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E107",
+                    "episode_number": 107,
+                    "nombre": "Son Goku: explosión de ira",
+                    "portada": "/uszZrk1CCr3Qi5HEhqZt6BefeZY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-18h4s8oxslo8.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E108",
+                    "episode_number": 108,
+                    "nombre": "La llegada de Piccolo Daimaoh",
+                    "portada": "/bOjCxacYKnPiFVqm00liZ4wgesO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p7o6iljo7tlg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E109",
+                    "episode_number": 109,
+                    "nombre": "Son Goku contra Piccolo Daimaoh",
+                    "portada": "/OTISiIQi2T2GICqcMg8N29teJ8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tzputszaxvcb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E110",
+                    "episode_number": 110,
+                    "nombre": "¡Ánimo, Son Goku!",
+                    "portada": "/vwRMKZeevD5HqcM2vORIPYIBTiU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xcdes75tbe7z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E111",
+                    "episode_number": 111,
+                    "nombre": "El último Mafuba de Tortuga Duende",
+                    "portada": "/a1StHG6u0G4L9093KIFv0XC2Q67.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3vcehosfxppa.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E112",
+                    "episode_number": 112,
+                    "nombre": "¡¿Ha vuelto a la juventud?! Piccolo Daimaoh",
+                    "portada": "/sQDsAXqDZyK58sjwFuGMghmSX2L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9x9l1pabk8fi.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E113",
+                    "episode_number": 113,
+                    "nombre": "La resistencia del Castillo del Rey",
+                    "portada": "/2gmclHKBjwJN74rMDUyrdQ8zmSU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-imibx0zgdmvy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E114",
+                    "episode_number": 114,
+                    "nombre": "¡El deseo de Goku! Incluso Karin está preocupado",
+                    "portada": "/cIaIiy3qLIEkqvOv7zjt1Wfvlsg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fns6zn7dsr4m.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E115",
+                    "episode_number": 115,
+                    "nombre": "¡Al alcance de la mano! La misteriosa súper agua sagrada",
+                    "portada": "/2J7e7JQj1RSD2O70Z5czufRONxk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z8x0syspjqlx.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E116",
+                    "episode_number": 116,
+                    "nombre": "¡¿Tortuga Duende está vivo?!",
+                    "portada": "/wBkxvRpHIO7JSikiFUDuuGxKbmd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yedb2et7khcv.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E117",
+                    "episode_number": 117,
+                    "nombre": "¡Son Goku finalmente despega!",
+                    "portada": "/p9D48NnlzjQvwOLmM5EtgadCjO4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ay7q68qi1x5u.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E118",
+                    "episode_number": 118,
+                    "nombre": "¡La resolución de Ten Shinhan!",
+                    "portada": "/fjYJucmWBxksgx6Dbal2Cf7MY1V.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-14s1tsc0fyqe.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E119",
+                    "episode_number": 119,
+                    "nombre": "¿Funcionará? El legendario Mafuba",
+                    "portada": "/m0ICTyIesinPNPRunXs3AYRC7Nz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-plul7io03s7p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E120",
+                    "episode_number": 120,
+                    "nombre": "¡Goku: ira al máximo poder!",
+                    "portada": "/gzVgfKps3j8HZwMRbFcmo2lCasQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wmeh3i03l902.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E121",
+                    "episode_number": 121,
+                    "nombre": "¡El momento más difícil de Son Goku!",
+                    "portada": "/nnLsjlgjOYVvVeZSmvUynUTykJM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ole20cq0ru4z.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E122",
+                    "episode_number": 122,
+                    "nombre": "¡La apuesta final!",
+                    "portada": "/q2j0Nda3uT0zTkHwoAPtA0eVMUP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k4nypks8mamj.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E123",
+                    "episode_number": 123,
+                    "nombre": "El secreto del Nyoibo",
+                    "portada": "/vz4V1yGVFhA345O2Zlsk4YyVtBL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mqbpzhwrgpod.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E124",
+                    "episode_number": 124,
+                    "nombre": "El Palacio de Dios sobre las nubes",
+                    "portada": "/86CEHbe5ILnlwciljNBFFmqHdGl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qzv7ghu952bg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E125",
+                    "episode_number": 125,
+                    "nombre": "¡Aparece Dios!",
+                    "portada": "/8Lq9oKNBoCfrmgDNE9BirBCgir0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gdjvz1679g7m.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E126",
+                    "episode_number": 126,
+                    "nombre": "¡Shenron revive!",
+                    "portada": "/iDQFsXdBiluEpycJ67GmKlZ2pC8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vupxw10iop1l.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E127",
+                    "episode_number": 127,
+                    "nombre": "¡Más rápido que el rayo!",
+                    "portada": "/7wNvINL67EgILMjbmsFQ6MIL2rr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ja4r70djfyap.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E128",
+                    "episode_number": 128,
+                    "nombre": "Sereno como el cielo",
+                    "portada": "/9iKd2Lfl8B44ufqhvyGb1Ieu3S7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-33lynzx09y2p.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E129",
+                    "episode_number": 129,
+                    "nombre": "Goku viaja a través del tiempo",
+                    "portada": "/bdCmNyF5FkFCwbFNBha19k38LNT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kj9n2morlm2o.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E130",
+                    "episode_number": 130,
+                    "nombre": "El oponente de Goku es… ¡¿Goku?!",
+                    "portada": "/6kzGfFhNeJhk5sXdlFU1eTFzOas.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8pkuwepfgdjg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E131",
+                    "episode_number": 131,
+                    "nombre": "Cada uno toma su propio camino",
+                    "portada": "/wRN1JhTcbnl3FmcgoKk3PnOM0YU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-24qvwesr05mm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E132",
+                    "episode_number": 132,
+                    "nombre": "Más caliente que el Magma",
+                    "portada": "/A2R0rJzj43XHUs3JXTWQyyQkVzW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l29y5qduqf0v.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E133",
+                    "episode_number": 133,
+                    "nombre": "Reunión antes de la tormenta",
+                    "portada": "/yF3fWvZ3EDrXyGGrmUR9Z7rBcM4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5s8jd19l2ota.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E134",
+                    "episode_number": 134,
+                    "nombre": "El turbulento Gran Torneo de las Artes Marciales",
+                    "portada": "/ihXsvy2yzOzxbEp1dkwUeFhNLps.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6xlk0i68m7cb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E135",
+                    "episode_number": 135,
+                    "nombre": "Los ocho elegidos",
+                    "portada": "/6zkoEckTMAN8NRnuiGxUXgtrmOy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-loircv1r8fpt.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E136",
+                    "episode_number": 136,
+                    "nombre": "El contraataque del asesino Tao Pai Pai",
+                    "portada": "/ypZIUKAfY8nq20zqDE7vUyJec9t.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wtwj6qo1ihtg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E137",
+                    "episode_number": 137,
+                    "nombre": "La boda de Son Goku",
+                    "portada": "/9BeJsDBV8ukf75LdgBLwSXk21Aq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-viy6v937g2fl.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E138",
+                    "episode_number": 138,
+                    "nombre": "El hombre misterioso: Shen",
+                    "portada": "/rshIkKxXp3pcf8u3mnRu38bPe1g.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ewxib2jor33i.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E139",
+                    "episode_number": 139,
+                    "nombre": "¡Revancha! Goku contra Ten Shinhan",
+                    "portada": "/i3hD4q842ufybTN1kJquuK6aQKG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ksiye1lld0y6.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E140",
+                    "episode_number": 140,
+                    "nombre": "La verdadera fuerza",
+                    "portada": "/efDFIv4GBA5UV506SUWNCtylh5Y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-duaew73fo0sg.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E141",
+                    "episode_number": 141,
+                    "nombre": "Cuatro Ten Shinhans",
+                    "portada": "/lvM6UxF9HgGxO0yG5hTjZRHlDXr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y9wj4xkywx67.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E142",
+                    "episode_number": 142,
+                    "nombre": "¿Quién es más fuerte? Dios contra Piccolo Daimaoh",
+                    "portada": "/wsj1Jeu0ijwI8gVbZ4jHusdjFxq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-luv4vfje8nip.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E143",
+                    "episode_number": 143,
+                    "nombre": "¡El destino del mundo en juego!",
+                    "portada": "/kJlmn01OycZpl7Bqd6ATy87rd1E.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4hwd05zrrckr.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E144",
+                    "episode_number": 144,
+                    "nombre": "¡Ahí va! El Super Kame Hame Ha definitivo",
+                    "portada": "/lU2qFtvvbLMC88lVjbVjdKqDDJR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-53puk6sebuiz.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E145",
+                    "episode_number": 145,
+                    "nombre": "La técnica de súper aumento de tamaño de Piccolo Daimaoh",
+                    "portada": "/3NE0wtVWTMb68gtPG4GTpgUR0Gi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zopbmejm5tlb.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E146",
+                    "episode_number": 146,
+                    "nombre": "La trampa de Son Goku",
+                    "portada": "/4FhgLMuq9BayAdfqVfP327KNoTR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1m463wovtcih.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E147",
+                    "episode_number": 147,
+                    "nombre": "Este es el fin",
+                    "portada": "/v7Jo6Kztxdhhfu22lQ98qKssNvs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-czahp91ya32y.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E148",
+                    "episode_number": 148,
+                    "nombre": "¡Lo ha conseguido! ¡Es el más fuerte del mundo!",
+                    "portada": "/iL13QEqvhfCSpg6y1FlCmhEWuY7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vv4awittwghc.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E149",
+                    "episode_number": 149,
+                    "nombre": "El vestido de novia del interior de las llamas",
+                    "portada": "/fDGQLrFkGSciStU9TZ2wfxmHbeB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yz5b2tygzblp.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E150",
+                    "episode_number": 150,
+                    "nombre": "El fantasma del pájaro come-fuego",
+                    "portada": "/nbOMp0zd9Qw7jQZvkUPW6QZqjpc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-av311q97kfee.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E151",
+                    "episode_number": 151,
+                    "nombre": "Gracias al entrenamiento nupcial de Chichi",
+                    "portada": "/2nyfTQSx1fbIs4aN3m9hrvXryKW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q4pqxdc37k7q.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E152",
+                    "episode_number": 152,
+                    "nombre": "¡Date prisa, Goku! El misterio de la Montaña de los Cinco Elementos",
+                    "portada": "/cqa7dcIpbjVKn0T9z31ZDtYxdfi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oi5i87etcbod.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E153",
+                    "episode_number": 153,
+                    "nombre": "¡El Monte Frypan arde! Una decisión de vida o muerte",
+                    "portada": "/sdP3vzuV1iVJe0kJAk0Ra2fjkon.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5sbmi4vphr48.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-14 22:24:47",
+    "created_at": "2026-12-14 22:24:47",
+    "updated_at": "2026-12-14 22:24:47",
+    "update_states": "No actualizado"
+}
