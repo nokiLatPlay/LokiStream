@@ -1,5 +1,25 @@
 [
     {
+        "id": "1797396083339",
+        "tmdb_id": "66788",
+        "titulo": "Por trece razones",
+        "imagen": "/xcaPztQp9Lvlh9eLoOaGdq4JfxL.jpg",
+        "type": "serie",
+        "year": "2017",
+        "etiquetas": [
+            "Drama",
+            "Misterio"
+        ],
+        "rate": 7.5,
+        "added_date": "2026-12-15 23:41:23",
+        "created_at": "2026-12-15 23:41:23",
+        "updated_at": "2026-12-15 23:41:27",
+        "update_states": "No actualizado",
+        "temporadas": 4,
+        "episodios": 48,
+        "status": "Ended"
+    },
+    {
         "id": "1797311992905",
         "tmdb_id": "39379",
         "titulo": "Full Metal Panic!",
