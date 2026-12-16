@@ -1,0 +1,905 @@
+{
+    "id": "1797396083339",
+    "tmdb_id": "66788",
+    "titulo": "Por trece razones",
+    "original_name": "13 Reasons Why",
+    "imagen": "/xcaPztQp9Lvlh9eLoOaGdq4JfxL.jpg",
+    "backdrop_path": "/c4CSgKL6QfkJxsWcGYDyTxpbzpW.jpg",
+    "type": "serie",
+    "year": "2017",
+    "etiquetas": [
+        "Drama",
+        "Misterio"
+    ],
+    "temporadas_count": 4,
+    "episodios": 48,
+    "status": "Ended",
+    "rate": 7.5,
+    "sinopsis": "A pesar del desconcierto que supone volver a oír la voz de Hannah, Clay descubrirá que son trece las razones por las cuales ha decidido quitarse la vida, trece caras de cassete y que, por ello, son trece las personas que deben escucharlas. Él es una de ellas.",
+    "cast": [
+        {
+            "name": "Dylan Minnette",
+            "character": "Clay Jensen",
+            "profile_path": "/acjK192xObchDXIHv17OjE5FkK0.jpg"
+        },
+        {
+            "name": "Grace Saif",
+            "character": "Ani Achola",
+            "profile_path": "/5WJ7edNvieLsxwU36hVvXrB8L6J.jpg"
+        },
+        {
+            "name": "Christian Navarro",
+            "character": "Tony Padilla",
+            "profile_path": "/rYl9pJbIONDUtJBO1skQULDfUz1.jpg"
+        },
+        {
+            "name": "Alisha Boe",
+            "character": "Jessica Davis",
+            "profile_path": "/d97PBeHPYIJ4hshqoe2ahRJ2NIq.jpg"
+        },
+        {
+            "name": "Brandon Flynn",
+            "character": "Justin Foley",
+            "profile_path": "/2fir5bwu0nNB4FiQZYY5J9tWZqC.jpg"
+        },
+        {
+            "name": "Justin Prentice",
+            "character": "Bryce Walker",
+            "profile_path": "/yPH93Xgg5otKrDMn3Pb1Xbd8Yhm.jpg"
+        },
+        {
+            "name": "Miles Heizer",
+            "character": "Alex Standall",
+            "profile_path": "/xfIUIS04M6BtuA27047hAhB1y47.jpg"
+        },
+        {
+            "name": "Ross Butler",
+            "character": "Zach Dempsey",
+            "profile_path": "/9ZaZka3bsfMyknWP2t4VkvmfIpq.jpg"
+        },
+        {
+            "name": "Devin Druid",
+            "character": "Tyler Down",
+            "profile_path": "/nX5sYqPUNEpLTy2N3ndzKlCwnlD.jpg"
+        },
+        {
+            "name": "Timothy Granaderos",
+            "character": "Montgomery de la Cruz",
+            "profile_path": "/1tHaLzqyEb8yBsS1xGufMgfRWHV.jpg"
+        },
+        {
+            "name": "Amy Hargreaves",
+            "character": "Lainie Jensen",
+            "profile_path": "/j7daK6A4Hbw64jAuuecL4alIXIa.jpg"
+        },
+        {
+            "name": "Mark Pellegrino",
+            "character": "Bill Standall",
+            "profile_path": "/r0XnI7sUWzShVwnHw3ncSPxw0Tv.jpg"
+        },
+        {
+            "name": "Tyler Barnhardt",
+            "character": "Charlie St. George",
+            "profile_path": "/cDrvrH7vjiqbMJwe1hkj5ZeQHSc.jpg"
+        },
+        {
+            "name": "Jan Luis Castellanos",
+            "character": "Diego Torres",
+            "profile_path": "/wxKthIepYYY3rEPuRVRyHggn3x7.jpg"
+        },
+        {
+            "name": "Deaken Bluman",
+            "character": "Winston Williams",
+            "profile_path": "/vpHxwuhJc1BXos4gfOC8ndRWPS4.jpg"
+        }
+    ],
+    "first_air_date": "2017-03-31",
+    "last_air_date": "2020-06-05",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/7CfSoX1fM6RnTKaLEd9aLwuCcWU.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Cinta 1, cara A",
+                    "portada": "/1tAgtHEbyxDH0yG3U5z7Cz0Iy7p.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/54gpg38o0erz",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Cinta 1, cara B",
+                    "portada": "/nyiKGhGhBNcDcyE8gZtmlFQAQ9f.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/b44l51i6k2am",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Cinta 2, cara A",
+                    "portada": "/6Y2qQ3KDkpAuvR4MRc5e1Dehh9j.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/rnhkt85x2jxm",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Cinta 2, cara B",
+                    "portada": "/oUQ1OgX6Y2XSnpVRs1dc7Sg7Uxe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/879vyi1v60uy",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Cinta 3, cara A",
+                    "portada": "/y68oKDNtaZ9epLKRcW25XvkNu1N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/rfrtrw6qon8a",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Cinta 3, cara B",
+                    "portada": "/sRVRagrMrPC9Ekbl5AWLVWnIi21.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/hqowmrp4147j",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Cinta 4, cara A",
+                    "portada": "/zTabHoMt8I9sn5um2IZQP4XLfFI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/v7bymcts9lbi",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Cinta 4, cara B",
+                    "portada": "/1FDyNmyA33xsBcYo8K8g2mOxMTA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/7wrnas17kpds",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Cinta 5, cara A",
+                    "portada": "/pPYmNgYtqvIA8AczXAj4f11qvhx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/xvfk63g2kt3i",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Cinta 5, cara B",
+                    "portada": "/g3VJwI5T8tWKOyxgkAwrVNgfxs1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/adfimw8qitmf",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Cinta 6, cara A",
+                    "portada": "/feK2axUI5BK7DLIyHsxSLOsXnIw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/w8wbv0aqxruj",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Cinta 6, cara B",
+                    "portada": "/1izib49gi3RO0ynYFtZmf7X9num.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/hkpblgxeanx2",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Cinta 7, cara A",
+                    "portada": "/80aueTmSX10Xclfks4sZxizRcAf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/63hapoqj19iq",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/pNk1fB5wHhwZ2UatV9L4pXWovrc.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "La primera foto",
+                    "portada": "/Ce0YXQ18ZgATvlbrGYBOl217wp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/cz9lrjyimrei",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Un beso entre dos chicas",
+                    "portada": "/gay9fNhh1acwudSxLyN2UrZn9c7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/f5mhz13qk877",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "La guarra borracha",
+                    "portada": "/aSVbCpofLYXnIiOsIAPshxGcrI2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/8h7738l4rqa2",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "La segunda foto",
+                    "portada": "/w8W99Rr3tLHLWltcAfcWGuz0IaV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/9ovbsflxokpz",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "El pintalíneas de tiza",
+                    "portada": "/yztb1ZmPKvWTzgobwFSJvw1nrsd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/n4ent0bdtdf4",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "La sonrisa al final del muelle",
+                    "portada": "/ifMetQ5YcgmRIbgzS8XnBFKPNeU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/3dfjs1mag0bb",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "La tercera foto",
+                    "portada": "/l37lAUCmwOzyIVolpXkTHwLTyMM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/uww7d3eeszkh",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "La niña",
+                    "portada": "/ssASjG5HVHtu3fjpAQkvxXboy0R.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/thpqqp0vthox",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "La página desaparecida",
+                    "portada": "/tCxkXFf1lB8ayEpjQeGgZXUgkQ8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/v1jmyk5tc97y",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Sonreíd, cabrones",
+                    "portada": "/6i12uPmb2acxhgdgzfqDXbZdDkh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/5ad59w0hljfl",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Bryce y Chloe",
+                    "portada": "/vlkH1O5N52ocikTgg1cyuN9Rvqj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/bj4ksl6h6r2y",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "La caja de fotos",
+                    "portada": "/llwVSyeDmeFwGmyK8JCSYzEvn5A.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/50mn9evv94sf",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Adiós",
+                    "portada": "/v4ahpxprO0RVdFY1wNnaqdlP26L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/okp0nysjnrqq",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/lzjcns5HN3LxVHeHVwawdaLmgIg.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "Sí. Soy la nueva",
+                    "portada": "/49dVo8NCgEpmXtMrDjbtLgOO4R6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/eiof8cjihmrh",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "¿Quién no guarda secretos?",
+                    "portada": "/sxCrYNvPzh2R0WOfDp6qy8xNXGS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/n3oxr1q8i7o8",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "No es posible distinguir a una persona buena de una mala",
+                    "portada": "/hcNHgP0ptDr2RlRzvVdZEN9OGhR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/ihdrr5elpm6o",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Rabioso, joven y hombre",
+                    "portada": "/txKJsZY7RyvR3fvRbX6raRWorXE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/ahjcry02wrsa",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Nadie está limpio",
+                    "portada": "/hHh0mOowh8cjg4H3zqSUHRNBLTf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/cillx83wgh2e",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Dime cómo sobrellevas la pena y te diré cómo eres",
+                    "portada": "/vuMA4e9ywBZxYTnlwBl5GKqCqZz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/olrxyefd2q58",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Hay varios problemas con Clay Jensen",
+                    "portada": "/k3F1l24fysJgp9ivqqNlGGC7VCF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/9qd9060t7vot",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "En el instituto, ni en los buenos momentos sabes quién está de tu lado",
+                    "portada": "/7tS2d4VY4hkRibxP51IkkWnZfU1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/1io93fvo9gxk",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Siempre esperando otra mala noticia",
+                    "portada": "/k6i2j0RYr5CuioMEr2ZpkrCYbA6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/9d6aheudu31q",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "El mundo se va estrechando",
+                    "portada": "/gj6Rc5TgTbepnKcekDgf7AgD6ls.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/k5g7u9p89wui",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "No os he contado algunas cosas",
+                    "portada": "/iXD1rOYYUqPjnLb17GMe8Kk7sqi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/9imc56cwn9z4",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "Dejemos a los muertos enterrar a los muertos",
+                    "portada": "/fr0qodQXsEjc2QRbXdZQsW6LzCN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/e6wfkblsypfs",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 3"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/j9r8uEvxMKr7gWUqKsT45K88tVf.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Vacaciones de invierno",
+                    "portada": "/scHQ50cy2yCMg1rC7kn6Ri2mmSy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/aqmgxaeio0yr",
+                            "type": ".html",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "Visita a la universidad",
+                    "portada": "/cXjjWy6JGNkYBiBA3OPM2Quh8k8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/xkp2fmw2lig9",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "San Valentín",
+                    "portada": "/z9Quu46lFKs4tubHgBitS3AXMU6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/2fk7fsgcjk7l",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "La acampada",
+                    "portada": "/yNvt3qcsuBchs4tzwDL2ZBMCD62.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/qy4ib42vj85s",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "La fiesta",
+                    "portada": "/agmoaWG8yrGesFMau5jPoKDZqlH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/rax2v48y8zzo",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "Jueves",
+                    "portada": "/pJM6mjU5JpFTbM4m9LrxUOR1YZT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/3fr6kyeh0mxw",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "Una entrevista para la universidad",
+                    "portada": "/grFeKo3Dd6pxDy3Di40MIyn04Jk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/z6co1dwrlvqf",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "Aceptación/rechazo",
+                    "portada": "/xLyorMZrrMLDpdUcSbbmO4Gruxr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/97mxcbr1l4f5",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "El baile",
+                    "portada": "/lLYm2MeLVOMwldofs8VJgfeEB3n.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/ipw2nj24md4a",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "La graduación",
+                    "portada": "/ue0OuIfWX1b1i3sxlx9R2s3Pcav.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Hglamioz",
+                            "url": "https://hglamioz.com/e/y84xcxp0ghrc",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 4"
+        }
+    ],
+    "added_date": "2026-12-15 23:41:23",
+    "created_at": "2026-12-15 23:41:23",
+    "updated_at": "2026-12-15 23:41:23",
+    "update_states": "No actualizado"
+}
