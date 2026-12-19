@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797702483549",
+        "tmdb_id": "42499",
+        "titulo": "Ano Natsu de Matteru",
+        "imagen": "/4FPljZMzFHbPkEZ8kmcVrPFepas.jpg",
+        "type": "anime",
+        "year": "2012",
+        "etiquetas": [
+            "Animación",
+            "Comedia",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 7.5999999999999996447286321199499070644378662109375,
+        "added_date": "2026-12-19 12:48:03",
+        "created_at": "2026-12-19 12:48:03",
+        "updated_at": "2026-12-19 12:48:06",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 12,
+        "status": "Ended"
+    },
+    {
         "id": "1797702416378",
         "tmdb_id": "42503",
         "titulo": "Deadman Wonderland",
