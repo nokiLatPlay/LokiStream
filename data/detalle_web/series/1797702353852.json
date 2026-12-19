@@ -1,0 +1,277 @@
+{
+    "id": "1797702353852",
+    "tmdb_id": "42506",
+    "titulo": "Dantalian no Shoka",
+    "original_name": "ダンタリアンの書架",
+    "imagen": "/8FfntsoWNJHKbhXVyHynjyJJWDH.jpg",
+    "backdrop_path": "/l4ZbEzBRz5Rwcj6HvDStqx6wSw5.jpg",
+    "type": "anime",
+    "year": "2011",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Misterio"
+    ],
+    "temporadas_count": 1,
+    "episodios": 12,
+    "status": "Ended",
+    "rate": 6.5999999999999996447286321199499070644378662109375,
+    "sinopsis": "Hace seis meses, Lord Hugh Disward (Huey), perdió a su excéntrico abuelo, Wes. Para heredar el patrimonio de Wes, Huey debe asumir la tutela de los 'Archivos Místicos de Dantalian' que contienen conocimientos prohibidos y una misteriosa chica llamada Dalian. Dalian y Huey comienzan una asociación poco probable mientras resuelven misterios causados ​​por Phantom Books.",
+    "cast": [
+        {
+            "name": "Miyuki Sawashiro",
+            "character": "Dalian (voice)",
+            "profile_path": "/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
+        },
+        {
+            "name": "Daisuke Ono",
+            "character": "Hugh Anthony Disward (voice)",
+            "profile_path": "/5rjl28lx84JjRS0hzq3Ajvx2dhp.jpg"
+        },
+        {
+            "name": "Kana Hanazawa",
+            "character": "Young Hugh Anthony Disward (voice)",
+            "profile_path": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+            "name": "Masayuki Katou",
+            "character": "Hal Kamhout (voice)",
+            "profile_path": "/1BKgxx1FXJ99WanpgWCBRG6YOHT.jpg"
+        },
+        {
+            "name": "Ami Koshimizu",
+            "character": "Flamberge (voice)",
+            "profile_path": "/e5sU0stGjTMtFoj0jjHH7OFUqYC.jpg"
+        },
+        {
+            "name": "Go Shinomiya",
+            "character": "Professor (voice)",
+            "profile_path": "/dhKVpDArbX700Y4tQT8Ky4RCFjT.jpg"
+        },
+        {
+            "name": "Sayuri Yahagi",
+            "character": "Rasiel (voice)",
+            "profile_path": "/sM2yxc7ph78w5lYpCek0TW6v5NV.jpg"
+        },
+        {
+            "name": "Mamiko Noto",
+            "character": "Camilla Sauer Keynes (voice)",
+            "profile_path": "/wCSD7Umgzc66p8VGXrrMZtSLSuS.jpg"
+        },
+        {
+            "name": "Takahiro Sakurai",
+            "character": "Armand Jeremiah (voice)",
+            "profile_path": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+        }
+    ],
+    "first_air_date": "2011-07-16",
+    "last_air_date": "2011-10-01",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/1DqLx6YEOEMk72HzRa1aS7EgBNR.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/69kOGjyQsvdmhCL8R9cSQdod82p.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x6q3jj4xijvj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/42tsLLJKiHt92KgFbHphPwIvILG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-74unfjp3mym4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/esr6f66sMshB8yc9wxA2EJ4DBg0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dugqta1aqdoa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/b9ooXeUmCNggMsbENk3cDYEdXS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9eybulughsu2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/9lzXr2D4WwFt9KB1valpXP3qYk1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k9iwbt982o2s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/svGAVjLvQmQj6sgpDElDlCJxHWQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p7h8aptsonzs.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/aWjpTy7OMlTuxct2xJoOymUXjYd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h58afte9ql0u.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/5ZylcTCtqvfRX7JHhB7uTgtyYvA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hnp1llbnacmh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/1el6LVFDKRkgdmncDyHOnbStF0i.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-utlzprvyvo5v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/4rnbYXUnbYzkoC7XgLQ0Y9llq7I.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a9h7mq2qm5az.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/wnmTFdzjbqxge1PESQHJVy30jqS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-itrbew1n0qe6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/vQsGpkyQ7x3xM571sf6bNZpUwMR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zbpz6vgux6wq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-19 12:45:53",
+    "created_at": "2026-12-19 12:45:53",
+    "updated_at": "2026-12-19 12:45:53",
+    "update_states": "No actualizado"
+}
