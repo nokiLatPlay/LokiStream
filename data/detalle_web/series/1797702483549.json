@@ -1,0 +1,297 @@
+{
+    "id": "1797702483549",
+    "tmdb_id": "42499",
+    "titulo": "Ano Natsu de Matteru",
+    "original_name": "あの夏で待ってる",
+    "imagen": "/4FPljZMzFHbPkEZ8kmcVrPFepas.jpg",
+    "backdrop_path": "/gFRk6blKDP2V9R4mj3DYmvmoG9a.jpg",
+    "type": "anime",
+    "year": "2012",
+    "etiquetas": [
+        "Animación",
+        "Comedia",
+        "Drama",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 1,
+    "episodios": 12,
+    "status": "Ended",
+    "rate": 7.5999999999999996447286321199499070644378662109375,
+    "sinopsis": "Mientras Kirishima Kaito probaba su cámara de 8 mm en la noche, este queda atrapado en medio de una misteriosa explosión que termina matándolo. Extrañamente, Kaito despierta al día siguiente perfectamente bien, pero sin ningún recuerdo de lo que ocurrió exactamente el día anterior. Sin prestar atención de lo que había sucedido, se dirige a la escuela sin pensar sobre dicho accidente. Conversando con sus amigos en la escuela, deciden hacer una película durante las vacaciones de verano, e invitan a dos estudiantes de cursos superiores para participar en el proyecto: la recién llegada Takatsuki Ichika y la extraña Yamano Lemon. En un extraño giro del destino, Ichika comienza a vivir con Kaito, ya que su hermana debe viajar a Bolivia para trabajar. Sin embargo Ichika no es una chica normal, no procede de este planeta y oculta su identidad haciéndose pasar por una chica que es del extranjero que ha decidido estudiar en Japón.",
+    "cast": [
+        {
+            "name": "Haruka Tomatsu",
+            "character": "Ichika Takatsuki (voice)",
+            "profile_path": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+            "name": "Nobunaga Shimazaki",
+            "character": "Kaito Kirishima (voice)",
+            "profile_path": "/qke5rZusHsjSlvB0NKlJ5dQF5D.jpg"
+        },
+        {
+            "name": "Kaori Ishihara",
+            "character": "Kanna Tanigawa (voice)",
+            "profile_path": "/6L8Y52WSpky0iMMa0YYT67CaAQg.jpg"
+        },
+        {
+            "name": "荻原秀樹",
+            "character": "Tetsurou Ishigaki (voice)",
+            "profile_path": ""
+        },
+        {
+            "name": "Kana Asumi",
+            "character": "Mio Kitahara (voice)",
+            "profile_path": "/5GroiCPTO6PcYaZQXTGWltoT1kq.jpg"
+        },
+        {
+            "name": "Yukari Tamura",
+            "character": "Remon Yamano (voice)",
+            "profile_path": "/AigHQPetpcKee62ekHsYFSpQeWE.jpg"
+        },
+        {
+            "name": "Rina Hidaka",
+            "character": "Rinon (voice)",
+            "profile_path": "/7JupZGvqcq4dRxiTKpPxzg8NUS4.jpg"
+        },
+        {
+            "name": "Aya Hisakawa",
+            "character": "Nanami Kirishima (voice)",
+            "profile_path": "/5asVy8H7VSDQKVdURubT0QHjsld.jpg"
+        },
+        {
+            "name": "Yui Horie",
+            "character": "Emika Takatsuki (voice)",
+            "profile_path": "/73yQlMWaiOMrhvPCNyOCbbCkILZ.jpg"
+        },
+        {
+            "name": "Ai Kayano",
+            "character": "Kaori Kinoshita (voice)",
+            "profile_path": "/l8ywp387rfdAS7mOExe3cEZnsk0.jpg"
+        },
+        {
+            "name": "Yuka Iguchi",
+            "character": "Chiharu Arisawa (voice)",
+            "profile_path": "/38ZjRGBLD4lvfU3mSMyIBCIq85D.jpg"
+        },
+        {
+            "name": "緒乃冬華",
+            "character": "Manami Ogura (voice)",
+            "profile_path": "/A00R9dwSJMSHbZGApsus28IAfAl.jpg"
+        },
+        {
+            "name": "Shinji Kawada",
+            "character": "Satoshi Ogura (voice)",
+            "profile_path": "/bynL2ngE9ieW8tSDRUuQM8NmRAE.jpg"
+        }
+    ],
+    "first_air_date": "2012-01-10",
+    "last_air_date": "2012-03-27",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/eXtdq9YYvWlpuho0RSq5WbnOBsR.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/j2a9ZSOHbEcw2UdY09YcHQFcmGd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2sgpl42blnz6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/nVNh06F6lu0OTmSPV6KsgDV2hs7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9wg0mxvu2rmk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/rMzjueSpsJuz3sWeCyZ0FRBtGxf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b4u6bc8b88xi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/7Z22Erpeuj0VLTkcGv3Cq1KKwaK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hqrkj8yufccg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/6SNs6Py6VvfnCMjQsrmJpCEHmwf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2kfz2ln0nhas.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/xr9aRBiD85sEDRSaiaQVouezlWn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aszxbm3xbkgj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/hbPoPtXlkM5bg189UKsFSqKrnFl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oxhuwxw1p30i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/m9ZthYqKK7dyq4T8LnmzMQLwgy1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-25kfhn9ak0gg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/gsQCofk6sxq1CExvBxPUHQ5DGHM.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-17xx42u1a5ra.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/xAKfwTLj2Eu9sY22au4P8PIG6Yx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yv6wajkwpnrd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/hYprjzWeFNapmLTT9DMiaF3ARq8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vg6jach300xc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/lg4rMOKU2yskTHerveHuuebUUV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g736uvyopflw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-19 12:48:03",
+    "created_at": "2026-12-19 12:48:03",
+    "updated_at": "2026-12-19 12:48:03",
+    "update_states": "No actualizado"
+}
