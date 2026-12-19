@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797702593216",
+        "tmdb_id": "42444",
+        "titulo": "Los Caballeros del Zodiaco",
+        "imagen": "/9RTWmNrzy7IfpdpMOynjT5KDfVP.jpg",
+        "type": "anime",
+        "year": "1986",
+        "etiquetas": [
+            "Animación",
+            "Drama",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 8.5,
+        "added_date": "2026-12-19 12:49:53",
+        "created_at": "2026-12-19 12:49:53",
+        "updated_at": "2026-12-19 12:49:56",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 114,
+        "status": "Ended"
+    },
+    {
         "id": "1797702483549",
         "tmdb_id": "42499",
         "titulo": "Ano Natsu de Matteru",
