@@ -1,0 +1,271 @@
+{
+    "id": "1797650873854",
+    "tmdb_id": "34744",
+    "titulo": "Hatsukoi Limited",
+    "original_name": "初恋限定。",
+    "imagen": "/n9VqpIdtNO62atcBqsSv0oCf47P.jpg",
+    "backdrop_path": "/m1r1DMioCyjKdacWqvzb8bLWAsh.jpg",
+    "type": "anime",
+    "year": "2009",
+    "etiquetas": [
+        "Animación",
+        "Comedia",
+        "Drama"
+    ],
+    "temporadas_count": 1,
+    "episodios": 12,
+    "status": "Ended",
+    "rate": 8.0999999999999996447286321199499070644378662109375,
+    "sinopsis": "Arihara Ayumi recibe una carta de amor de Zaitsu Misao, un compañero del instituto con fama de gamberro al que todos temen, y ella asustada no sabe lo que hacer. Un día unos tipos que se la tienen jurada a Misao, secuestran a Ayumi para atraerlo, y tenderle una trampa. Esta historia cuenta la vida amorosa de Ayumi y sus compañeras de instituto, y demás problemas del día a día de los jóvenes.",
+    "cast": [
+        {
+            "name": "Mariya Ise",
+            "character": "Ayumi Arihara (voice)",
+            "profile_path": "/uMHWTKGolzzjXCiv20F0n8h2Pqu.jpg"
+        },
+        {
+            "name": "Aki Toyosaki",
+            "character": "Koyoi Bessho (voice)",
+            "profile_path": "/crZpbb0ILJnH7mIYZV2l4uqQx1J.jpg"
+        },
+        {
+            "name": "Shizuka Itoh",
+            "character": "Kei Enomoto (voice)",
+            "profile_path": "/n47YvFPlJzl8HnsoDBtM8SUqG8q.jpg"
+        },
+        {
+            "name": "Minako Kotobuki",
+            "character": "Rika Dobashi (voice)",
+            "profile_path": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg"
+        },
+        {
+            "name": "Shintaro Asanuma",
+            "character": "Etsu Kusuda (voice)",
+            "profile_path": "/5D2YC0c4zg9TXyOi0PpIXRugvzb.jpg"
+        },
+        {
+            "name": "藤村歩",
+            "character": "Nao Chikura (voice)",
+            "profile_path": "/zITmioEbXjrhybAOBNS3CAyy2QQ.jpg"
+        },
+        {
+            "name": "Miyu Irino",
+            "character": "Mamoru Zaitsu (voice)",
+            "profile_path": "/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
+        },
+        {
+            "name": "Takahiro Sakurai",
+            "character": "Hiroyuki Sogabe (voice)",
+            "profile_path": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+        }
+    ],
+    "first_air_date": "2009-04-12",
+    "last_air_date": "2009-06-28",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/72tMXTzeNg5jLJGYu8paRWsNz9n.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/pIulAFoVRb9T7KobNgVDv2t0pNJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rrbeqfxz9jdg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/ryb38byDrn5mSbBLBRMPmUlsc6N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eago1mv89fx6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/MHP1FJiB3QqLT5qUAzrOLVY19e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5xdopfzt7h84.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/2nLrLMBk731h6iYWuHFj7rQVzgZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-53eiah3c948y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/unzEiLfmjnSpgN1tVO5aU2WS1cZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-49qbbsmgv9ha.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/584F05TedIsv5UUe9p1YDLd6p9b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-offzz196dnbr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/2dmwWaEha2GUT5dVAHYixYpj93h.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8cpbw1iorafk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/sO3gQAujbXloXmKnsxKrFeNupYD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y63k0ojz757j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/uAQqYkMXTvhCYliWfjSHkUjYx1t.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-04h5yopgfoip.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/lOsLuKElDbuuHrCPXDwvsOffMi4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zbnux6z4oa1a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/d1XtSwEis8igLX1wts6njB0eiU0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-d47bf3vhs7h1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/6BL8UOzadl8J8tvbhBWDvhXTh8N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hot0ot0a3kbr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-18 22:27:53",
+    "created_at": "2026-12-18 22:27:53",
+    "updated_at": "2026-12-18 22:27:53",
+    "update_states": "No actualizado"
+}
