@@ -1,0 +1,923 @@
+{
+    "id": "1797650787634",
+    "tmdb_id": "35753",
+    "titulo": "Zero no Tsukaima",
+    "original_name": "ゼロの使い魔",
+    "imagen": "/2rSW3WCKq536pPi5EqXen9lyo5L.jpg",
+    "backdrop_path": "/to2gpUoxeNQlbjfswI8mXldaql0.jpg",
+    "type": "anime",
+    "year": "2006",
+    "etiquetas": [
+        "Animación",
+        "Comedia",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 4,
+    "episodios": 49,
+    "status": "Ended",
+    "rate": 8.4000000000000003552713678800500929355621337890625,
+    "sinopsis": "Louise Françoise Le Blanc de La Vallière es una miembro de la nobleza que es terrible en la magia, ya que sus intentos suelen resultar en una explosión. Sus compañeros la apodan «Louise the Zero», debido a su incapacidad para usar cualquiera de los cuatro elementos mágicos. En la Academia de Magia de Tristain, los estudiantes de segundo año realizan un ritual especial en el que convocan a su familiar , que sirve como su compañero, protector y socio eterno, y generalmente es algún tipo de criatura mágica. Pero Louise convoca a Saito Hiraga, un adolescente normal de Japón, dejándola totalmente humillada.",
+    "cast": [
+        {
+            "name": "Rie Kugimiya",
+            "character": "Louise Françoise Le Blanc de La Vallière (voice)",
+            "profile_path": "/xHonhNFpTpz9zCVXLAF7D4OuHLv.jpg"
+        },
+        {
+            "name": "Satoshi Hino",
+            "character": "Saito Hiraga (voice)",
+            "profile_path": "/8ZJIiwIVF2zDyyFr7oXewj0eEuu.jpg"
+        },
+        {
+            "name": "井上奈々子",
+            "character": "Kirche Augusta Frederica von Anhalt Zerbst (voice)",
+            "profile_path": ""
+        },
+        {
+            "name": "Yuka Inokuchi",
+            "character": "Tabitha (voice)",
+            "profile_path": "/rh7COUDzoT1VkaTLWpxbLq33TSN.jpg"
+        },
+        {
+            "name": "Mamiko Noto",
+            "character": "Tiffania Westwood (voice)",
+            "profile_path": "/wCSD7Umgzc66p8VGXrrMZtSLSuS.jpg"
+        },
+        {
+            "name": "Yui Horie",
+            "character": "Siesta (voice)",
+            "profile_path": "/73yQlMWaiOMrhvPCNyOCbbCkILZ.jpg"
+        },
+        {
+            "name": "後藤哲夫",
+            "character": "Derflingher (voice)",
+            "profile_path": "/f1cdiE34KIKz64NsdbcjC8A785R.jpg"
+        },
+        {
+            "name": "Takahiro Sakurai",
+            "character": "Guiche de Grammont (voice)",
+            "profile_path": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+        },
+        {
+            "name": "Mikako Takahashi",
+            "character": "Montmorency Margarita la Fère de Montmorency (voice)",
+            "profile_path": "/5Cnw3N4vrr1HSrBYx6DHJiJifc4.jpg"
+        },
+        {
+            "name": "Ayako Kawasumi",
+            "character": "Henrietta de Tristain (voice)",
+            "profile_path": "/vb4cgQUlZdaZT3P4RI27x2PGwpH.jpg"
+        },
+        {
+            "name": "Takeshi Aono",
+            "character": "Osmond (voice)",
+            "profile_path": "/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
+        },
+        {
+            "name": "Takuma Suzuki",
+            "character": "Colbert (voice)",
+            "profile_path": "/dLan4nX3jX8pAWiOgfhyJNjFKnr.jpg"
+        },
+        {
+            "name": "Satomi Arai",
+            "character": "Verdande / Sylphid (voice)",
+            "profile_path": "/v95wU1gpSLAOJS5yKFTxyheXAW2.jpg"
+        },
+        {
+            "name": "野島健児",
+            "character": "Bidashal Vitartial",
+            "profile_path": "/nRSPVjDkdpnrQabnK5mENH118zN.jpg"
+        },
+        {
+            "name": "Michiko Neya",
+            "character": "Agnès Chevalier de Milan (voice)",
+            "profile_path": "/A1mqjatShQZJSTXFdm4fTkQXv83.jpg"
+        }
+    ],
+    "first_air_date": "2006-07-03",
+    "last_air_date": "2012-03-24",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/2rSW3WCKq536pPi5EqXen9lyo5L.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Louise, la Zero",
+                    "portada": "/iEtt2MUt80DZt9bvH7qz30kZmg8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y1g0cjwuo8pa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "El familiar plebeyo",
+                    "portada": "/jzLY3DyMXBHkh5woUMq4mi80DCp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hwotrpbyducs.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Tentación ardiente",
+                    "portada": "/eTP3HZHy7bWgaqYJJX4mnCWNt9T.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-plhem4b8n9j0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "La crisis de la sirvienta",
+                    "portada": "/un4X7QOMa9QIV0P9XcqnvAssMmF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bf4q1mpt4h1s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "La princesa de Tristain",
+                    "portada": "/w89BEBPM8SNyx6x8PXIGPkq1kpB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2340hogotgf0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "La identidad del ladrón",
+                    "portada": "/1RaeQzjTsB7lbK5Im4STQtW0qoo.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5tsqsowdicn7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "El trabajo a tiempo parcial de Louise",
+                    "portada": "/1O3p6EF3XUZQWBcCJY385wWJo7G.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oma38q32s7it.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "El secreto de Tabitha",
+                    "portada": "/rXu11UPN6Yrq50KxXm6Fbn9HnXK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jlqly8aq3zpo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "La transformación de Louise",
+                    "portada": "/5RHhiYU1uVfO3AYzLEC0eQXRu7N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0x1wc6au6185.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "La petición de la princesa",
+                    "portada": "/cUHQxokCPzk0UfnaM6bwGCc5LBN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ywu5we733924.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "El matrimonio de Louise",
+                    "portada": "/nj9KKANGEMTqlL8nePJeCzWbpb7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2qk3cnlbiayx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Louise del vacío",
+                    "portada": "/u2zc3cPqNMdpATKqaUnKCfX6EMB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f486okow28cz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Louise del vacío",
+                    "portada": "/k63rwAJaLhSTJvOV1tqfP4CnvjQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wr39nqm51scm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Zero no Tsukaima"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/qJHitBoQJ10N3IVZ9W0j5Nn7X3t.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Su Majestad, la Reina",
+                    "portada": "/zvuxqeMkyGAZrDZirlbhAE8uOgN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ebg3xjshfw86.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "El Juramento de Viento y Agua",
+                    "portada": "/zjk2oGYxRhgEgHNw0weAQ4aBmwf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rc7hvx5hgh3x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "La Espada del Clérigo",
+                    "portada": "/nThE2w1Wqd9ln80dkfZKMfB1tZh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a0p2y68y2bkm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Las Tres Hermanas Vallière",
+                    "portada": "/cvVlLRH2055Bwn2Kl4Tv6t2wGc6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jikwu4tq5awe.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "El Sello de la Espía",
+                    "portada": "/c7KZ9UxirU3BtUQchIstdPoWj54.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-87bjgtrjav6b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "El Descanso de la Reina",
+                    "portada": "/3SEbamIj5npC3QJJULvaed4p2is.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j646v1g3pn0v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "El Documento Secreto Subterráneo",
+                    "portada": "/pLcyBgld4LKxjXxezgrAVdhw6WD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ohs7pe2n8az8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "La Crisis de la Academia de Magia",
+                    "portada": "/bz0ps5blh5mLJ7CkZi2fR9KfQje.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ly7osf7zjyz3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "La Flama de Expiación",
+                    "portada": "/nocj9DAGAFskSfzzc3lH40NXts9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8esad2qpqtqk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "El Enemigo en los Alpes Nevados",
+                    "portada": "/8ZAOCOahCsPK7I41WM7sicX7jVW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-07hp302wicfe.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "El Pentecostés de Plata",
+                    "portada": "/fWlfqhucqnEIlGVHnWGl9gdCwfL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rnai9gjkvwq1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "La Ceremonia de Matrimonio de despedida",
+                    "portada": "/m2Tzy4YRL0nVdbvfyxvZVYu2caP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wlnn4uflnbv2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Zero No Tsukaima: Futatsuki no Kishi"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/yWv0413KNWEVqxm0QgRRRoIiZ1v.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/7ZewDb88l9YONzOZw8aNJC3MgQ3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0t2uj3q6sa0q.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/jCAMAkd8kOhHxQj7svDSA053758.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x3sb3mugp5z1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/jyQkO4dva9XYUJX8NKAQ8c1z261.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0p1dxzpjgoem.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/1K78W0K2pDvElWxzIUpgHFODBLr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-h32spcdcqey6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/7UepUWJS9kek0ZNgUalcTzbYooF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fzlkqmuu690y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/3RawRV5niWvWAJGxFXweczuPHf9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g6hs6afg9acz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/gI1FL83nRxEIxv7XVnFUv9zMaLX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qkt2zgosmb26.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/AfbgozDpgGSh0Es37I6tb5pm3su.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mnxfpq2eyiuo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/kSkwQ0qrErvkfDKtTkwScnQx8zJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-065yzq0pwfhj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/bDjos1r3OfoRMLeJH5TkyOg6VaR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6thhtwn248sg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/4lAeSUOIOFJ7Rqg6vJkbgReTRd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tbsp7ot277c8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/AeuVkSeXPkyJpnO2z9wJ9tvQZdb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0o4pbup661if.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Zero No Tsukaima: Princess no Rondo"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/suM2wlOohFRNrn95v7V6UFgAdrP.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/5VLL2vmCCagejSfqQpKGxRhpFHQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fhgd2dmromyp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/9QiP0by9roeysiu1W28yiIQfr8O.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fmchnlub07vk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/iwdJmJzqVeVcJYhHgQ2BQMsaUxf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0qi1z3bu1oy8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/7SJWiS1H9LN0teGe9op87hUKKVL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-443lp4rtjche.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/sDu1g3RL11whghlllbpXsIrrHSQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-drxjzfxlagk6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/zsSfhZ1eNrRGW2cTqA7CyHGvJsm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xs6wnvu6co88.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/qWMcaDUILvbTpe7U0P9WsQCvp3L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lhpn2midbk07.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/akI46S3GCfZF7EPAoy4buZtgk2X.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n26zlngbvyz0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/wttBiaOFD2Cr1l785x1TnQ3OXeA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-86i9z3xv87wv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/bBMraqAz8ZGUSRMrfIyfSf4ouZs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cfawrie5fxg8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/gqKIDg0GbVk4RwkLGmawRTSUiWz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6qbsnejjtbqt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/hUzyRRIXV0QemxMZ6tg8rIsgiXY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nirs6oiutyom.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Zero No Tsukaima: F"
+        }
+    ],
+    "added_date": "2026-12-18 22:26:27",
+    "created_at": "2026-12-18 22:26:27",
+    "updated_at": "2026-12-18 22:26:27",
+    "update_states": "No actualizado"
+}
