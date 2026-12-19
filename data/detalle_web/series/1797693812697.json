@@ -1,0 +1,261 @@
+{
+    "id": "1797693812697",
+    "tmdb_id": "34144",
+    "titulo": "Shigurui",
+    "original_name": "シグルイ",
+    "imagen": "/mKldGIqfbsYftjLiGrqxxVqFlky.jpg",
+    "backdrop_path": "/gojctO0VsadPKjWz3fQVTL67QzZ.jpg",
+    "type": "anime",
+    "year": "2007",
+    "etiquetas": [
+        "Animación",
+        "Drama",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 1,
+    "episodios": 12,
+    "status": "Ended",
+    "rate": 7.29999999999999982236431605997495353221893310546875,
+    "sinopsis": "En el principio de la era Edo, cuando las personas disfrutan de una época de paz, Tokugawa Tadanaga organiza un torneo de lucha. En ocasiones pasadas, se utilizaban espadas de madera, pero esta vez serán reales… Fujiki Gennosuke, quien posee sólo un brazo e Irako Seigen, quien es no vidente, se enfrentarán en esta contienda. Ambos discípulos del conocido espadachín japonés Iwamoto Kogan. Los dos están dispuestos a demostrar quién es el verdadero sucesor de su maestro, pero sólo puede haber un campeón.",
+    "cast": [
+        {
+            "name": "Daisuke Namikawa",
+            "character": "Gennosuke Fujiki",
+            "profile_path": "/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+        },
+        {
+            "name": "Nozomu Sasaki",
+            "character": "Seigen Irako",
+            "profile_path": "/7usoPlvc9Xa1rDA2vxmVi0OvLDb.jpg"
+        },
+        {
+            "name": "Yūsaku Yara",
+            "character": "Gonzaemon Ushimata",
+            "profile_path": "/73cpMM1uWJiiZ1u4BymUQmTb22j.jpg"
+        },
+        {
+            "name": "加藤精三",
+            "character": "Kogan Iwamoto",
+            "profile_path": "/zM45YWPQp5HCXSt9nzcdu5c9s9.jpg"
+        },
+        {
+            "name": "Houko Kuwashima",
+            "character": "Mie Iwamoto",
+            "profile_path": "/uZSmoh5jSdLwmkLaCnC3Xju6TTN.jpg"
+        },
+        {
+            "name": "篠原恵美",
+            "character": "Lady Iku",
+            "profile_path": "/ryGauSE9aoEh5DFMrlFw3H8sATC.jpg"
+        }
+    ],
+    "first_air_date": "2007-07-19",
+    "last_air_date": "2007-10-11",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/2k8USn0lFw1shIuFGkpE2bbtKHw.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/b5RJVFP6unxC3QhYEpuM4swTDeS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2gmmli5d6oe9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/yJkrV5u5YNT0zjDaQDOft75rFpP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xs535zcbbkl7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/6Ujzd9amDODKlofX36IAgY8UZ5q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n21b396mum1q.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/m1kr3WgVpqpafJ9BMwfrEhFCqrz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-88208d36shpn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/uPUMwJkEFvAhCV7kWpU5495xmQg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l1jlmg9z38th.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/sEJFy8ZhI2cg1TMUJWYMkuZk3Y0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5r7mk7uxk7f8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/arSrTYWPKS5Mzec5qFMPiRMxkLy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ivuda0qp1l9a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/lH22CYMhFcl1fn4jlBMfyhIXYjs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zm6hzu9wbeid.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/pbXi0JdT5xxxIl0EOGaV7KhOyaJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4gbn7av9kg9f.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/xXnq8PdhKSSzaPnVr9hBX2akhBc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ckiya0yiswvk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/q89uEHUAkI4WFAA5BCPv8wX38YQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yk5kjy2i1ro0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/fFieMX1LL27nLZj16dJjyxpGtaG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kcw9dng8bwoa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-19 10:23:32",
+    "created_at": "2026-12-19 10:23:32",
+    "updated_at": "2026-12-19 10:23:32",
+    "update_states": "No actualizado"
+}
