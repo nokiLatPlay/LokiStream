@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797650654544",
+        "tmdb_id": "35790",
+        "titulo": "Sakura, cazadora de cartas",
+        "imagen": "/uYauKEioj5v3riLOBEZsxccBsC6.jpg",
+        "type": "anime",
+        "year": "1998",
+        "etiquetas": [
+            "Animación",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+        ],
+        "rate": 8.5999999999999996447286321199499070644378662109375,
+        "added_date": "2026-12-18 22:24:14",
+        "created_at": "2026-12-18 22:24:14",
+        "updated_at": "2026-12-18 22:24:20",
+        "update_states": "No actualizado",
+        "temporadas": 4,
+        "episodios": 92,
+        "status": "Ended"
+    },
+    {
         "id": "1797650533322",
         "tmdb_id": "36041",
         "titulo": "Bakuman",
