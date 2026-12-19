@@ -1,0 +1,1595 @@
+{
+    "id": "1797650654544",
+    "tmdb_id": "35790",
+    "titulo": "Sakura, cazadora de cartas",
+    "original_name": "カードキャプターさくら",
+    "imagen": "/uYauKEioj5v3riLOBEZsxccBsC6.jpg",
+    "backdrop_path": "/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg",
+    "type": "anime",
+    "year": "1998",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+    ],
+    "temporadas_count": 4,
+    "episodios": 92,
+    "status": "Ended",
+    "rate": 8.5999999999999996447286321199499070644378662109375,
+    "sinopsis": "La obra narra las aventuras de Sakura Kinomoto, una pequeña niña de diez años que accidentalmente libera un conjunto de cartas que se encontraban dentro de un libro, el cual había descubierto en la biblioteca de su padre. Tras esto, Kero —el guardián del libro— emerge y, al enterarse de que la mayoría de las cartas conocidas como las «cartas Clow» se habían esparcido por todas partes, le dice a Sakura que ahora es su responsabilidad convertirse en una «cardcaptor» e ir en busca de ellas para evitar que ocurra una «catástrofe» en el mundo. Por lo tanto, Sakura adquiere habilidades especiales para así enfrentarse a los poderes mágicos de cada carta y lograr capturarlas y sellarlas. Kero se vuelve el guía y mentor de Sakura durante la búsqueda, mientras que su mejor amiga, Tomoyo Daidōji, le confecciona gran variedades de trajes, ya que según ella «debe llevar una ropa especial para una ocasión especial». Además, Tomoyo suele hacer grabaciones de las batallas de Sakura.",
+    "cast": [
+        {
+            "name": "Sakura Tange",
+            "character": "Sakura Kinomoto (voice)",
+            "profile_path": "/3vw8xqbgwRV0x919yd6HiR5YcIJ.jpg"
+        },
+        {
+            "name": "岩男潤子",
+            "character": "Tomoyo Daidouji (voice)",
+            "profile_path": "/bKyMLT1MgDTnXafsq2ur32VMwY5.jpg"
+        },
+        {
+            "name": "Motoko Kumai",
+            "character": "Syaoran Li (voice)",
+            "profile_path": "/tFbdGP9nflvfJYNNIKHUejnpifm.jpg"
+        },
+        {
+            "name": "Aya Hisakawa",
+            "character": "Kerberos (voice)",
+            "profile_path": "/5asVy8H7VSDQKVdURubT0QHjsld.jpg"
+        },
+        {
+            "name": "篠原恵美",
+            "character": "Naoko Yanagisawa (voice)",
+            "profile_path": "/ryGauSE9aoEh5DFMrlFw3H8sATC.jpg"
+        },
+        {
+            "name": "Hideyuki Tanaka",
+            "character": "Fujitaka Kinomoto (voice)",
+            "profile_path": "/1D1PmELZexM6aod77gbh9GwvvGG.jpg"
+        },
+        {
+            "name": "Masaya Onosaka",
+            "character": "Kerberos(big) (voice)",
+            "profile_path": "/zaqlNEMaVBdwXHfdI4VSUgc3h0K.jpg"
+        },
+        {
+            "name": "緒方恵美",
+            "character": "Yukito Tsukishiro (voice)",
+            "profile_path": "/eNdfMUyZgG5P4TNIZpbTAu8gBs9.jpg"
+        },
+        {
+            "name": "Tomokazu Seki",
+            "character": "Touya Kinomoto (voice)",
+            "profile_path": "/jGQC9KkfNMh2wBgizw81GLX2KN2.jpg"
+        },
+        {
+            "name": "ゆかな",
+            "character": "Meiling Li (voice)",
+            "profile_path": "/AeRUkifrHsx0ZYfRRf64gChACyg.jpg"
+        },
+        {
+            "name": "川上とも子",
+            "character": "Rika Sasaki (voice)",
+            "profile_path": "/4xvVKpywBleftdZdAcDeU9tmEmu.jpg"
+        },
+        {
+            "name": "Nozomu Sasaki",
+            "character": "Eriol Hiiragizawa (voice)",
+            "profile_path": "/7usoPlvc9Xa1rDA2vxmVi0OvLDb.jpg"
+        }
+    ],
+    "first_air_date": "1998-04-07",
+    "last_air_date": "2018-06-10",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Sakura y el misterioso libro mágico",
+                    "portada": "/pZ0eFsHPia5sgebM0RZTVdqLwbc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vbqnetpgwi0s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "La maravillosa amiga de Sakura",
+                    "portada": "/rfEJLEVQQvazVXEh3yZ4Da0hkJ5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ku97l38pxi2b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "La emocionante primera cita de Sakura",
+                    "portada": "/uDTxZcFm5S5DZYSrC2RkjK1W3Zx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dfhrcy0qfevx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El agotador domingo de Sakura",
+                    "portada": "/5bpAUUJvdt8qCoDK4nbuPtPwx6r.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9pfkhdr27x83.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Sakura, el panda y la tienda maravillosa",
+                    "portada": "/jBnSOxolJTuGehVvlsQiSD9S9h3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pe4lc687g3pg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Sakura y los recuerdos de su madre",
+                    "portada": "/rqS1bRSngLhuHTjeNpFsfGKMpQy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uyu79oky74gs.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "La primera batalla de Sakura contra un misterioso ladrón",
+                    "portada": "/uXBSXxZcQ8RnAM69jUEQwEG6sbY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sjsdzqczn18g.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "El rival de Sakura",
+                    "portada": "/6h8T5vzwR1cW3mZa4LlNLVizwRX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-me2qqnziiunv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Sakura y el broche misterioso",
+                    "portada": "/Abt8I24yI6kExS7b8lZZch5TwTU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-uf2c9j40z1w8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "El campeonato y las flores",
+                    "portada": "/tSvIpePOf1qp68kWcGf9gG7ESOl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fcfk2du5vthv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Sakura, Tomoyo y la gran mansión",
+                    "portada": "/nQezFfSKPDAdydClgZ6YPBgZPDZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zwuhadafr8lb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "El día interminable de Sakura",
+                    "portada": "/ApA5UvA2QfrWrMPkU2UaNRCLMbd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y2talpho2lcx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Sakura y el elefante en la competición de fuerza",
+                    "portada": "/1qxHHHxnkBLTfRmsq8JWE3RmFHU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qh2zkac2eso5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Sakura, Toya y la Cenicienta",
+                    "portada": "/kzFaPT2aPMmgh0Ue8sgxjW62Yjv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jy5yqhwjt9n8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "La gran pelea de Sakura y Kero",
+                    "portada": "/ry5P12fswruOjKTBIdH5qVBJrl8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-es7wneeb9t3x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Sakura y el arcoiris del recuerdo",
+                    "portada": "/pJLO33rCyhruOkNpao2vdwwPVTG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-81g4wze1fk8g.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "La terrorífica prueba de valor de Sakura",
+                    "portada": "/wvfQBt9mBnym7KyQUHBJkaGUICp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sdebzf6se364.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Sakura, Yukito y la feria de verano",
+                    "portada": "/sOZI84sVyh3q01HcmbAHYiQPZxq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wwezc4kl895x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Sakura y los deberes de verano",
+                    "portada": "/g78254wJSslBzTCROqORmeMD0gB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q7pq5dekc81i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "La nueva enemiga de Sakura",
+                    "portada": "/6wTTNqnReZ1OC5ssk8yoZxb0k38.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r0gpdy1u3smn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "La larga carrera de maratón de Sakura",
+                    "portada": "/cH5Uli3OF05q50eavC0FoSp44D0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-24y9t80qmfby.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Sakura y su amable padre",
+                    "portada": "/bFV5iCnItHJoBX95pf9Ix2o4Bih.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dqk2vc79k4af.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Sakura, Tomoyo y una hermosa canción",
+                    "portada": "/q4Q0UASxHGBDfgYEJZVtLmtbuES.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pee7e4qa9dit.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "La pequeña gran aventura de Sakura",
+                    "portada": "/8S2EcEUZZTb0cZ21zbyAW6q9vE0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lq68hleg3v25.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Sakura y otra Sakura",
+                    "portada": "/l2bjKCSFeS7hXhVxBn3vHhqMwpD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mri48vf65m0b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "Sakura y la bellísima profesora",
+                    "portada": "/4o7mBzNIabIbn4RAxgXwmu4PO2L.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vtunc29p7pqk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "Sakura y el templo de los recuerdos",
+                    "portada": "/raoHSYwwXRjxPhKP6zS5JbrA9Xz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-dcte9pzcpnui.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "Sakura y sus cartas mágicas",
+                    "portada": "/5CNO3vcmawEcEFfFIhaHGuNmJ2n.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0znyqk7xbt5y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "Sakura y la repostería",
+                    "portada": "/j0RIZpcij3d1j1i0lme0HrEUWYt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qfdx1ce35d5g.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "Sakura y la carta herida",
+                    "portada": "/nt8i5e7dxVGe8tg6rAjPb3myyfq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pfi12no7b3zl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "Sakura y el libro sin nombre",
+                    "portada": "/8RlE4GWJtIeQnVUxJr4KGSP1BRx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wro8wzlz6myu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "Sakura, Kero y Syaoran",
+                    "portada": "/uJBEkSlCwQ9ApWGByt5OGh9dN0Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hlgatlzo4u9h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "Sakura y la carta de hielo",
+                    "portada": "/hUJb58xiHyPBtPWVcspJxRYujpp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qygndepf9n6x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "Sakura, Yukito y la luna llena",
+                    "portada": "/e5q8gX4MnPEGNgbTXOHHsMSlTql.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ada5ws6vqbwx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "Que maravilla de Navidad",
+                    "portada": "/kHTWh0dYxtjtjiQCtkC69UANzjy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zuof5dg7kg8n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Las Cartas Clow (Parte 1)"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/6IEC4m5fD1Wvjo8DfnIEW6MPc5O.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Sakura, Yukito y el nuevo curso escolar",
+                    "portada": "/tv9P5KL0A1UlRj82Jp8Ht29Vnzp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ebz7tevdjm8a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Sakura y la pérdida de voz de Tomoyo",
+                    "portada": "/oE5axERjHC9mYJwzrrs8ophuu9D.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y9dkfz2py7lx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Sakura y la aventura de recoger fresas",
+                    "portada": "/rayrbyAssfAzh1sWmWxe8cHqPpU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3kftowkd50qp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Día de fiebre y mareos",
+                    "portada": "/gSm6NvqqbrKMlpWINyjL6b7W5PT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sj9ghd3me8b0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Sakura y el sueño",
+                    "portada": "/AruVpVO2Q8oWv3fl50GH82lB0UF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x6wbmwly2j0f.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Sakura, Syoran y el mar de arena",
+                    "portada": "/opV7uCjO0bX54ZrRlhAQ8rKA3T5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kmcof1k9zbuj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Sakura y el festival de las artes",
+                    "portada": "/s62t7fIXk0ooBcNp7Vf7wxiuCb6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i7g1rrr06wmd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Sakura y la despedida de Meiling",
+                    "portada": "/hlq9179liAyYAdR0vfZCV81qv2O.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x64om3nbckgh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Sakura, Kero y la misteriosa profesora",
+                    "portada": "/rHK7wBy4FoNomkW8w2o1ZWg2j6c.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n3aaq6q90rdr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Sakura y la última carta de Clow",
+                    "portada": "/4YvjyoOGF8iKC7obD3u2arsX9ob.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4wwz5jcp60lq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Sakura y el juicio final",
+                    "portada": "/eW5fJ1lGu3frNQNCqHRBu15pyjC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s35wf1qebfp2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Las Cartas Clow (Parte 2)"
+        },
+        {
+            "temporada": "Temporada 3",
+            "season_number": 3,
+            "poster_path": "/cKPyXe9dHH4U0seEsdjv8J0Ox6f.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S03E01",
+                    "episode_number": 1,
+                    "nombre": "Sakura y el misterioso estudiante nuevo",
+                    "portada": "/y86btfWs0gupZAmU4pDuupI0eeb.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lyvjlnzjsxvm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E02",
+                    "episode_number": 2,
+                    "nombre": "Sakura y el despertar de la llave estrella",
+                    "portada": "/b7gL4XAXlRt7PbZ9BT3Wos9Tsct.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bmvil441pbey.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E03",
+                    "episode_number": 3,
+                    "nombre": "Sakura y el piano misterioso",
+                    "portada": "/hUErCcz8gYwRm2Idpw9q3bq1bze.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4f57soaabpox.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E04",
+                    "episode_number": 4,
+                    "nombre": "Sakura, Syoran y el hilo invisible",
+                    "portada": "/u8BdBH7Qm7JipAs3lc0P7ahBDIz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5o65wk0v2dy7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E05",
+                    "episode_number": 5,
+                    "nombre": "Sakura y el gran osito de peluche",
+                    "portada": "/oyUE3vljmt6t93G3zLBNTo3kzfa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-knhml74q7pb9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E06",
+                    "episode_number": 6,
+                    "nombre": "Sakura y el aviso de las ovejas",
+                    "portada": "/lL1gZMiDy3mMMKJ0C5OiXpKPjJY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b3zmr51jh9cg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E07",
+                    "episode_number": 7,
+                    "nombre": "Sakura y la bicicleta asustada",
+                    "portada": "/jl4dl45ZOpYigOdug52b0gSUc2K.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5gb0h2ib5kks.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E08",
+                    "episode_number": 8,
+                    "nombre": "Sakura y el calendario de los recuerdos",
+                    "portada": "/yXhAEwCfuhPo72CyFlS10OjZDIy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-djlj8wru04x3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E09",
+                    "episode_number": 9,
+                    "nombre": "Sakura en el país de las maravillas",
+                    "portada": "/f9cas7L41MfvOwwNPobIkZ2lUEv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-twkr1hfjrun8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E10",
+                    "episode_number": 10,
+                    "nombre": "Sakura, Kero y la merienda",
+                    "portada": "/dZbYiU9uYtcA1s4jnAJEuFX8o5b.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-snj4erd1mni2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E11",
+                    "episode_number": 11,
+                    "nombre": "Sakura, Syaoran y el ascensor",
+                    "portada": "/j22sIxMUi3xMFYdJnKly4H98xGP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gs72mz3ze9pj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E12",
+                    "episode_number": 12,
+                    "nombre": "Sakura y el doble problema",
+                    "portada": "/iLyqYGf0DUDysgHjMTCAm74ROx3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bdgp5jcj0qkp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E13",
+                    "episode_number": 13,
+                    "nombre": "Sakura, Tomoyo y la trampa de la pelota",
+                    "portada": "/dTLeHPsh6BXqmS20ed2lRbZjA35.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2dzpghy8oe65.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E14",
+                    "episode_number": 14,
+                    "nombre": "Sakura y una querida amiga",
+                    "portada": "/qnZKCC6tJPxkjjHLKV7thngIx5M.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8uhgekuqnbw1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E15",
+                    "episode_number": 15,
+                    "nombre": "Sakura, la carta y los regalos",
+                    "portada": "/hgW6QwJhl3z5tVH9usaGXOwFCME.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-epsgpdkxcizw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E16",
+                    "episode_number": 16,
+                    "nombre": "Sakura y la extraña predicción",
+                    "portada": "/kDrUftwZCvTs5e54bybSraW7zWp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6r6bi5f3a5ww.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E17",
+                    "episode_number": 17,
+                    "nombre": "Sakura, la piscina y la ola gigante",
+                    "portada": "/6c3ZnZuXcXQEZYQGcLauMqrY7VL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-di19f89kephm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E18",
+                    "episode_number": 18,
+                    "nombre": "Sakura y la clase de esquí",
+                    "portada": "/2jWEst6QJQXk52zlCLO0mXsEbWi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8brcfm1hbf00.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E19",
+                    "episode_number": 19,
+                    "nombre": "Sakura, Yukito y el poder de la desaparición",
+                    "portada": "/sRa3EHVBHLQmSBWNCqhRjYQoqde.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4668bwp9b17v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E20",
+                    "episode_number": 20,
+                    "nombre": "La persona que mas le gusta a Sakura",
+                    "portada": "/nUptrzdYsbWRmnHxBR2SJFyeHx3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qb7k4fqevrxs.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E21",
+                    "episode_number": 21,
+                    "nombre": "Sakura, Syaoran y el templo de Tsukimine",
+                    "portada": "/qys0I9725FrVVtKkL7dr7d65nkp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yi6711p6ibxk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E22",
+                    "episode_number": 22,
+                    "nombre": "Sakura, el pasado y el amo Clow",
+                    "portada": "/wAan4bdvtv9zRRpQMSGii2qe2Ao.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oiassfqjm34h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E23",
+                    "episode_number": 23,
+                    "nombre": "Sakura se encuentra con el amo Clow",
+                    "portada": "/nBGpHHREvmA86sSkSAXsUvDvzJ8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-aaxiqrdgjb3v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S03E24",
+                    "episode_number": 24,
+                    "nombre": "Sakura y sus verdaderos sentimientos",
+                    "portada": "/rjcLEa6dwpCQFF36BJfdIktlAp0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-43zt768rb7i0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Las Cartas Sakura"
+        },
+        {
+            "temporada": "Temporada 4",
+            "season_number": 4,
+            "poster_path": "/i6D5hJyStFvpPmWa4WxMuLaKtyr.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S04E01",
+                    "episode_number": 1,
+                    "nombre": "Sakura y las cartas transparentes",
+                    "portada": "/qt2JwzcIguV0HA1eCsFACEnrOhp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x3xelsf0yb5x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E02",
+                    "episode_number": 2,
+                    "nombre": "Sakura y la habitación sin Salida",
+                    "portada": "/yXlABBSpHLDwCP58gZgvlFN3jjy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-6gi55atjiovp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E03",
+                    "episode_number": 3,
+                    "nombre": "Sakura y el aviso de fuertes lluvias",
+                    "portada": "/wOdDNPs7XJTDDqQdlcXdJUFbnCf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-i3w3apqy24a1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E04",
+                    "episode_number": 4,
+                    "nombre": "Sakura y la encantadora alumna nueva",
+                    "portada": "/7LMWaD6D1G8XsxeRyc8Zq7mdiEz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9efh6rbfeqqg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E05",
+                    "episode_number": 5,
+                    "nombre": "Sakura y un pícnic atrayente",
+                    "portada": "/l44u9Jz88JpwvkAPE7cczUos3tZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oo010oa9cstn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E06",
+                    "episode_number": 6,
+                    "nombre": "Sakura, el conejo y la canción de la luna",
+                    "portada": "/yNRo53InMFjOfEikt5Y4EQSUj9M.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vyhv78e86siu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E07",
+                    "episode_number": 7,
+                    "nombre": "Sakura y el pillapilla en el jardín",
+                    "portada": "/np1oR6oTVkrNCYxpbhqlq5hmOol.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-edrqlvy48evv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E08",
+                    "episode_number": 8,
+                    "nombre": "Sakura, el reloj y el escondite",
+                    "portada": "/iTVVz2z7lScVnsph0ps2rGup1ED.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9n002kwfhexc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E09",
+                    "episode_number": 9,
+                    "nombre": "Sakura y un acuario emocionante",
+                    "portada": "/jFYSIJjcX1HtrZXiGN4jiUwEv6Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jeczgibq5zrx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E10",
+                    "episode_number": 10,
+                    "nombre": "Sakura y el laberinto del sueño",
+                    "portada": "/jVz4Jq37kncLqTyiswtEhuAxZp0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nu74sczxehc3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E11",
+                    "episode_number": 11,
+                    "nombre": "Sakura y el Pingüino del revés",
+                    "portada": "/F9vMfGlWkOEhDCm6NjQiHy9BUT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nem8xv6bvmaz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E12",
+                    "episode_number": 12,
+                    "nombre": "Sakura y el torneo helado",
+                    "portada": "/u0nihYSGY56uQJhbjFtvmTy06IX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-weilpiwu89tz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E13",
+                    "episode_number": 13,
+                    "nombre": "Sakura y la vuelta de Meiling",
+                    "portada": "/ydW6MVeNO4NGnS2woHjgMTW4kSA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ted3242dz6sb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E14",
+                    "episode_number": 14,
+                    "nombre": "Sakura, el templo y el zoo",
+                    "portada": "/m9EY8KcSrurBAjSStVXbNCv8D5s.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p1eujdjqncos.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E15",
+                    "episode_number": 15,
+                    "nombre": "Sakura y la obra de los recuerdos",
+                    "portada": "/mnNIJk87cGMht17oSdowlGFfAsH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9j9u8y4qu33j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E16",
+                    "episode_number": 16,
+                    "nombre": "Sakura y la amiga de Meiling",
+                    "portada": "/krmH71G1a7Hqw9XGlYXLJHhPZD4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-59jqbspnnk49.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E17",
+                    "episode_number": 17,
+                    "nombre": "Sakura y unos dulces poco dulces",
+                    "portada": "/v6t4vALGe5mQDXTxY5aUOppyc54.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-o0u45nqw0pl8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E18",
+                    "episode_number": 18,
+                    "nombre": "Sakura y los pájaros de llamas y de agua",
+                    "portada": "/vG5s4VCCUo85TQEs2RSiI7T7qAL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3101gbfb96sy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E19",
+                    "episode_number": 19,
+                    "nombre": "Sakura y la nana de Akiho",
+                    "portada": "/71TZHgPWERiCfpj1kXJ1kfLhAwX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2tav2nnd8g5c.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E20",
+                    "episode_number": 20,
+                    "nombre": "Sakura, el arcoíris y el abuelo",
+                    "portada": "/kEnTfTQhI6mGLGiyRscGdJ2eASL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jb0f4b1yf0rd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E21",
+                    "episode_number": 21,
+                    "nombre": "Sakura, el espejo y la llave de los recuerdos",
+                    "portada": "/3Zaj8Mehqem07KS889hnEm2si7N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kaes5j97jlkv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S04E22",
+                    "episode_number": 22,
+                    "nombre": "Las Cartas Transparentes de Sakura",
+                    "portada": "/pZsUDtjSTmg6nbDDfb4CEwiXaNL.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-km2cqgb132lh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Las Cartas Transparentes"
+        }
+    ],
+    "added_date": "2026-12-18 22:24:14",
+    "created_at": "2026-12-18 22:24:14",
+    "updated_at": "2026-12-18 22:24:14",
+    "update_states": "No actualizado"
+}
