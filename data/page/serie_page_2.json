@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797694120459",
+        "tmdb_id": "42511",
+        "titulo": "La melancolía de Haruhi Suzumiya",
+        "imagen": "/kiajnnMEcVOZFe3P1b7KV0QTQa8.jpg",
+        "type": "anime",
+        "year": "2006",
+        "etiquetas": [
+            "Comedia",
+            "Animación",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 7.79999999999999982236431605997495353221893310546875,
+        "added_date": "2026-12-19 10:28:40",
+        "created_at": "2026-12-19 10:28:40",
+        "updated_at": "2026-12-19 10:28:44",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 14,
+        "status": "Ended"
+    },
+    {
         "id": "1797693921593",
         "tmdb_id": "34141",
         "titulo": "D.Gray-man",
