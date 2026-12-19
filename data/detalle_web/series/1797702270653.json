@@ -1,0 +1,459 @@
+{
+    "id": "1797702270653",
+    "tmdb_id": "42509",
+    "titulo": "Steins;Gate",
+    "original_name": "Steins;Gate",
+    "imagen": "/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
+    "backdrop_path": "/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
+    "type": "anime",
+    "year": "2011",
+    "etiquetas": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Misterio",
+        "Comedia"
+    ],
+    "temporadas_count": 1,
+    "episodios": 24,
+    "status": "Ended",
+    "rate": 8.5,
+    "sinopsis": "Okabe Rintarou, autoproclamado científico loco, descubre accidentalmente cómo viajar en el tiempo. Tras evitar un asesinato, se enfrenta a las consecuencias de cambiar el pasado junto a sus amigos en su laboratorio secreto.",
+    "cast": [
+        {
+            "name": "Mamoru Miyano",
+            "character": "Rintaro Okabe (voice)",
+            "profile_path": "/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+        },
+        {
+            "name": "今井麻美",
+            "character": "Kurisu Makise (voice)",
+            "profile_path": "/6Ff0ilLyKLQOMMdqqqiuK3U9VSb.jpg"
+        },
+        {
+            "name": "Kana Hanazawa",
+            "character": "Mayuri Shiina (voice)",
+            "profile_path": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+            "name": "Tomokazu Seki",
+            "character": "Itaru Hashida (voice)",
+            "profile_path": "/jGQC9KkfNMh2wBgizw81GLX2KN2.jpg"
+        },
+        {
+            "name": "Yukari Tamura",
+            "character": "Suzuha Amane (voice)",
+            "profile_path": "/AigHQPetpcKee62ekHsYFSpQeWE.jpg"
+        },
+        {
+            "name": "桃井はるこ",
+            "character": "Faris Nyan-Nyan (voice)",
+            "profile_path": "/cDjilVOYTQVhId9xmSLIrbk570W.jpg"
+        },
+        {
+            "name": "Yu Kobayashi",
+            "character": "Luka Urushibara (voice)",
+            "profile_path": "/p3OKrnliz2C8ub14Pn5pN3T8Q9B.jpg"
+        }
+    ],
+    "first_air_date": "2011-04-06",
+    "last_air_date": "2011-09-14",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/bWu6vWi3QPAvILVFKx8kG8ij3Kw.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Prólogo del principio y el fin",
+                    "portada": "/gPZXNWR7WuUgMZ9x6hwIZPRLbna.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xtgkv41j96d5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Paranoia del viaje temporal",
+                    "portada": "/mIRuPZNEoGt0oyE9bL4BqEcmquq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1qafzjt50cq5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Paranoia de los procesos paralelos",
+                    "portada": "/p78yoSbi7wXww1rEGYGbYSUm3wl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ox6mgqwbidjm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Encuentro de fluctaciones abstractas",
+                    "portada": "/jOvUzKQUbqdkNAtIAzQpL7GuUx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eson6howz6ob.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Encuentro de cargas eléctricas en conflicto",
+                    "portada": "/92SFTY8Z4jj7AykgKlF5v4EMBxj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-geifo9l62mr8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Divergencia del Efecto Mariposa",
+                    "portada": "/suWPFexRgjwhJTy1E7yTtTrXpyt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a7i66l8pe90k.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Divergencia de la singularidad",
+                    "portada": "/8AXyRwdJhDmfESjlLbJzBWtYvfO.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qqprsqua8bal.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Homeostasis de la teoría del caos",
+                    "portada": "/l6fhgZvTOEMosDnzo5a9TNc9xyj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hnui3v4sx8xa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Homeostasis de las ilusiones",
+                    "portada": "/nlVR9hXGFfpfk8YmK116Co400QQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9h8kq1g0xwss.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Homeostasis de complementos",
+                    "portada": "/vrNGd6OZnXnaadq5GRcmLraLPJX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5n3613frexw9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Dogma de la frontera del espacio-tiempo",
+                    "portada": "/22ocRiKS7UWHnB6lNOZM5e96Dxm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-cehwyzft50jy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Dogma de límites estáticos",
+                    "portada": "/6fZmIsYfKPOEthp8Yvb9n0eqcs5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-edgpeh8ao26s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Necrosis de la metafísica",
+                    "portada": "/1EWLUhWTAi4Vb8wQfEMZzgiK8Sd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zvgk2j3h2zs2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Necrosis de la física",
+                    "portada": "/lyHw1A0hJQqZEoxmJeDHZR6YOb9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zk0ndj5pz0wh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Necrosis del eslabón perdido",
+                    "portada": "/suTIlaYwdYs86bArm1uIbydqDXP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v0c8ze9pc48e.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "Necrosis irreversible",
+                    "portada": "/jdzioz7bLWM5RDdaiH51R2GiRYa.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g716x44c8n2n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "Pretensión de distorsión compleja",
+                    "portada": "/aw1cw6w5QipglLN1kCGyWaJAQuH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ffsjptpuctsm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Andrógino de autosemejanza",
+                    "portada": "/szXig1xFqHU7JUNUlewNa3Y8nuy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g1ygguxsilyc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Apoptosis de cadena infinita",
+                    "portada": "/6ueX65TiBKLcfHHEb0BnYz0NXLc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oyanwp5su5a2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "Apoptosis de extinción del odio",
+                    "portada": "/f5WwsY3RDq7Adrz3bjuNpnTv4gX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a7ovghv60upn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Fundición de la ley de causalidad",
+                    "portada": "/ivAupaMSHkqrJhdz2dCkylorAS9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-k36e3sml4xiy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "Fundición de la comprensión existencial",
+                    "portada": "/p447zo2INlfczdI3Va1HSW4sUDI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xdnxilu5sb5p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "Steins Gate, plano en la frontera",
+                    "portada": "/mwwX38MhYVzPRgk8kySqdHRGNzR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x9jedazmzorw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Prólogo del fin y el principio",
+                    "portada": "/kAYCsLJUUyKjbC456yrAT1U1DN9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ms1wz8o30r8c.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-19 12:44:30",
+    "created_at": "2026-12-19 12:44:30",
+    "updated_at": "2026-12-19 12:44:30",
+    "update_states": "No actualizado"
+}
