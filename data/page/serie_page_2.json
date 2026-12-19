@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797650787634",
+        "tmdb_id": "35753",
+        "titulo": "Zero no Tsukaima",
+        "imagen": "/2rSW3WCKq536pPi5EqXen9lyo5L.jpg",
+        "type": "anime",
+        "year": "2006",
+        "etiquetas": [
+            "Animación",
+            "Comedia",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 8.4000000000000003552713678800500929355621337890625,
+        "added_date": "2026-12-18 22:26:27",
+        "created_at": "2026-12-18 22:26:27",
+        "updated_at": "2026-12-18 22:26:32",
+        "update_states": "No actualizado",
+        "temporadas": 4,
+        "episodios": 49,
+        "status": "Ended"
+    },
+    {
         "id": "1797650654544",
         "tmdb_id": "35790",
         "titulo": "Sakura, cazadora de cartas",
