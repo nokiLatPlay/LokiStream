@@ -1,0 +1,345 @@
+{
+    "id": "1797702829333",
+    "tmdb_id": "94605",
+    "titulo": "Arcane",
+    "original_name": "Arcane",
+    "imagen": "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+    "backdrop_path": "/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
+    "type": "serie",
+    "year": "2021",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 2,
+    "episodios": 18,
+    "status": "Ended",
+    "rate": 8.699999999999999289457264239899814128875732421875,
+    "sinopsis": "Con las dispares ciudades de Piltover y Zaun como telón de fondo, dos hermanas luchan en bandos opuestos de una guerra entre tecnologías mágicas y creencias enfrentadas.",
+    "cast": [
+        {
+            "name": "Hailee Steinfeld",
+            "character": "Vi (voice)",
+            "profile_path": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+        },
+        {
+            "name": "Ella Purnell",
+            "character": "Jinx (voice)",
+            "profile_path": "/5PscK9HNXGFQMIxkpbR8ObB7vuR.jpg"
+        }
+    ],
+    "first_air_date": "2021-11-06",
+    "last_air_date": "2024-11-23",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/zqlCRdcDhRxOq2kHFtjCaeyUWRF.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Bienvenidos al terreno de juego",
+                    "portada": "/g7dMkFJvJECDYoL0TRzGQCfF3xD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ge4sun7vzsqt.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Algunos misterios es mejor no resolverlos",
+                    "portada": "/1uubdoW7nPtpYS6T59COLEKDB7A.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jm4oo35rsoxm.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "La violencia mínima necesaria para el cambio",
+                    "portada": "/zCc7AEH53aH8r61F5f9DkIQGeZC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w2x3kdfia68i.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "¡Feliz Día del Progreso!",
+                    "portada": "/b0EGdWDOFxbhaGwlJ11vO2h0az6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ogmr3skzfc17.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Todos quieren ser mis enemigos",
+                    "portada": "/72Ti7nTKEAPgx4VSggb1ksl31rm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xfxr780bgzne.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "Cuando estas paredes se derrumben",
+                    "portada": "/sPpQYLgoSZ8UXai20CSEABG9rFz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4pasojg99m19.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "El pequeño salvador",
+                    "portada": "/ieYvkXKqOuIYcBps7COg8w6rJyN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3d7s2jo111ok.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Aceite y agua",
+                    "portada": "/vYIBscxveNMkxFNTcPZ6YoF6fdU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zmzk5sluk9o0.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "El monstruo que creaste",
+                    "portada": "/3mSWRynTvvE2IYJ6sI47m8V77Jq.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lknm1l5q7dlr.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/uvCGYAyKyUDxgTkWCsXjFyS6eoW.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "El peso de la corona",
+                    "portada": "/AKzTyLJkQEuftVNIuh0gcJCbDl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xqbayk2inp89.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Ver como todo arde",
+                    "portada": "/z2MSNefctJYAYGdPJQUcxRcZWTh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-18ex5ca4wbwo.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Por fin te aprendes mi nombre",
+                    "portada": "/yviHRrcS5YcojBvWMLBLv5ZSUG6.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j2o6mipu3jc1.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Pintad la ciudad de azul",
+                    "portada": "/66ZXA49SlSLv6OBUsXhUjeDVyca.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nzthdjrwpdai.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Ampollas y rocas",
+                    "portada": "/3mhMhwHlZQQiB2otufCLZteRPMZ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a0vai5zt7wqy.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "El mensaje escondido dentro del patrón",
+                    "portada": "/A6A6HWu0TjMRcNW31glNuZvVfxp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z09hhbvhkayd.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Finjamos que es la primera vez",
+                    "portada": "/sgKSyfB7uor4hSzSsWMEUnMC5SA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ut07454d3axa.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Matar es un ciclo",
+                    "portada": "/4g9pdfXMBRufXDmRUjB336cOwyQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zo4mp1wwfxa2.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "La suciedad bajo tus uñas",
+                    "portada": "/7wYoQZAdbB6e3CFDDYvxQY1sM7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2ptirxqi60mh.html",
+                            "type": "streaming",
+                            "language": "Latino",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        }
+    ],
+    "added_date": "2026-12-19 12:53:49",
+    "created_at": "2026-12-19 12:53:49",
+    "updated_at": "2026-12-19 12:53:49",
+    "update_states": "No actualizado"
+}
