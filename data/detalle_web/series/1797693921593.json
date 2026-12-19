@@ -1,0 +1,1756 @@
+{
+    "id": "1797693921593",
+    "tmdb_id": "34141",
+    "titulo": "D.Gray-man",
+    "original_name": "D.Gray-man",
+    "imagen": "/sCud9dr6nxsY1Oza5SCCb83qNwY.jpg",
+    "backdrop_path": "/p0dpg6vwRbGIoWB7hS7AqcqAkYi.jpg",
+    "type": "anime",
+    "year": "2006",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Misterio",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 2,
+    "episodios": 103,
+    "status": "Ended",
+    "rate": 8,
+    "sinopsis": "La historia gira alrededor de Allen Walker, un exorcista, al final imaginario del siglo XIX en Europa. Allen es un miembro de la orden religiosa oscura, formado por exorcistas, conectados con el Vaticano. La misión de la Orden es detener al Conde del Milenio, espíritu necrófago maligno que se propone limpiar el mundo destruyendo a todos los seres humanos con sus armas llamadas \"Akuma\"",
+    "cast": [
+        {
+            "name": "Toshiyuki Morikawa",
+            "character": "Tyki Mikk (voice)",
+            "profile_path": "/hrzGBe4nokgkBNFekNo5hlXB2Bv.jpg"
+        },
+        {
+            "name": "Katsuyuki Konishi",
+            "character": "Komui Lee (voice)",
+            "profile_path": "/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+        },
+        {
+            "name": "Sanae Kobayashi",
+            "character": "Allen Walker (voice)",
+            "profile_path": "/yMNnNg1ouQtSaieUYk9KNizuLSV.jpg"
+        },
+        {
+            "name": "Kenichi Suzumura",
+            "character": "Lavi (voice)",
+            "profile_path": "/vFqjmIjxfgBkh3ZmUin7QETV0sy.jpg"
+        },
+        {
+            "name": "Takeshi Aono",
+            "character": "Bookman (voice)",
+            "profile_path": "/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
+        },
+        {
+            "name": "Junpei Takiguchi",
+            "character": "Millennium Earl (voice)",
+            "profile_path": "/gLZJ19DqhC8UYaMHRewAFkg5p8j.jpg"
+        },
+        {
+            "name": "Kenta Miyake",
+            "character": "Skin Boric (voice)",
+            "profile_path": "/7YL8vM2KYzPMeQqTpHWmNj6s1AP.jpg"
+        },
+        {
+            "name": "Megumi Toyoguchi",
+            "character": "Miranda Lotto (voice)",
+            "profile_path": "/qrnzkvoaODEplqhtkcyDgUa3Qtp.jpg"
+        },
+        {
+            "name": "Takahiro Sakurai",
+            "character": "Yu Kanda (voice)",
+            "profile_path": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+        },
+        {
+            "name": "Mitsuo Iwata",
+            "character": "Aleister Crowley III (voice)",
+            "profile_path": "/xCAsuzc5OBQZWhG5WSZIyhBZ7xj.jpg"
+        },
+        {
+            "name": "Shizuka Itoh",
+            "character": "Lenalee Lee (voice)",
+            "profile_path": "/n47YvFPlJzl8HnsoDBtM8SUqG8q.jpg"
+        },
+        {
+            "name": "Mamoru Miyano",
+            "character": "Chaozii Han (voice)",
+            "profile_path": "/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+        }
+    ],
+    "first_air_date": "2006-10-03",
+    "last_air_date": "2008-09-30",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/stYwlyM8NVmfqFrWjq8eue1pAq.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "El joven cazador de Akuma",
+                    "portada": "/wiGk9hdZzHlEtexKtTxyvzy2494.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0a5v5jr8xan5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "La Congregación de las sombras",
+                    "portada": "/j78F2CezlwcpswvQbBrnQz0vWg0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0lzxzpkvga31.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "El fantasma de Matera",
+                    "portada": "/x3tzcFfdokGn5d6iM9S0MceaFm5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pkt3uixdgvxc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "El anciano y el aria de la noche solitaria",
+                    "portada": "/qwiDU3MI0JUGDB1WvipfiRrXzB1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jl51ggj3vojn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Cántame una canción de cuna",
+                    "portada": "/uNviXSJmBa3KwSsC4rvdvwuUeuw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ygblvzyhmdmm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "La cita con el infortunio",
+                    "portada": "/vuKzv7U0CWRlcF6DTN4CB0nreAp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hhqmwy92uqpa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "El cementerio de los recuerdos",
+                    "portada": "/6JLw1qlfQshEOn6SA7bWPgMXpSH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-q5vrgcvmmety.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "La destrucción de la sede de la Congregación",
+                    "portada": "/ydB9HZW8jTvLWgcLOJFzGUnDuMW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-60jfjg2n257v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "La ciudad sumida en un bucle",
+                    "portada": "/6Q2UabQjM9HUVsvUtvyDQ5J8pwz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9u4l42nd8ynz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "La inocencia de una mujer desgraciada",
+                    "portada": "/h0wqZTkxnZenAlT1cUWVwFkfxcD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-196qrwelcr8t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Los sentimientos de Miranda Lotto",
+                    "portada": "/piswdN2fwiAJLWzKfFfOjkNoyS8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-34txozawkcjj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Cae nieve sobre la ciudad",
+                    "portada": "/7OxLEeU1oAxK3r7JRLwAYLrUbaj.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ehqih2qjli0x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "El uniforme",
+                    "portada": "/wODtEYcWNQElFCnew06htBpJFgf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gwqrn8aoslyn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Las hojas de la resurrección",
+                    "portada": "/abgPUB1cLMiVmGIxI5OpfzGLXAB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jh4mcvp37f9h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "Más allá de la ventisca",
+                    "portada": "/mgW27cEiYtOYcffdKIao2lthcEk.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xm6ivx17ypqj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "El espadachín milenario",
+                    "portada": "/wdrda7l7MRTijj4bdjT95RKZnNW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ch15rgcpzsjd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "El orgullo de los espadachines",
+                    "portada": "/wxPMZTIcpNIzhEputonC7l0L3JU.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sfcj8rh49o9q.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "El amor de Lenalee",
+                    "portada": "/wJvaDA02vItNOUMm4qMTuqEDcYm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yvneinhxhnuy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "El vampiro del viejo castillo",
+                    "portada": "/i1tRodmIzcvgS4lmDLHNlOcMJgr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hb6s7a56ejox.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "¡Adelante, exorcistas!",
+                    "portada": "/Agej3Sg4aU2UxkdSWUvy1gu8hqQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-z39ze82x0lsp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "¡Krory al ataque!",
+                    "portada": "/cWOU8XUkrrrkyfOmJxMYa9vpLwX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gwsfb2hhnqwu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "La verdad sobre Eliade",
+                    "portada": "/mbdWJsEH9ILirZJdEB5hoQrBqfn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x0je5wyh4typ.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "El vampiro al que amé",
+                    "portada": "/jcwdli3H75Df7gSrt5llHeoPput.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qy9yshdoncu8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "La partida de Krory",
+                    "portada": "/dvtHHYYHLVO4qOrIucR5raEyoIB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-icyialw5t2xa.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Las cadenas del general",
+                    "portada": "/boQ3By72Z10vOiZOpw6PpYxuixH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-u8mmjhwsq4w8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "El principio del fin",
+                    "portada": "/fH4jFKENAVpyrCBLEBOqbLWWuA8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eyrt10qwl3a9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "El General Cross, mi maestro",
+                    "portada": "/gCAGhMTQfQm8wljZ4B6r0vjRvRF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-bblruvhp2byu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "Exorcista Krory",
+                    "portada": "/m93uGNuKI13gAWMBATVH7wZl96G.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-srxcnqon8a9p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "El vendedor de almas (Parte 1)",
+                    "portada": "/fozQJkXT90LYWuFaVRaDRYcxnSv.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ljlwjybgtfv6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "El vendedor de almas (Parte 2)",
+                    "portada": "/yXS46N1lw5m8U5Xm1vyqsuL9C8S.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g6iynumk1cpj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "Miranda perdida",
+                    "portada": "/1hAjmCbsFt5CDeXzjh0uphFDmi5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-05ey1hjkwsdl.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "El misterioso barco fantasma",
+                    "portada": "/yWG3sbndsZIwVxwNtadV7Pxb7Ul.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vl8hzes8u1d2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "El pueblo donde vive la bruja (Parte 1)",
+                    "portada": "/kScdgUfgkdVfHPOzhKODxPijVY.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nur6emwiwf17.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "El pueblo donde vive la bruja (Parte 2)",
+                    "portada": "/xaZV4g5FtJYW9C2RWEdycQ9a9Uu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ighqvrznk8zf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "El exorcista que posee el viento",
+                    "portada": "/utH8vDMB4DAszuuoEixkvtxg8T5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-97124gxud1bf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E36",
+                    "episode_number": 36,
+                    "nombre": "La cortina oscura",
+                    "portada": "/hNdm9VfqCXuvj4KXqzqAdigsYNW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kthm4gqr5mn9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E37",
+                    "episode_number": 37,
+                    "nombre": "La campana de la caridad",
+                    "portada": "/jwal5fioMlk7v9d0jYAOMhzV8Yy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-26keykftqu76.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E38",
+                    "episode_number": 38,
+                    "nombre": "Froi Tiedoll",
+                    "portada": "/slRl4VEXcRmcQfVuCnhI1S3bL4P.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e74st4ia7zdr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E39",
+                    "episode_number": 39,
+                    "nombre": "Ataúdes en silencio",
+                    "portada": "/6dskE3h4bxP7M9mNJZXk3pdKfeR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nzkm9ptaa8bq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E40",
+                    "episode_number": 40,
+                    "nombre": "Las rosas del eterno reposo",
+                    "portada": "/k09gOn8xwBt3nUNtvPZPvQpjEwG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jnlpqg5tkz9v.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E41",
+                    "episode_number": 41,
+                    "nombre": "Un nuevo asesino",
+                    "portada": "/tY1h8TkZE6CKMaqNXI5Nw7jX4bR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2wam9fsigjjf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E42",
+                    "episode_number": 42,
+                    "nombre": "Las trampas del gato negro",
+                    "portada": "/9FoLsXMwrc17nBbnfSmShaUZ4Iu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nheu542u7x85.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E43",
+                    "episode_number": 43,
+                    "nombre": "La estatua ambulante",
+                    "portada": "/cxeJe88QIBik8K1aq472IiVnN3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-kkz7ug11ho93.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E44",
+                    "episode_number": 44,
+                    "nombre": "La sirvienta con el abanico de acero",
+                    "portada": "/w4G4RXFZdfrpi8dsyeWqXCzwj8Z.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-15h2n26vkljg.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E45",
+                    "episode_number": 45,
+                    "nombre": "Una bizarra mansión",
+                    "portada": "/bzNZ2FqUfXZNHNvgfi4wWFNLG7m.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-69q8r416h4kv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E46",
+                    "episode_number": 46,
+                    "nombre": "El fantasma de las nieves",
+                    "portada": "/prympdyFSWRoEMswAHMCGXI7jt2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3kjf87reowhw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E47",
+                    "episode_number": 47,
+                    "nombre": "La chica de cristal",
+                    "portada": "/5ChRsjKrZMdGNMY5W18NO80kQSE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9d4jjdlgnhfc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E48",
+                    "episode_number": 48,
+                    "nombre": "Una huésped inestable",
+                    "portada": "/knkZwjeJD9KpxFP20VFNKiUU0Et.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4kggb3k1vs2y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E49",
+                    "episode_number": 49,
+                    "nombre": "La campana de la señorita Lulu Bell",
+                    "portada": "/41bBzvOvuPqjzgruRBHaDlfErq7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-npkukvweri18.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E50",
+                    "episode_number": 50,
+                    "nombre": "Serios sentimientos",
+                    "portada": "/aFVAy9GbLWn6aUhv6mY2HToJG85.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-78aqu8ou0xmz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E51",
+                    "episode_number": 51,
+                    "nombre": "Partamos al este",
+                    "portada": "/sT6UfbVYrPRoC5wiWwG1UjJaKjp.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-enk4s34gzlwf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/CqdyV9gtuHvMH7I7OdbpTaqWSr.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Invasión",
+                    "portada": "/avqBvWjfXnhFDCsz4GeNhq5oTXK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5eq70xr7ybol.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Caído",
+                    "portada": "/poj0PfRmq80Oetaf5w6TPRDxG7D.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-icbg2gr1l30o.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Comienza el final de la noche",
+                    "portada": "/8ferAgnFGEoxoMnMhdoris9Av3p.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-07refvyqnmgb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Aullido",
+                    "portada": "/yQ97Ktk2rJblifwrBPqJqbnvyxJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j7ca0bmxd2vm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Suprimir",
+                    "portada": "/pp3m7IgVLgt9qPK1aiuGa18JJ4W.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ghqmd1n8yovc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Perdida y reencuentro",
+                    "portada": "/2ieooZcDptOVG2gBdnuez8PJlzG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1q6xcvm313l2.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Cuartel general asiático",
+                    "portada": "/vhVm72lHFRGsiHp8d256ZySFmHi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sge12ppi2tb8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "El camino de mi promesa",
+                    "portada": "/uAj6PQwHFopfEgC61N58xIqX3hg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b7anq2zjpbvq.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Título",
+                    "portada": "/kmv26WFSCCU0BIXmkma6PWJ9Zz4.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xv1c5tq22ysy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Hundimiento en la oscuridad",
+                    "portada": "/7mZ21SRqtgMhmmpKUNIR3ficPgE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-whxcpuksc2vt.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "El santo que cayó en la oscuridad",
+                    "portada": "/3PGNnReyT02U3KXpQHa7Iu152d1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ibstkwj1dm68.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "La chica del barco que no regresó",
+                    "portada": "/m68vKiHWOy88px34mqdDWDkE1KG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-g2jdb56bmso3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Mensaje",
+                    "portada": "/xuPD6GFc10cJCF85eH9FoFQ7wHK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qmx1f6knyes4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E14",
+                    "episode_number": 14,
+                    "nombre": "Desembarco",
+                    "portada": "/cwpOFbTWgIHctAEfifIgCUGLQbQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rrrifenkc7am.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E15",
+                    "episode_number": 15,
+                    "nombre": "Perturbación e impaciencia",
+                    "portada": "/nKfoape8phyLqWBxN6Xm4z5bD4a.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-98x8odiovx64.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E16",
+                    "episode_number": 16,
+                    "nombre": "A Edo",
+                    "portada": "/rq8FATLubjbIcn3omrPBadI6ZZA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-tdevh3b4f7r6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E17",
+                    "episode_number": 17,
+                    "nombre": "Silencio",
+                    "portada": "/n9zPK5rWYA4Sio5muE6oKNQd2fD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-emevel3sdl9q.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E18",
+                    "episode_number": 18,
+                    "nombre": "Invasión",
+                    "portada": "/bLhLSCqCSsjVn2xjEBiQpP9AND8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4xxdgsv2ztqk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E19",
+                    "episode_number": 19,
+                    "nombre": "El payaso de Dios",
+                    "portada": "/ehTG58Gjowlvm4QOGCdMFt8zuwn.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-okdozq25xnax.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E20",
+                    "episode_number": 20,
+                    "nombre": "El nombre indicado",
+                    "portada": "/fykEFJ4dOmkd6lYkFBjRkEuHHp9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gzfrcskxhx9b.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E21",
+                    "episode_number": 21,
+                    "nombre": "Batalla decisiva",
+                    "portada": "/uf7911mFthrA7BRRps7NwmuRy85.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pyw2gg02aier.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E22",
+                    "episode_number": 22,
+                    "nombre": "La entrada de Kanda",
+                    "portada": "/eRWqJMVRXsirT5WA32fhepANThr.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-m8uh7vrzg27r.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E23",
+                    "episode_number": 23,
+                    "nombre": "La aniquilación de Edo",
+                    "portada": "/uwYPEJeXNXEpC3N50v6enNzIuGe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8jchu6j6xj5h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E24",
+                    "episode_number": 24,
+                    "nombre": "Payaso y Augusto",
+                    "portada": "/jv5I25qjZVNlBQKhsE415BDu7nP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-el42grhly6dp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E25",
+                    "episode_number": 25,
+                    "nombre": "La llave y la puerta de los Noé",
+                    "portada": "/qXrquWBlxN9XFd7AJLKhdJg94VF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-l85q7ony50if.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E26",
+                    "episode_number": 26,
+                    "nombre": "La habitación de Skin Bolic",
+                    "portada": "/wZDdrebT0XtrTAfqkLV8x3iC8QT.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vcwl5zvmf9vh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E27",
+                    "episode_number": 27,
+                    "nombre": "Tres ilusiones tabú",
+                    "portada": "/rlQQtBHRmF4pQXwiTgW6IF6Degc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fscmblza9zv7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E28",
+                    "episode_number": 28,
+                    "nombre": "Memoria de Noé",
+                    "portada": "/735qwDdDHgoJFkWS0cwaH31vCQI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-865274l6j02n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E29",
+                    "episode_number": 29,
+                    "nombre": "La trampa de los gemelos",
+                    "portada": "/fw7EIE3UjH05QyjOkYRQqPIcr7s.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-guxh0st42sur.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E30",
+                    "episode_number": 30,
+                    "nombre": "Crisis de deudas",
+                    "portada": "/uVmZRO48LXQADlnFjZ4UvcmEh1e.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-f031p359nw2k.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E31",
+                    "episode_number": 31,
+                    "nombre": "Mal juego",
+                    "portada": "/pmlAbIu8qjKhts1yKRlbuGp7O9D.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7jrkqu9lr8zx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E32",
+                    "episode_number": 32,
+                    "nombre": "Jasdevi entra",
+                    "portada": "/iala2gS0SDh0ipHXrxmXBpw6F5E.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2mam6q2vrgqj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E33",
+                    "episode_number": 33,
+                    "nombre": "Krory sangriento",
+                    "portada": "/z5wW5xaxOI3XwzdLD44QeJK7B5h.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wk2b1cm9th0p.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E34",
+                    "episode_number": 34,
+                    "nombre": "Rapsodia oscura",
+                    "portada": "/3CD3WCASq5Q0P0ixD4q2ocByF8k.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yk2sno8i3k4a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E35",
+                    "episode_number": 35,
+                    "nombre": "Una persona débil",
+                    "portada": "/HYxj2oXfAfYp0C5KntmGkdJkOG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-28g408hzyysr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E36",
+                    "episode_number": 36,
+                    "nombre": "Punto crítico",
+                    "portada": "/6eKcTZMa0mfyOCEbI2NSkuRiEnX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eh7ay2wx6rmx.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E37",
+                    "episode_number": 37,
+                    "nombre": "Lavi",
+                    "portada": "/ogH7Kke2eBDNBUF7M0uqLTpSUVX.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-orh7jm5nazza.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E38",
+                    "episode_number": 38,
+                    "nombre": "La voz en la oscuridad",
+                    "portada": "/eFlt5uHGRvAgNGPl8lafFCsjLDR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-n6on1dwn33zb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E39",
+                    "episode_number": 39,
+                    "nombre": "Carnaval negro",
+                    "portada": "/7upHDxrVppZGYXPgSCFIRbrrJpV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2bwezatonp2n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E40",
+                    "episode_number": 40,
+                    "nombre": "Sentencia",
+                    "portada": "/56AIYEAiTl0qdxyWFkG5OKb6SVK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-amfag5xgm27y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E41",
+                    "episode_number": 41,
+                    "nombre": "La sombra del músico",
+                    "portada": "/bDumbWsdcbRSfaJbl99JzVEDeX2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-goce1l9zxe4j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E42",
+                    "episode_number": 42,
+                    "nombre": "Melodía",
+                    "portada": "/ngb0fITcQ5Hpgoj4WnANJaqwU7U.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-42bsazy6q19a.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E43",
+                    "episode_number": 43,
+                    "nombre": "Regreso a casa",
+                    "portada": "/dHatFGguon5L3AGDOhaZAdfXPzi.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qn9okhs71eat.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E44",
+                    "episode_number": 44,
+                    "nombre": "La oveja y el perro",
+                    "portada": "/yEYuYTAlaLTCpa2fw3XYWppKGny.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ykl4cd6xjdpu.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E45",
+                    "episode_number": 45,
+                    "nombre": "Aún las manos del tiempo avanzan",
+                    "portada": "/vp2EcLlcJsvF2xGZm9MLvt7pfyI.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-r8x6s109k0ke.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E46",
+                    "episode_number": 46,
+                    "nombre": "El cuartel general bajo ataque",
+                    "portada": "/3Vc0i6wJpk6q7TukD6RnoufOIYe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-pqjbmk7tn8ho.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E47",
+                    "episode_number": 47,
+                    "nombre": "La Fuerza de los generales",
+                    "portada": "/6y4qorJuOqpIE94lBDITNnf0v0v.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-a7wv09h6a4cz.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E48",
+                    "episode_number": 48,
+                    "nombre": "La Noé de la lujuria",
+                    "portada": "/33UQ9MjE9JU9NKLjypznmv30Pgo.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-505psdppuxef.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E49",
+                    "episode_number": 49,
+                    "nombre": "Nivel 4",
+                    "portada": "/9w9U4rj7bYrG8sgoT6nfS2G4jZ0.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qvjxws2e5f3d.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E50",
+                    "episode_number": 50,
+                    "nombre": "Para Dios, a quien tanto odio",
+                    "portada": "/am9t2UmEszXch3cleMeZu7TTYvy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x5hv8xa2h62w.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E51",
+                    "episode_number": 51,
+                    "nombre": "La palabra prometida",
+                    "portada": "/zpw5nTU76HUOaTSHbYWgOFdOhoe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yc6gwitw6oy0.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E52",
+                    "episode_number": 52,
+                    "nombre": "Resonante a través de la persistente mañana",
+                    "portada": "/oM6lYwRE5ZQLUhoQ3TPqOY1pEYH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-jlel8u7k8tep.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        }
+    ],
+    "added_date": "2026-12-19 10:25:21",
+    "created_at": "2026-12-19 10:25:21",
+    "updated_at": "2026-12-19 10:25:21",
+    "update_states": "No actualizado"
+}
