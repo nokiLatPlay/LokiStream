@@ -1,0 +1,483 @@
+{
+    "id": "1797650049906",
+    "tmdb_id": "36983",
+    "titulo": "Rosario + Vampire",
+    "original_name": "ロザリオとバンパイア",
+    "imagen": "/yVoA47fQASCW18vToWeNPFAVAch.jpg",
+    "backdrop_path": "/t7CqJNLEsBs8OlV4RyweaLg6B1Y.jpg",
+    "type": "anime",
+    "year": "2008",
+    "etiquetas": [
+        "Animación",
+        "Comedia",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 2,
+    "episodios": 26,
+    "status": "Ended",
+    "rate": 7.79999999999999982236431605997495353221893310546875,
+    "sinopsis": "Aono Tsukune es un estudiante de 15 años, el cual se ve forzado a ingresar a un misterioso internado, la Academia Privada Youkai. Dentro de la academia, Tsukune conoce a una hermosa chica con un rosario en el cuello llamada Akashiya Moka, quien resulta ser un vampiro. Tsukune descubre después que la Academia Privada Youkai es un instituto para enseñar clandestinamente a los monstruos a vivir en el mundo humano pacíficamente. Ahora deberá enfrentar los peligros de la Academia Youkai con la ayuda de Moka y sus amigos del club de periodismo, que poco a poco irá conociendo: Kurumu Kurono, Yukari Sendou, Ruby Toujou, Mizore Shirayuki, Ginei Morioka y Kokoa Shuzen. La historia recalca los sentimientos de amor, amistad y protección mutua que ocurren entre los personajes.",
+    "cast": [
+        {
+            "name": "Daisuke Kishio",
+            "character": "Tsukune Aono (voice)",
+            "profile_path": "/cH2JIa3Uc2k95yIuB462GwocPuT.jpg"
+        },
+        {
+            "name": "Nana Mizuki",
+            "character": "Moka Akashiya (voice)",
+            "profile_path": "/rQBo7HyjTIqeB7hIofb7uJFhiVs.jpg"
+        },
+        {
+            "name": "Misato Fukuen",
+            "character": "Kurumu Kurono (voice)",
+            "profile_path": "/wM5ei7qFIvm07dEBDv6HVRU5bDF.jpg"
+        },
+        {
+            "name": "こやまきみこ",
+            "character": "Yukari Sendou (voice)",
+            "profile_path": "/iATVgrKi2SsSppVRbX7FZs5YjXE.jpg"
+        }
+    ],
+    "first_air_date": "2008-01-03",
+    "last_air_date": "2008-12-25",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/z2rlmnPbyGqWfSsiC3qPMyYvi9J.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "Una Nueva Vida y un Vampiro",
+                    "portada": "/ayIFn5o3JsrGs0hZ0Zl2rBywNM8.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-wskuvy1r0qeo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "Una Súcubo y un Vampiro",
+                    "portada": "/pw4WoAJbQHkIHG0G7PYQzd6JYO3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xhcznaxk1qst.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "Una Brujita y un Vampiro",
+                    "portada": "/oThRh6DEUxnvRWffWgta6jglrBJ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ciix5i6rpgbo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "Una Despedida y un Vampiro",
+                    "portada": "/jGpOswFJm5fHjKLPN3IqHROuEnW.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sxyqg80mos1y.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "Trajes de Baño Escolares y un Vampiro",
+                    "portada": "/yxQ4PmfZRY3UeQF2NJEdffFwZwH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-7x4bls4gfhfr.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "El Club de Periodismo y un Vampiro",
+                    "portada": "/l0SKroCZSNePi0glznl81mtrhy.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-spcic587b3d8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "Una Chica de las Nieves y un Vampiro",
+                    "portada": "/ifvggKkZ8gvfaklV9Tzmw0ZVh5Y.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-j3pt7na7imo7.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "Matemáticas y un Vampiro",
+                    "portada": "/fOWhpxhj6J9kaGGbdyHNchQN611.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-go8plykwf2el.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "Vacaciones de Verano y un Vampiro",
+                    "portada": "/ocWb8uRPoheeYFbktmLr5mH207H.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gfp6e43gwo6l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Girasoles y un Vampiro",
+                    "portada": "/oC4vsVU6JeidEAd9UKeqnBLByw1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hf5nicitt6vc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "Un Nuevo Semestre y un Vampiro",
+                    "portada": "/cFFxPjdlFgW8DMA8A3hxTqQVDgf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-eiceaptsom8x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/vVOd2ugfREHuSQkQ8W6X2BOpqvG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-yif2cx2afop8.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/vdmWWyi3q39D7YQTg5WuvRKS44Q.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9pqox5zecq5m.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        },
+        {
+            "temporada": "Temporada 2",
+            "season_number": 2,
+            "poster_path": "/ztxNDa5C5dKu1MMaPmD1SmNFFQK.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S02E01",
+                    "episode_number": 1,
+                    "nombre": "Episodio 1",
+                    "portada": "/jgGuiNYCrfbvlqAsEcbGWYMIPht.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xpifayse5fyw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E02",
+                    "episode_number": 2,
+                    "nombre": "Episodio 2",
+                    "portada": "/l7LjNBXDVCHPvTvmPG3d4xvlPKK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-foik51nt7prv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E03",
+                    "episode_number": 3,
+                    "nombre": "Episodio 3",
+                    "portada": "/ow3oxhceiXWsJxVeg3NiTIMJIVg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-60lihwxf45jj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E04",
+                    "episode_number": 4,
+                    "nombre": "Episodio 4",
+                    "portada": "/jiHuKSed2koj2MhJvQ5l1f4ehQw.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xb8rwzy3wnu6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E05",
+                    "episode_number": 5,
+                    "nombre": "Episodio 5",
+                    "portada": "/jEERjoDotXsORNUuOBvvrJBwP66.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fwlu5s9s9gv5.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E06",
+                    "episode_number": 6,
+                    "nombre": "Episodio 6",
+                    "portada": "/5enW9o10Eey873x9bYkStZSm2Sm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1pyiy63x6zfh.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E07",
+                    "episode_number": 7,
+                    "nombre": "Episodio 7",
+                    "portada": "/myq6efYt5pJKS0Ns39QfZpxUhEc.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x0lyqu3qxy08.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E08",
+                    "episode_number": 8,
+                    "nombre": "Episodio 8",
+                    "portada": "/oUqlHYkWiLW76cLVoOesgEEfCrh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gfeueuffcsr4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E09",
+                    "episode_number": 9,
+                    "nombre": "Episodio 9",
+                    "portada": "/vurGnuXaLRZOzfmiPiuop1R5mI7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5b9vacmogjbw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E10",
+                    "episode_number": 10,
+                    "nombre": "Episodio 10",
+                    "portada": "/cD1ijW6t8WnRicJLCy55b7rjk6r.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zje5jvesa33s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E11",
+                    "episode_number": 11,
+                    "nombre": "Episodio 11",
+                    "portada": "/cFWiMbAXZY0d7qvOGhCE0iD5p58.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s4zrtl5kvtoy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E12",
+                    "episode_number": 12,
+                    "nombre": "Episodio 12",
+                    "portada": "/5OHLBBZdb36ISygXUu8GkF3mhDm.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-omvq9j27ppx9.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S02E13",
+                    "episode_number": 13,
+                    "nombre": "Episodio 13",
+                    "portada": "/dyNNdKzFJhn14jiqOYV7w0LrrDx.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-y8wq9hzav9o6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 2"
+        }
+    ],
+    "added_date": "2026-12-18 22:14:09",
+    "created_at": "2026-12-18 22:14:09",
+    "updated_at": "2026-12-18 22:14:09",
+    "update_states": "No actualizado"
+}
