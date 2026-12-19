@@ -1,0 +1,931 @@
+{
+    "id": "1797649976138",
+    "tmdb_id": "37305",
+    "titulo": "Soul Eater",
+    "original_name": "ソウルイーター",
+    "imagen": "/hI5AhxFTSFabTG7Fvhczyb5ZIh8.jpg",
+    "backdrop_path": "/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+    "type": "anime",
+    "year": "2008",
+    "etiquetas": [
+        "Animación",
+        "Action & Adventure",
+        "Comedia",
+        "Sci-Fi & Fantasy"
+    ],
+    "temporadas_count": 1,
+    "episodios": 51,
+    "status": "Ended",
+    "rate": 7.79999999999999982236431605997495353221893310546875,
+    "sinopsis": "En el Mundo de los Muertos, los altos cargos portan armas llamadas \"Guadañas Mortales\". Éstas se consiguen cuando el alma de una Guadaña (creada por un Técnico especialista) consigue comerse 99 almas humanas y 1 alma de bruja. Pero la vida no siempre es fácil, ni para Técnicos ni para Guadañas, y puede costar trabajo llegar a ser una \"Guadaña Mortal\".",
+    "cast": [
+        {
+            "name": "Chiaki Omigawa",
+            "character": "Maka Albarn (voice)",
+            "profile_path": "/nfu4iu49xMoey23vzA2qRY39arY.jpg"
+        },
+        {
+            "name": "Koki Uchiyama",
+            "character": "Soul 'Eater' Evans (voice)",
+            "profile_path": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg"
+        },
+        {
+            "name": "Yumiko Kobayashi",
+            "character": "Black Star (voice)",
+            "profile_path": "/83IuLRuKivjifdFwfsKhmhTJKzd.jpg"
+        },
+        {
+            "name": "Kaori Nazuka",
+            "character": "Tsubaki Nakatsukasa (voice)",
+            "profile_path": "/cIMS99s6jpgGBbMnih8gx9hLPFi.jpg"
+        },
+        {
+            "name": "Mamoru Miyano",
+            "character": "Death the Kid (voice)",
+            "profile_path": "/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+        },
+        {
+            "name": "Maaya Sakamoto",
+            "character": "Crona (voice)",
+            "profile_path": "/jcjTJbxN3rYOtjSJihvbygvEFFZ.jpg"
+        },
+        {
+            "name": "Akeno Watanabe",
+            "character": "Elizabeth Thompson (voice)",
+            "profile_path": "/4E05IJxvTGNHb2GSaiyxbCZ5nd8.jpg"
+        },
+        {
+            "name": "Rikiya Koyama",
+            "character": "Death (voice)",
+            "profile_path": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+        },
+        {
+            "name": "高平成美",
+            "character": "Patricia Thompson (voice)",
+            "profile_path": "/pl8nK2cfuwkqzehU0HRAuU7lrJi.jpg"
+        },
+        {
+            "name": "Houko Kuwashima",
+            "character": "Medusa (voice)",
+            "profile_path": "/uZSmoh5jSdLwmkLaCnC3Xju6TTN.jpg"
+        },
+        {
+            "name": "Masafumi Kimura",
+            "character": "Sid Barrett (voice)",
+            "profile_path": "/cT5qhakYvMePQLmDFjIsFmfu9GD.jpg"
+        },
+        {
+            "name": "Toru Okawa",
+            "character": "Death Scythe (voice)",
+            "profile_path": "/dkVP18qK730qbki25nogZzBbfuM.jpg"
+        },
+        {
+            "name": "Misato Fukuen",
+            "character": "Eruka Frog (voice)",
+            "profile_path": "/wM5ei7qFIvm07dEBDv6HVRU5bDF.jpg"
+        },
+        {
+            "name": "Mayuki Makiguchi",
+            "character": "Mizune (voice)",
+            "profile_path": "/u9ankcyRGXNRqBxijqp5CbXyUOu.jpg"
+        },
+        {
+            "name": "稲垣隆史",
+            "character": "Mosquito (voice)",
+            "profile_path": "/szAyXq7cRxFM1K7ajs3VMM1g1ff.jpg"
+        }
+    ],
+    "first_air_date": "2008-04-07",
+    "last_air_date": "2009-03-30",
+    "container_download": [],
+    "temporadas": [
+        {
+            "temporada": "Temporada 1",
+            "season_number": 1,
+            "poster_path": "/qAHpIPbbnrso2ngfjHpVoKdwUQI.jpg",
+            "capitulos": [
+                {
+                    "episode_id": "S01E01",
+                    "episode_number": 1,
+                    "nombre": "La resonancia del alma ¿Se convertirá en un guadaña mortal?",
+                    "portada": "/mpObk51DgsnJMDoAS9Q4SSxWb2o.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-mbugukt8xnzj.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E02",
+                    "episode_number": 2,
+                    "nombre": "¡Yo soy la estrella! ¿El hombre más grande entra en escena?",
+                    "portada": "/a3UB3at47XeMTqeqtohRdo4ygHe.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5by88nrrl7ej.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E03",
+                    "episode_number": 3,
+                    "nombre": "El chico perfecto. ¿La espléndida misión de Death the Kid?",
+                    "portada": "/tu5vmhD7b5kbgYm7ZOAi1zB2AjC.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-s1xlyq6zubh6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E04",
+                    "episode_number": 4,
+                    "nombre": "¡Invocando al caza-brujas! ¿La emocionante clase de refuerzo en el cementerio?",
+                    "portada": "/AvHlAWJdIfykXOKE4adqYRmMci2.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ui0o0rmkbbbb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E05",
+                    "episode_number": 5,
+                    "nombre": "El aspecto del Alma ¿Aparace Stein, el mejor técnico?",
+                    "portada": "/xyRMmDUm52I6rXUrqypSGj42imt.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-w0y5zs7syyxc.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E06",
+                    "episode_number": 6,
+                    "nombre": "¡El novato del que tanto se habla!",
+                    "portada": "/dO9PnaK8P9Obz31wfiOatuvhBKP.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t1sltcly7rez.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E07",
+                    "episode_number": 7,
+                    "nombre": "La terrorífica sangre negra ¿Crona tiene una arma en su interior?",
+                    "portada": "/dXV7X7wq0nko7cKl6kC93tNtZav.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t7orzvxcqvwb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E08",
+                    "episode_number": 8,
+                    "nombre": "La bruja Medusa ¿Y su imparable arma demoníaca?",
+                    "portada": "/j94RjOVAT5hZxaZwhzncDwvtjR7.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-t6bsgkm32niw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E09",
+                    "episode_number": 9,
+                    "nombre": "La leyenda de la espada sagrada",
+                    "portada": "/zOYB7eqyJtLZxv6BN16bk0mYnTS.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xaw6wu75y439.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E10",
+                    "episode_number": 10,
+                    "nombre": "Masamune, la espada demoníaca",
+                    "portada": "/wz1L3lN0nmB87zlYQ3L5edLON7S.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-0y5dssabdfm4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E11",
+                    "episode_number": 11,
+                    "nombre": "La flor de la Camelia ¿Qué se esconde bajo la tristeza?",
+                    "portada": "/dWDdEw3Y4oppvRydfDFGw1nO9AQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-fv0abphjrr0t.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E12",
+                    "episode_number": 12,
+                    "nombre": "El valor para afrontar el miedo, ¿La gran decisión de Maka Albarn?",
+                    "portada": "/gVlPu1HRjVF60mVyq64hYx1Go3P.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-buhp8xa57r0i.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E13",
+                    "episode_number": 13,
+                    "nombre": "El ojo del demonio ¿Soul, Maka y el abismo entre la frecuencia de sus almas?",
+                    "portada": "/cI8eYd6BY4KLEtIXp3yWvbjcoV3.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-b92quhviaryi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E14",
+                    "episode_number": 14,
+                    "nombre": "Super-examen escrito ¿Ansiedad, temblores, nervios y mentiras?",
+                    "portada": "/fb2CGwhZ5A2wd4A17FcOFBjp0FH.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-2lbf818os22l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E15",
+                    "episode_number": 15,
+                    "nombre": "¡El dragón negro que come almas!",
+                    "portada": "/wZw0EK8ZHAgzRg61ccFmqmaLjEA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-e00x4zvpvwf1.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E16",
+                    "episode_number": 16,
+                    "nombre": "¡Duelo en el barco fantasma!",
+                    "portada": "/dESUj2bmnoM9YzALdp5X3vozCJE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-5g7okf88bzwy.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E17",
+                    "episode_number": 17,
+                    "nombre": "La leyenda de la espada sagrada II",
+                    "portada": "/7YfybH5R1EZDZo6vVTT9mGdrRyQ.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-olcnp9mqvgkp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E18",
+                    "episode_number": 18,
+                    "nombre": "Pesadilla antes del festival ¿Y se levantó el telón?",
+                    "portada": "/1qxiBUoycy51nLRe5jEhLntnn6C.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vg4kxwmnt47h.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E19",
+                    "episode_number": 19,
+                    "nombre": "Empieza la lucha bajo tierra. ¿Medusa irrumpe con su Vector Arrow?",
+                    "portada": "/gnbH4jvYzw48exXSArowtdj5wYK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sc0pgw8w4psw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E20",
+                    "episode_number": 20,
+                    "nombre": "La guerra del eco de la sangre negra",
+                    "portada": "/9xNpQtqmBdy5qMZQrGmYlpA9ng5.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-39dbtek013k6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E21",
+                    "episode_number": 21,
+                    "nombre": "Alcánzala, alma mía ¿Un corazon sediento en una insoportable soledad?",
+                    "portada": "/a7r6ozdD5r7gGXsBf5weLnnbpGf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-qjigo3vkg3v6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E22",
+                    "episode_number": 22,
+                    "nombre": "El santuario del sello ¿La trampa del hombre inmortal?",
+                    "portada": "/vucGl2jNVht1DB0FR8XoTudkWHD.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-vqgfwfff37jd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E23",
+                    "episode_number": 23,
+                    "nombre": "¡Vivo o muerto! ¿El abismo entre la resurrección y la alucinación?",
+                    "portada": "/reDhihcgjSJpq3QTxrDZtLo0v83.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1j6dk9mryw57.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E24",
+                    "episode_number": 24,
+                    "nombre": "Combate entre dioses ¿Death City en peligro de derrumbe?",
+                    "portada": "/gC8veeCaV9v3ophjZQ5CxYdU7Oz.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-44khj5k4ybko.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E25",
+                    "episode_number": 25,
+                    "nombre": "Reunión de Guadañas Mortales",
+                    "portada": "/zH6x9BvgYc3EOhe1TqrPfw9ulmA.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-px5az6enutcp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E26",
+                    "episode_number": 26,
+                    "nombre": "¡Un feliz y vergonzoso ingreso en la escuela!",
+                    "portada": "/icxhdfXiUjwuRSHkrKDBjXLSnzl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-8o3u3r17vh93.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E27",
+                    "episode_number": 27,
+                    "nombre": "800 años deseando matar ¿El descenso de la bruja hereje?",
+                    "portada": "/d6ZYkLehxbRYMqdIwlav4l0YAWE.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rpfiole7vld6.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E28",
+                    "episode_number": 28,
+                    "nombre": "Aparece el dios de la espada",
+                    "portada": "/aQ5b7Y9ccqLnCJ83c45cdu806Js.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-zb3n57gjdjqw.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E29",
+                    "episode_number": 29,
+                    "nombre": "¡Medusa resucita! ¿Encuentro predestinado entre la araña y la serpiente?",
+                    "portada": "/xfZjPqtxC7eIPcR70GWekQJGKov.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-9xu2n9u6glgd.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E30",
+                    "episode_number": 30,
+                    "nombre": "El abrasador y desbocado tren expreso.",
+                    "portada": "/g6k4W6YLgTgWrZ4VTZNk9eqlbzK.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-1seuflofvwld.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E31",
+                    "episode_number": 31,
+                    "nombre": "Se acaba la felicidad ¿De quién son las lagrimas que brillan a la luz de la luna?",
+                    "portada": "/9ed8tgTOCrPJynuW7VlimGkzfk1.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-iwmv1nn0ue59.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E32",
+                    "episode_number": 32,
+                    "nombre": "La leyenda de la espada sagrada 3 ¿La historia del pandillero del Shibusen?",
+                    "portada": "/8odfTSrXOX1eY6iCv86kIzloSHR.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-gq1tou4469nf.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E33",
+                    "episode_number": 33,
+                    "nombre": "Eco en cadena ¿Tocando la melodía de las almas?",
+                    "portada": "/839xfPFpzz4WURIGtf7Otg1rOwg.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-muxukn2v2rib.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E34",
+                    "episode_number": 34,
+                    "nombre": "¡La disputa por Brew! ¿Duelo entre el Shibusen y Aracnofobia?",
+                    "portada": "/nQwutYCvQGKdeflU5bhRA2oaAId.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-nc8dstw2vptb.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E35",
+                    "episode_number": 35,
+                    "nombre": "¡El tormentoso Mosquito! ¿El tiempo límite en el mundo del pasado es de 10 minutos?",
+                    "portada": "/y3q8hwXejhRn6NehKgXuGHKuuBN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-4tu7t4l6frlk.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E36",
+                    "episode_number": 36,
+                    "nombre": "¡Liberación! ¡El eco en cadena con 7 personas! ¿Un concierto de creación y destrucción",
+                    "portada": "/m29FqDxUZ2wz5YuGwqbNWJdD1Oh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-ewua622msixi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E37",
+                    "episode_number": 37,
+                    "nombre": "El primer caso de un gran detective. ¿Kid descubre el secreto del Shibusen?",
+                    "portada": "/5n0y1yf3nS9ZbOWusMNmVmlKeIu.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-adzazszhg4mi.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E38",
+                    "episode_number": 38,
+                    "nombre": "Incitado a luchar. ¿El incontrolable enfado del gran hombre?",
+                    "portada": "/eT4ClfY0ssTrzmlsMS9Zy6ovsDh.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-48mi2wml5vbm.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E39",
+                    "episode_number": 39,
+                    "nombre": "Crona se escapa. ¿Me sonríes, por favor?",
+                    "portada": "/cDE4r7YNDbFniPU15sLSZxjXppG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-p2d0rqu2vlfn.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E40",
+                    "episode_number": 40,
+                    "nombre": "Cartas barajadas. ¿Medusa se entrega al Shibusen?",
+                    "portada": "/EUCyxs839AllK5aJNHculLfvYd.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-xc0kirpfm3q3.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E41",
+                    "episode_number": 41,
+                    "nombre": "Gira, gira y gira. El doctor baila. ¿Un nuevo mundo?",
+                    "portada": "/dZ4JcBBZfA9yLkOHaE220dHePcN.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-hexn1i1xrrbp.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E42",
+                    "episode_number": 42,
+                    "nombre": "¡Al ataque! El castillo de Baba Yaga. ¿No creéis que hay gato encerrado?",
+                    "portada": "/vqTj0Vch5Z58E7MVtP4x3e7HNEG.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-34gf5hn0ww2q.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E43",
+                    "episode_number": 43,
+                    "nombre": "La última herramienta demoníaca. ¿La misión imposible de un Kid indefenso?",
+                    "portada": "/eEHfK3iLBkraGssZbhWp4r7ntLF.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-sx2vz8jhypbv.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E44",
+                    "episode_number": 44,
+                    "nombre": "La determinación de la débil Crona. ¿Por ti, que siempre has estado a mi lado?",
+                    "portada": "/swjwtrNs4b27nFVNe2mo2cBx1Fs.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-rjt8bwm8hp4s.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E45",
+                    "episode_number": 45,
+                    "nombre": "La frecuencia anti-demoníaca. Ataque feroz. ¿El colérico Caza-demonios?",
+                    "portada": "/arFs0pw59Szdk7atpHoEsmecuaf.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-oh85g7l26f6x.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E46",
+                    "episode_number": 46,
+                    "nombre": "¿Arte marcial o matanza? El combate decisivo, ¿Mifune vs. Black Star?",
+                    "portada": "/9sYL8gCO0T1buZyI5gx0eRdVERB.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-lwj6mhd7s11n.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E47",
+                    "episode_number": 47,
+                    "nombre": "Un milagroso cambio de tornas. ¡Vuela! ¿Nuestro robot Death City?",
+                    "portada": "/ptjTan3i1kqIS3wdM1Ovhhbajz9.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-26dqiqynnkpo.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E48",
+                    "episode_number": 48,
+                    "nombre": "La Guadaña Mortal que tenía Shinigami-sama. ¿Un futuro inmediato lleno de oscuridad?",
+                    "portada": "/9HQXbvPmWRi9VyDyaRzIP83sP8N.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-x3a6usyyvi2l.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E49",
+                    "episode_number": 49,
+                    "nombre": "El despertar de Asura. ¿Hacia el fin del mundo?",
+                    "portada": "/w1djjtwokzb9xyX71H0pSzgTmvl.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-v1yfkgxbso7j.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E50",
+                    "episode_number": 50,
+                    "nombre": "¡¿Salir a flote o hundirse?! ¿Los hombres que van a superar a Dios?",
+                    "portada": "/bEZjb1RQAgQLxxYrFw85kYouoHV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-42y3a3sbmr3d.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                },
+                {
+                    "episode_id": "S01E51",
+                    "episode_number": 51,
+                    "nombre": "¡La clave es el valor!",
+                    "portada": "/7R6Ue5Y2Bsi70Av4alAMAnspfqV.jpg",
+                    "enlaces": [
+                        {
+                            "nombre": "Vimeo",
+                            "url": "https://vimeos.net/embed-3flrhm6u12c4.html",
+                            "type": "streaming",
+                            "language": "Sub",
+                            "quality": ""
+                        }
+                    ],
+                    "container_download": []
+                }
+            ],
+            "nombre": "Temporada 1"
+        }
+    ],
+    "added_date": "2026-12-18 22:12:56",
+    "created_at": "2026-12-18 22:12:56",
+    "updated_at": "2026-12-18 22:12:56",
+    "update_states": "No actualizado"
+}
