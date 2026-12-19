@@ -1,5 +1,27 @@
 [
     {
+        "id": "1797702270653",
+        "tmdb_id": "42509",
+        "titulo": "Steins;Gate",
+        "imagen": "/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
+        "type": "anime",
+        "year": "2011",
+        "etiquetas": [
+            "Animación",
+            "Sci-Fi & Fantasy",
+            "Misterio",
+            "Comedia"
+        ],
+        "rate": 8.5,
+        "added_date": "2026-12-19 12:44:30",
+        "created_at": "2026-12-19 12:44:30",
+        "updated_at": "2026-12-19 12:44:32",
+        "update_states": "No actualizado",
+        "temporadas": 1,
+        "episodios": 24,
+        "status": "Ended"
+    },
+    {
         "id": "1797694120459",
         "tmdb_id": "42511",
         "titulo": "La melancolía de Haruhi Suzumiya",
