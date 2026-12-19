@@ -1,5 +1,26 @@
 [
     {
+        "id": "1797702829333",
+        "tmdb_id": "94605",
+        "titulo": "Arcane",
+        "imagen": "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+        "type": "serie",
+        "year": "2021",
+        "etiquetas": [
+            "Animación",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+        ],
+        "rate": 8.699999999999999289457264239899814128875732421875,
+        "added_date": "2026-12-19 12:53:49",
+        "created_at": "2026-12-19 12:53:49",
+        "updated_at": "2026-12-19 12:53:51",
+        "update_states": "No actualizado",
+        "temporadas": 2,
+        "episodios": 18,
+        "status": "Ended"
+    },
+    {
         "id": "1797702751784",
         "tmdb_id": "39435",
         "titulo": "C: The Money of Soul and Possibility Control",
