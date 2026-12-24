@@ -44,10 +44,11 @@
       "quality": "720p"
     },
     {
-      "servidor": "Vidhide",
+      "nombre": "Vidhide",
       "url": "https:\/\/callistanise.com\/v\/i91swk43x7ia",
-      "idioma": "Latino ",
-      "calidad": "720p"
+      "type": "streaming",
+      "language": "Latino ",
+      "quality": "720p"
     }
   ],
   "added_date": "2026-06-30 18:43:11",
