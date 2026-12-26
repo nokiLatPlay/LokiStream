@@ -14,7 +14,7 @@
         "Drama"
     ],
     "calidad": [],
-    "rate": 7.29999999999999982236431605997495353221893310546875,
+    "rate": 7.2,
     "sinopsis": "Varios equipos de personas recién fallecidas y resucitadas deberán aliarse para derrotar a un ejército de monstruos en Tokio y Osaka empleando un avanzado armamento.",
     "cast": [
         {
@@ -74,15 +74,22 @@
     "runtime": 96,
     "enlaces": [
         {
-            "nombre": "AbyssPlayer",
-            "url": "https:\/\/abyssplayer.com\/hVwZ7gHQG",
+            "nombre": "Byse",
+            "url": "https://bysevepoin.com/e/zb39u7myztql",
             "type": "streaming",
-            "language": "Sub",
-            "quality": "1080p"
+            "language": "Latino",
+            "quality": "720p"
         },
         {
             "nombre": "123Server",
             "url": "https://11231data.com/TegxK2",
+            "type": "streaming",
+            "language": "Latino",
+            "quality": "720p"
+        },
+        {
+            "nombre": "Streamwish",
+            "url": "https://hglamioz.com/e/iwmbez23ur6g",
             "type": "streaming",
             "language": "Latino",
             "quality": "720p"
