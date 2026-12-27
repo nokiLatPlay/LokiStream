@@ -1,26 +1,21 @@
 {
-  "version_code": 5,
-  "version_name": "1.5.3",
+  "version_code": 6,
+  "version_name": "1.5.4",
   "latest_version": true,
   "update_required": true,
-  "title": "Actualización integral: nuevo diseño y reproductor optimizado",
-  "message": "¡Seguimos evolucionando para ofrecerte una mejor experiencia! Esta versión incorpora una renovación visual en diferentes secciones de la aplicación, con una interfaz más moderna, organizada e intuitiva. También hemos mejorado la presentación de películas, series, temporadas y episodios, optimizado las ventanas de selección de idiomas, servidores y descargas, y renovado distintos elementos de navegación. Además, hemos realizado importantes mejoras en el reproductor, optimizando la extracción y detección de fuentes de streaming, la identificación de variantes de calidad HLS y la gestión de pistas de audio y subtítulos. Todo esto acompañado de ajustes de rendimiento, estabilidad y reproducción para que disfrutes de tu contenido de una manera más fluida.",
+  "title": "¡Nueva actualización PROYECT99!",
+  "message": "La versión 1.5.4 incluye mejoras en el reproductor, compatibilidad con servidores y correcciones del modo manual.",
   "changes": [
-    "🎨 Interfaz renovada con un diseño más moderno, limpio y organizado",
-    "🎬 Pantalla de detalles de películas y series mejorada",
-    "📺 Presentación de temporadas y episodios optimizada",
-    "🌐 Ventanas de idiomas y selección de servidores renovadas",
-    "📥 Mejoras visuales y ajustes en el sistema de descargas",
-    "▶️ Información de reproducción y seguimiento del progreso mejorados",
-    "🚀 Reproductor optimizado para una reproducción más fluida",
-    "🔍 Mejoras en la extracción y detección de enlaces de streaming",
-    "📡 Detección y gestión mejoradas de listas HLS y variantes de reproducción",
-    "🎞️ Mejor identificación y selección de fuentes y calidades de video",
-    "🎧 Mejoras en la detección y gestión de pistas de audio",
-    "💬 Mejoras en la captura y gestión de subtítulos",
-    "⚡ Optimización de los tiempos de extracción y preparación de fuentes",
-    "🛠️ Correcciones generales y mejoras de estabilidad y rendimiento"
+    "Mejoras en servidores *Nuevos*",
+    "Corrección de la detección de vídeos auxiliares blank.mp4.",
+    "Corrección de la salida prematura del modo manual.",
+    "Mejor detección de enlaces HLS, M3U8, MP4, TXT y URLSET.",
+    "Mejoras en la captura de enlaces multimedia.",
+    "Mejor gestión de Referer y User-Agent por petición.",
+    "Mejoras en el filtrado de publicidad.",
+    "Mejor detección de errores de reproducción.",
+    "Mayor estabilidad del modo manual."
   ],
-  "download_url": "https://www.mediafire.com/file/31bdepliv3crh06/Proyect99_%255BV1.5.3%255D_Oficial.apk/file",
-  "release_date": "14-12-2026"
+  "download_url": "https://www.mediafire.com/file/ti2473y0ssxgiq3/Proyect99_%255BV1.5.4%255D_Oficial.apk/file",
+  "release_date": "27-12-2026"
 }
