@@ -104,10 +104,11 @@
       "quality": "720p"
     },
     {
-      "servidor": "123Server",
+      "nombre": "123Server",
       "url": "https:\/\/11231data.com\/SMg5lu",
-      "idioma": "Latino",
-      "calidad": "720p"
+      "language": "Latino",
+      "type": "streaming",
+      "quality": "720p"
     }
   ],
   "added_date": "2026-12-14 21:48:25",
