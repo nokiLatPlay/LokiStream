@@ -1,35 +1,49 @@
 {
-    "id": "1798548091",
-    "tmdb_id": "2034",
-    "titulo": "Training Day (Día de entrenamiento)",
-    "original_name": "Training Day",
-    "imagen": "\/nagh5PjkfBnDf5SKXyHupWu4yod.jpg",
-    "backdrop_path": "\/nuO8o9ltxhI7AZQxePavEZ4TyHa.jpg",
-    "type": "movie",
-    "year": "2001",
-    "etiquetas": [
-        "Acción",
-        "Crimen",
-        "Drama"
-    ],
-    "calidad": [],
-    "rate": 7.5,
-    "sinopsis": "Todos los días, en las calles de las zonas urbanas deprimidas de los Estados Unidos se libra una guerra; una guerra entre residentes, traficantes de droga y los que han jurado proteger a unos de los otros. Esta guerra tiene sus víctimas y sus verdugos, y una de sus figuras más importantes es el sargento Alonzo Harris, un agente de narcóticos con 13 años de experiencia cuyos discutibles métodos hacen difusa la línea entre la legalidad y la corrupción. Jake Hoyt, un joven policía recién asignado a narcóticos, comienza sus rondas a las órdenes de Alonzo para aprender de él.",
-    "cast": null,
-    "status": "Released",
-    "runtime": 121,
-    "container_download": [],
-    "enlaces": [
-        {
-            "nombre": "VIDARA",
-            "url": "https:\/\/vidaraa.cc\/e\/drwC0RhKSs1xg#gnraw",
-            "type": "streaming",
-            "language": "Latino",
-            "quality": "720p"
-        }
-    ],
-    "added_date": "2026-12-29 07:41:31",
-    "created_at": "2026-12-29 07:41:31",
-    "updated_at": "2026-12-29 07:41:56",
-    "update_states": "No actualizado"
+  "id": "1798548091",
+  "tmdb_id": "2034",
+  "titulo": "Training Day (Día de entrenamiento)",
+  "original_name": "Training Day",
+  "imagen": "\/nagh5PjkfBnDf5SKXyHupWu4yod.jpg",
+  "backdrop_path": "\/nuO8o9ltxhI7AZQxePavEZ4TyHa.jpg",
+  "type": "movie",
+  "year": "2001",
+  "etiquetas": [
+    "Acción",
+    "Crimen",
+    "Drama"
+  ],
+  "calidad": [],
+  "rate": 7.5,
+  "sinopsis": "Todos los días, en las calles de las zonas urbanas deprimidas de los Estados Unidos se libra una guerra; una guerra entre residentes, traficantes de droga y los que han jurado proteger a unos de los otros. Esta guerra tiene sus víctimas y sus verdugos, y una de sus figuras más importantes es el sargento Alonzo Harris, un agente de narcóticos con 13 años de experiencia cuyos discutibles métodos hacen difusa la línea entre la legalidad y la corrupción. Jake Hoyt, un joven policía recién asignado a narcóticos, comienza sus rondas a las órdenes de Alonzo para aprender de él.",
+  "cast": null,
+  "status": "Released",
+  "runtime": 121,
+  "container_download": [],
+  "enlaces": [
+    {
+      "nombre": "VIDARA",
+      "url": "https:\/\/vidaraa.cc\/e\/drwC0RhKSs1xg#gnraw",
+      "type": "streaming",
+      "language": "Latino",
+      "quality": "720p"
+    },
+    {
+      "nombre": "Infinity GH",
+      "url": "https:\/\/11231data.com\/GfiGWL",
+      "type": "streaming",
+      "language": "Latino ",
+      "quality": "720p "
+    },
+    {
+      "nombre": "Player Nexus",
+      "url": "https:\/\/11231data.com\/YMv9rH",
+      "type": "streaming",
+      "language": "Latino",
+      "quality": "720p"
+    }
+  ],
+  "added_date": "2026-12-29 07:41:31",
+  "created_at": "2026-12-29 07:41:31",
+  "updated_at": "2026-12-29 07:41:56",
+  "update_states": "No actualizado"
 }
