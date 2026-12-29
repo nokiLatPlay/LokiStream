@@ -3,8 +3,8 @@
     "tmdb_id": "84958",
     "titulo": "Loki",
     "original_name": "Loki",
-    "imagen": "https:\/\/image.tmdb.org\/t\/p\/w342\/53aonG0QS3ynbYuuwhPtyoOwTDD.jpg",
-    "backdrop_path": "https:\/\/image.tmdb.org\/t\/p\/w780\/N1hWzVPpZ8lIQvQskgdQogxdsc.jpg",
+    "imagen": "\/53aonG0QS3ynbYuuwhPtyoOwTDD.jpg",
+    "backdrop_path": "\/N1hWzVPpZ8lIQvQskgdQogxdsc.jpg",
     "type": "serie",
     "year": "2021",
     "etiquetas": [
@@ -20,6 +20,7 @@
     "cast": [],
     "first_air_date": "2021-06-09",
     "last_air_date": "2023-11-09",
+    "container_download": [],
     "temporadas": [
         {
             "temporada": "Temporada 1",
@@ -29,300 +30,139 @@
                 {
                     "episode_id": "S01E01",
                     "episode_number": 1,
-                    "nombre": "Loki 1x1",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/gxh0k3aADsYkt9tgkfm2kGn2qQj.jpg",
+                    "nombre": "Glorioso propósito",
+                    "portada": "\/gxh0k3aADsYkt9tgkfm2kGn2qQj.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/e\/p2sfycdvtce4",
+                            "nombre": "TODAYFILESPLAY",
+                            "url": "https:\/\/todayfiles-play.com\/l3hjqkn54sr",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "1080p"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/d\/p2sfycdvtce4",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "1080p"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/xlcb974yssx0",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidara.to\/e\/XcmSGUyGkxtEa",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/oef7d27o2b0p",
-                            "type": "streaming",
-                            "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/2mdcqlx7mvid",
-                            "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/vvp2l6i5vy8k",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/xlcb974yssx0",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 },
                 {
                     "episode_id": "S01E02",
                     "episode_number": 2,
-                    "nombre": "Loki 1x2",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/gqpcfkdmSsm6xiX2EsLkwUvA8g8.jpg",
+                    "nombre": "La Variante",
+                    "portada": "\/gqpcfkdmSsm6xiX2EsLkwUvA8g8.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/e\/4cdmka2hc2ua",
+                            "nombre": "TODAYFILESPLAY",
+                            "url": "https:\/\/todayfiles-play.com\/th292uc1pud",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "1080p"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/d\/4cdmka2hc2ua",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "1080p"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/y9urwy1uwl4j",
-                            "type": "streaming",
-                            "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
+                            "nombre": "VIDHIDE",
                             "url": "https:\/\/callistanise.com\/v\/2vez5wsrkduf",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/o3aoo7yeibs1",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidara.to\/e\/wTULxhmHWhjFq",
                             "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/nb6y05det5lo",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/y9urwy1uwl4j",
-                            "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 },
                 {
                     "episode_id": "S01E03",
                     "episode_number": 3,
-                    "nombre": "Loki 1x3",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/aTjfWml9Prd8cUB9cfk8yOAEh7v.jpg",
+                    "nombre": "Lamentis",
+                    "portada": "\/aTjfWml9Prd8cUB9cfk8yOAEh7v.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/e\/krxjzfg7rbo4",
+                            "nombre": "TODAYFILESPLAY",
+                            "url": "https:\/\/todayfiles-play.com\/1umyf40yavz",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "1080p"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Playmogo",
-                            "url": "https:\/\/playmogo.com\/d\/krxjzfg7rbo4",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "1080p"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/rc8kxbx35r0m",
-                            "type": "streaming",
-                            "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
+                            "nombre": "VIDHIDE",
                             "url": "https:\/\/callistanise.com\/v\/5z1jrk7ad2ur",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/basmnidl9s1k",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidara.to\/e\/kfPcQmNsd45sR",
                             "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/6n8q0yrm04x9",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/rc8kxbx35r0m",
-                            "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 },
                 {
                     "episode_id": "S01E04",
                     "episode_number": 4,
-                    "nombre": "Loki 1x4",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/niIXLqEr98mnQuYuMuEvq9Y6OQa.jpg",
+                    "nombre": "El evento en el nexo",
+                    "portada": "\/niIXLqEr98mnQuYuMuEvq9Y6OQa.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/ioahum6ukqyb",
+                            "nombre": "TODAYFILESPLAY",
+                            "url": "https:\/\/todayfiles-play.com\/o1fb38veles",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/cpcwjcvm9w0w",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidara.to\/e\/jTdeLpXgTWOY8#gnraw",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/mrmaowzlh6ab",
-                            "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/y67zeiomvzd2",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/ioahum6ukqyb",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 },
                 {
                     "episode_id": "S01E05",
                     "episode_number": 5,
-                    "nombre": "Loki 1x5",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/5fRAAO13URmteku8mb39V9YPJBb.jpg",
+                    "nombre": "Viaje al misterio",
+                    "portada": "\/5fRAAO13URmteku8mb39V9YPJBb.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/dydqics4xv6l",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidara.to\/e\/87H8GvD384tzH",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/w7x22aklu94k",
-                            "type": "streaming",
-                            "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/hewzdgofd8bc",
-                            "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/grpdvwhc9ci3",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/dydqics4xv6l",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 },
                 {
                     "episode_id": "S01E06",
                     "episode_number": 6,
-                    "nombre": "Loki 1x6",
-                    "portada": "https:\/\/image.tmdb.org\/t\/p\/w300\/98hGgYbNFP8GnZhJzAar22bWIAT.jpg",
+                    "nombre": "Eternamente. Siempre.",
+                    "portada": "\/98hGgYbNFP8GnZhJzAar22bWIAT.jpg",
                     "enlaces": [
                         {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/e\/zll6ms2ha40m",
+                            "nombre": "TODAYFILESPLAY",
+                            "url": "https:\/\/todayfiles-play.com\/wf00fikb6ge",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         },
                         {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/ymlid5m6q6n3",
+                            "nombre": "VIDARA",
+                            "url": "https:\/\/vidaraa.cc\/e\/jRTnOlHpudEVX#gnraw",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/e8no5dk42qit",
-                            "type": "streaming",
-                            "language": "Castellano",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Vidhide",
-                            "url": "https:\/\/callistanise.com\/v\/5g9bzs4i2cey",
-                            "type": "streaming",
-                            "language": "Sub",
-                            "quality": "HD"
-                        },
-                        {
-                            "nombre": "Streamwish",
-                            "url": "https:\/\/hglamioz.com\/d\/zll6ms2ha40m",
-                            "type": "descarga",
-                            "language": "Latino",
-                            "quality": "HD"
+                            "quality": "720p"
                         }
                     ]
                 }
@@ -344,35 +184,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/gpj939h0bilg",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/hbwwwkrwfyjx",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/4rfk412rfw77",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/gpj939h0bilg",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/4rfk412rfw77",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 },
@@ -387,35 +227,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/evm6h7r7j29z",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/s4r3i8a32kea",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/0jo70hry9owe",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/evm6h7r7j29z",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/0jo70hry9owe",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 },
@@ -430,35 +270,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/gebounep08p6",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/b6x75fzsydrm",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/3ryuwrztbj89",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/gebounep08p6",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/3ryuwrztbj89",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 },
@@ -473,35 +313,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/et5s7ju1veyj",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/nwrfkh82udrr",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/bo6rfj83gfew",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/et5s7ju1veyj",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/bo6rfj83gfew",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 },
@@ -516,35 +356,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/2u38k6unn9cn",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/jd2413l559c4",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/0h91c69azoyq",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/2u38k6unn9cn",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/0h91c69azoyq",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 },
@@ -559,35 +399,35 @@
                             "url": "https:\/\/hglamioz.com\/e\/otbs3vpbyf2a",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Vidhide",
                             "url": "https:\/\/callistanise.com\/v\/tkp9xpge1pne",
                             "type": "streaming",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/e\/yx68oenhh5ke",
                             "type": "streaming",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/otbs3vpbyf2a",
                             "type": "descarga",
                             "language": "Latino",
-                            "quality": "HD"
+                            "quality": ""
                         },
                         {
                             "nombre": "Streamwish",
                             "url": "https:\/\/hglamioz.com\/d\/yx68oenhh5ke",
                             "type": "descarga",
                             "language": "Sub",
-                            "quality": "HD"
+                            "quality": ""
                         }
                     ]
                 }
@@ -596,5 +436,6 @@
     ],
     "added_date": "2026-06-11 02:26:47",
     "created_at": "2026-06-11 02:26:47",
-    "updated_at": "2026-08-18 22:47:17"
+    "updated_at": "2026-12-29 11:06:13",
+    "update_states": "No actualizado"
 }
