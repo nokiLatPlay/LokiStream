@@ -1,5 +1,25 @@
 [
     {
+        "id": "1798548091",
+        "tmdb_id": "2034",
+        "titulo": "Training Day (Día de entrenamiento)",
+        "imagen": "/nagh5PjkfBnDf5SKXyHupWu4yod.jpg",
+        "type": "movie",
+        "year": "2001",
+        "etiquetas": [
+            "Acción",
+            "Crimen",
+            "Drama"
+        ],
+        "calidad": [],
+        "rate": 7.5,
+        "status": "Released",
+        "added_date": "2026-12-29 07:41:31",
+        "created_at": "2026-12-29 07:41:31",
+        "updated_at": "2026-12-29 07:41:58",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797302905",
         "tmdb_id": "138103",
         "titulo": "Los mercenarios 3",
