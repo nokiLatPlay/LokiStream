@@ -1,5 +1,25 @@
 [
     {
+        "id": "1798892212",
+        "tmdb_id": "95486",
+        "titulo": "Falling Into Your Smile",
+        "imagen": "/tQgfnSp7qroFOvTjUz7k8Namj5Q.jpg",
+        "type": "serie",
+        "year": "2021",
+        "etiquetas": [
+            "Comedia",
+            "Drama"
+        ],
+        "temporadas": 1,
+        "episodios": 31,
+        "status": "Ended",
+        "rate": 7.9000000000000003552713678800500929355621337890625,
+        "added_date": "2027-01-02 07:16:52",
+        "created_at": "2027-01-02 07:16:52",
+        "updated_at": "2027-01-02 07:39:20",
+        "update_states": "No actualizado"
+    },
+    {
         "id": "1797702829333",
         "tmdb_id": "94605",
         "titulo": "Arcane",
